@@ -1,0 +1,77 @@
+---
+id: draftarendsdnsopdslink00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: DNSSEC Delegation Signer Link
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-arends-dnsop-ds-link-00
+docidentifier:
+- content: draft-arends-dnsop-ds-link
+  type: Internet-Draft
+- content: draft-arends-dnsop-ds-link-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.arends-dnsop-ds-link
+date:
+- type: published
+  at: '2026-11-28'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Roy
+      - language: en
+        script: Latn
+        initial: R
+      formatted_initials:
+        language: en
+        content: R.
+      surname:
+        language: en
+        content: Arends
+      completename:
+        language: en
+        content: Roy Arends
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: ICANN
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document defines DS-LINK, a mechanism for authenticating a
+       delegated zone’s DNSKEY RRset using DNSKEY digests published at a
+       separate DNS name.  This allows the delegated zone to roll its key-
+       signing key (KSK) without updating the reference in the delegating
+       zone.  A DS RR with a special Digest Type or a DELEG RR with a ds-
+       link key identifies the DS-LINK RRset.  The validator independently
+       authenticates that RRset and uses a matching DNSKEY to validate an
+       RRSIG covering the delegated zone’s DNSKEY RRset.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-arends-dnsop-ds-link-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
