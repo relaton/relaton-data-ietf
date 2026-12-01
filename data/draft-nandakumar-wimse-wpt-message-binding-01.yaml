@@ -1,0 +1,123 @@
+---
+id: draftnandakumarwimsewptmessagebinding01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Message Binding for Workload Proof Tokens
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-nandakumar-wimse-wpt-message-binding-01
+docidentifier:
+- content: draft-nandakumar-wimse-wpt-message-binding
+  type: Internet-Draft
+- content: draft-nandakumar-wimse-wpt-message-binding-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.nandakumar-wimse-wpt-message-binding
+date:
+- type: published
+  at: '2026-11-29'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Suhas
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: S.
+      surname:
+        language: en
+        content: Nandakumar
+      completename:
+        language: en
+        content: Suhas Nandakumar
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cisco
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Cullen
+      - language: en
+        script: Latn
+        initial: C
+      - language: en
+        script: Latn
+        initial: F
+      formatted_initials:
+        language: en
+        content: C. F.
+      surname:
+        language: en
+        content: Jennings
+      completename:
+        language: en
+        content: Cullen Fluffy Jennings
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cisco Systems
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>The WIMSE Workload Proof Token (WPT) proves possession of a
+       workload's key for an HTTP request and binds the tokens that travel
+       with it.  However, workloads also send messages that are not HTTP
+       requests, such as messages through publish-subscribe brokers or over
+       WebSocket connections, often through intermediaries that terminate
+       TLS.  Such a message has no HTTP request for the proof to bind to,
+       and the intermediaries that forward it do not verify the proof.
+
+       The purpose of this specification is to define how a WPT is carried
+       in such a message, a claim that binds the WPT to the content of the
+       message, and a claim that echoes a nonce supplied by the verifier.
+       This specification also defines a registry of message
+       canonicalization profiles, with a profile for JSON messages, and
+       allows the same claims in an SD-JWT Key Binding JWT.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-nandakumar-wimse-wpt-message-binding-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-nandakumar-wimse-wpt-message-binding-00
+    docidentifier:
+    - content: draft-nandakumar-wimse-wpt-message-binding-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-nandakumar-wimse-wpt-message-binding-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

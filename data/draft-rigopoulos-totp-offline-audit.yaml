@@ -1,0 +1,53 @@
+---
+id: draftrigopoulostotpofflineaudit
+schema_version: v1.5.6
+formattedref:
+  content: draft-rigopoulos-totp-offline-audit
+title:
+- language: en
+  script: Latn
+  content: TOTP with an Offline Time Source and a Prover-Side Viewed Record
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-rigopoulos-totp-offline-audit-00
+docidentifier:
+- content: draft-rigopoulos-totp-offline-audit
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document updates RFC 6238.  It specifies two optional,
+       backwards-compatible mechanisms for the Time-Based One-Time Password
+       (TOTP) algorithm.  It specifies an Offline Time Source profile in
+       which the prover derives Unix time from a local clock that has no
+       network dependency, together with a declared maximum drift rate and a
+       method for measuring that rate against a trusted reference.  It also
+       specifies an append-only viewed record written on the prover when a
+       TOTP value is displayed or copied, and optional verifier behaviour
+       that uses that record to reject or flag an OTP accepted at a time-
+       step the device never recorded as viewed.  The TOTP value itself is
+       computed exactly as in RFC 6238.  A viewed record detects unviewed or
+       wrong-step OTPs; it does not prevent acceptance unless the verifier
+       checks the record.  This document is Experimental.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-rigopoulos-totp-offline-audit-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-rigopoulos-totp-offline-audit-00
+    docidentifier:
+    - content: draft-rigopoulos-totp-offline-audit-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

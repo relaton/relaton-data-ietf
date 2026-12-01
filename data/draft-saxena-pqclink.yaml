@@ -1,0 +1,55 @@
+---
+id: draftsaxenapqclink
+schema_version: v1.5.6
+formattedref:
+  content: draft-saxena-pqclink
+title:
+- language: en
+  script: Latn
+  content: 'pqclink: A Hybrid Post-Quantum Authenticated Key Exchange and Encapsulation
+    for Layer 2 Link Encryptors'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-saxena-pqclink-00
+docidentifier:
+- content: draft-saxena-pqclink
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies pqclink, a protocol for protecting point-to-
+       point Ethernet circuits against both classical and quantum-capable
+       adversaries. pqclink is designed to be inserted next to an existing
+       bulk link encryptor, or to replace one, on a transparent Layer 2
+       service.  It needs no IP address on either port.  Two devices
+       authenticate each other with ML-DSA-87 against pinned public keys and
+       establish keys with a hybrid of X25519 and ML-KEM-1024.  Each session
+       has forward secrecy, keys are confirmed explicitly, and the whole
+       transcript, including the negotiated cipher, is bound into the keys.
+       Ethernet frames are then carried in authenticated and encrypted
+       pqclink frames with a dedicated EtherType.  The data-plane cipher is
+       negotiated in every handshake and can be changed on a running link
+       without frame loss.  The protocol fails closed: the protected port is
+       held down whenever the link is not verified.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-saxena-pqclink-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-saxena-pqclink-00
+    docidentifier:
+    - content: draft-saxena-pqclink-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -9,14 +9,14 @@ title:
   content: Zero Trust Fabric Layer Agent-to-Agent Chained Trust on a Connected Flight
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-seymour-wimse-connected-flight-07
+  content: https://datatracker.ietf.org/doc/html/draft-seymour-wimse-connected-flight-09
 docidentifier:
 - content: draft-seymour-wimse-connected-flight
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-23'
+  at: '2026-11-30'
 abstract:
 - language: en
   script: Latn
@@ -54,14 +54,22 @@ abstract:
        chain-wide traceability to a single origin, and containment at the
        boundary itself.
 
-       This revision further shows that the model's per-hop Boarding Pass
+       This document further shows that the model's per-hop Boarding Pass
        structurally resists mid-chain redirection, including redirection
        caused by prompt injection reaching an intermediate agent, because
        issuing a Boarding Pass requires standing the redirected agent never
-       holds and cannot acquire by altering its own behavior.  This revision
+       holds and cannot acquire by altering its own behavior.  This document
        also defines a durable consumption record that limits each hop to a
        single completion, and states the bounds beyond which replay and mid-
-       chain redirection do not extend.</p>
+       chain redirection do not extend.
+
+       Those bounds govern where an agent may go and how often.  They do not
+       govern what an agent holding a valid Boarding Pass does during a hop.
+       A section on conduct during a hop states where this document stops.
+       Once a hop is admitted on a valid Boarding Pass, the reach of the
+       agent holding it is capped at a single execution of the preauthorized
+       frozen call, and inspecting or policing conduct within a hop belongs
+       to the application layer and to runtime sandboxing.</p>
 relation:
 - type: includes
   bibitem:
@@ -149,6 +157,28 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-seymour-wimse-connected-flight-07
     docidentifier:
     - content: draft-seymour-wimse-connected-flight-07
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-seymour-wimse-connected-flight-08
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-seymour-wimse-connected-flight-08
+    docidentifier:
+    - content: draft-seymour-wimse-connected-flight-08
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-seymour-wimse-connected-flight-09
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-seymour-wimse-connected-flight-09
+    docidentifier:
+    - content: draft-seymour-wimse-connected-flight-09
       type: Internet-Draft
       primary: true
 ext:

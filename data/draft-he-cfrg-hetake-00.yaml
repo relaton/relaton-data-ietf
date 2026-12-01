@@ -1,0 +1,162 @@
+---
+id: drafthecfrghetake00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Heterogeneous Authenticated Key Exchange for Post-Quantum Migration
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-he-cfrg-hetake-00
+docidentifier:
+- content: draft-he-cfrg-hetake
+  type: Internet-Draft
+- content: draft-he-cfrg-hetake-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.he-cfrg-hetake
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Jingnan
+      - language: en
+        script: Latn
+        initial: J
+      formatted_initials:
+        language: en
+        content: J.
+      surname:
+        language: en
+        content: He
+      completename:
+        language: en
+        content: Jingnan He
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Institute of Information Engineering, Chinese Academy of Sciences
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Xianhui
+      - language: en
+        script: Latn
+        initial: X
+      formatted_initials:
+        language: en
+        content: X.
+      surname:
+        language: en
+        content: Lu
+      completename:
+        language: en
+        content: Xianhui Lu
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Institute of Information Engineering, Chinese Academy of Sciences
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Haiyang
+      - language: en
+        script: Latn
+        initial: H
+      formatted_initials:
+        language: en
+        content: H.
+      surname:
+        language: en
+        content: Xue
+      completename:
+        language: en
+        content: Haiyang Xue
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Singapore Management University
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Yao
+      - language: en
+        script: Latn
+        initial: "Y"
+      formatted_initials:
+        language: en
+        content: Y.
+      surname:
+        language: en
+        content: Cheng
+      completename:
+        language: en
+        content: Yao Cheng
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Beijing Certificate Authority Co. Ltd
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>During migration to post-quantum cryptography, one peer may hold only
+       a long-term credential for a key encapsulation mechanism (KEM) while
+       the other holds only a signature credential.  This document specifies
+       two variants of Heterogeneous Authenticated Key Exchange (HetAKE) for
+       these peers.  Given authenticated peer public keys, both variants
+       establish a shared session key in two messages.  In KEM-SIG, the
+       initiator uses KEM-based authentication and the responder uses
+       signature-based authentication.  SIG-KEM reverses this assignment.
+       Both variants are provably secure in the quantum random oracle model.
+
+       HetAKE uses KEMs and signature schemes as black-box components
+       alongside hash functions.  This modular design allows either variant
+       to use standardized post-quantum algorithms such as ML-KEM and ML-
+       DSA.  In both variants, the signing peer sends its signature together
+       with a ciphertext for the other peer's long-term KEM key.  When the
+       available credentials permit either role assignment, a deployment can
+       choose the variant and algorithms to suit each peer's processing
+       capacity and outbound bandwidth.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-he-cfrg-hetake-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

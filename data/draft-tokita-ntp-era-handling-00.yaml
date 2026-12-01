@@ -1,0 +1,90 @@
+---
+id: drafttokitantperahandling00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'NTP Era Estimation and the 2036 Rollover: Guidance for Implementers and
+    Operators'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-tokita-ntp-era-handling-00
+docidentifier:
+- content: draft-tokita-ntp-era-handling
+  type: Internet-Draft
+- content: draft-tokita-ntp-era-handling-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.tokita-ntp-era-handling
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        initial: H
+      formatted_initials:
+        language: en
+        content: H.
+      surname:
+        language: en
+        content: 久志
+      completename:
+        language: en
+        content: 鴇田 久志
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Jikoku Mondai Kenkyujo (Time Issues Research Institute)
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>The Network Time Protocol (NTP) timestamp format carries a 32-bit
+       seconds field counted from 1 January 1900.  This field wraps on 7
+       February 2036 at 06:28:16 UTC, at the end of "era 0".  The era number
+       is not exchanged in the protocol.  RFC 5905 notes that eras "can be
+       derived from external means, such as the filesystem or dedicated
+       hardware", but it gives no procedure for deciding the era of a
+       timestamp received on the wire, and the simpler convention that RFC
+       4330 described for this purpose was not carried forward.  As a
+       result, implementations differ: some estimate the era correctly, some
+       assume era 0, and some reject the roughly 136-year offset that a
+       rollover produces in the same way they would reject a fault or an
+       attack.
+
+       This document gives concrete guidance: a reference-based era
+       estimation procedure for clients and servers, rules for the cold-
+       start case (a device that boots after the rollover with an unset or
+       default clock, which is common in embedded equipment without a
+       battery-backed real-time clock), a test method based on serving era-
+       boundary timestamps from a configurable virtual-clock NTP server, and
+       operational guidance for inventories and monitoring.  The guidance is
+       addressed to the installed base of NTPv4 and SNTP implementations,
+       which will remain in service across the 2036 rollover regardless of
+       the progress of any successor protocol version.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-tokita-ntp-era-handling-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

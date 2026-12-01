@@ -1,0 +1,145 @@
+---
+id: draftpremontlampsdrlstapling01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: TLS Extension for Distributed Revocation Ledger (DRL) Stapling using a
+    Sparse Merkle Tree
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-premont-lamps-drl-stapling-01
+docidentifier:
+- content: draft-premont-lamps-drl-stapling
+  type: Internet-Draft
+- content: draft-premont-lamps-drl-stapling-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.premont-lamps-drl-stapling
+date:
+- type: published
+  at: '2026-11-30'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Arthur
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: PREMONT
+      completename:
+        language: en
+        content: Arthur PREMONT
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: IP Paris
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Hossam
+      - language: en
+        script: Latn
+        initial: H
+      formatted_initials:
+        language: en
+        content: H.
+      surname:
+        language: en
+        content: Afifi
+      completename:
+        language: en
+        content: Hossam Afifi
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Telecom SudParis
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Adel
+      - language: en
+        script: Latn
+        initial: A
+      - language: en
+        script: Latn
+        initial: M
+      formatted_initials:
+        language: en
+        content: A. M.
+      surname:
+        language: en
+        content: Said
+      completename:
+        language: en
+        content: Adel Mounir Said
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: National Telecommunication Institut
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies DRL Stapling, a certificate revocation
+       mechanism for TLS 1.3.  A consortium of Certificate Authorities (CAs)
+       maintains a Distributed Revocation Ledger (DRL) whose state is a
+       Sparse Merkle Tree, in which only revoked certificates, and issuers
+       that commit to publishing their revocations, occupy non-default
+       leaves; at every epoch, at least M of the N members sign the tree
+       root.  A TLS server staples, in a new "drl_status" extension, a
+       signed tree head and one audit path per certificate of its chain, so
+       that the client verifies the revocation status locally, without any
+       outbound query and without registration of valid certificates.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-premont-lamps-drl-stapling-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-premont-lamps-drl-stapling-00
+    docidentifier:
+    - content: draft-premont-lamps-drl-stapling-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-premont-lamps-drl-stapling-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
