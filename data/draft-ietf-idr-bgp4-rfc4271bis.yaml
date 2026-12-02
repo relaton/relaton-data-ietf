@@ -9,14 +9,14 @@ title:
   content: A Border Gateway Protocol 4 (BGP-4)
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-ietf-idr-bgp4-rfc4271bis-06
+  content: https://datatracker.ietf.org/doc/html/draft-ietf-idr-bgp4-rfc4271bis-07
 docidentifier:
 - content: draft-ietf-idr-bgp4-rfc4271bis
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-18'
+  at: '2026-12-02'
 abstract:
 - language: en
   script: Latn
@@ -32,16 +32,19 @@ abstract:
        connectivity for this reachability from which routing loops may be
        pruned, and, at the AS level, some policy decisions may be enforced.
 
-       BGP-4 provides a set of mechanisms for supporting Classless Inter-
-       Domain Routing (CIDR).  These mechanisms include support for
-       advertising a set of destinations as an IP prefix, and eliminating
-       the concept of network "class" within BGP.  BGP-4 also introduces
-       mechanisms that allow aggregation of routes, including aggregation of
-       AS paths.
+       BGP-4 provides a set of mechanisms for exchanging various types of
+       network layer routing information (NLRI), identified by Address
+       Family Identifier and Subsequent Address Family Identifier (AFI and
+       SAFI, or jointly, AFI/SAFI), and associated path attributes.  The
+       route-selection and forwarding behavior described in this document
+       applies to address families whose NLRI represent IP address prefixes.
+       Other AFI/SAFI-specific NLRI definitions may specify additional or
+       different semantics.
 
        This document obsoletes RFC 4271 and many other RFCs.  It updates RFC
-       7606, RFC 7607 and RFC 9774 by subsuming their functionality as
-       relates to RFC 4271.</p>
+       7607 and RFC 9774 by subsuming their functionality as relates to RFC
+       4271.  It updates RFC 7606 by subsuming its functionality as relates
+       to RFC 4271 and RFC 4760.</p>
 relation:
 - type: includes
   bibitem:
@@ -118,6 +121,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-ietf-idr-bgp4-rfc4271bis-06
     docidentifier:
     - content: draft-ietf-idr-bgp4-rfc4271bis-06
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-ietf-idr-bgp4-rfc4271bis-07
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-ietf-idr-bgp4-rfc4271bis-07
+    docidentifier:
+    - content: draft-ietf-idr-bgp4-rfc4271bis-07
       type: Internet-Draft
       primary: true
 ext:

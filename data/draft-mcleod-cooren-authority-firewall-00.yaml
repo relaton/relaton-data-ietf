@@ -1,0 +1,92 @@
+---
+id: draftmcleodcoorenauthorityfirewall00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'The Cooren Authority Firewall: Default-Off, Human-Authorized Execution
+    for AI Agent Actions with Verifiable Decision Records'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-mcleod-cooren-authority-firewall-00
+docidentifier:
+- content: draft-mcleod-cooren-authority-firewall
+  type: Internet-Draft
+- content: draft-mcleod-cooren-authority-firewall-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.mcleod-cooren-authority-firewall
+date:
+- type: published
+  at: '2026-12-01'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        initial: R
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: R. S.
+      surname:
+        language: en
+        content: McLeod
+      completename:
+        language: en
+        content: R Scott McLeod
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: McLeod Interactive Group LLC
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document describes Cooren, an architecture for placing an
+       independently enforced authority boundary between software agents
+       (including AI agents) that propose actions and the real systems those
+       actions would change.  Cooren generalizes any multi-party decision
+       into six coordination operations (create a session, invite
+       participants, submit signals, read the tally, record the decision,
+       and announce it) governed by a gated state transition in which
+       agreement and model confidence inform a decision but never execute
+       it.  The Authority Firewall applies this primitive to agent actions.
+       The gate is default-off.  Human-authored Constraints and Parameters
+       let in-bounds actions proceed, and only out-of-bounds actions are
+       offered to a human approver, who opens the gate for one decision with
+       a single key holding decision authority and a recorded, non-empty
+       reason.  Hard constraints cannot be overridden by any approval.
+       Authority lapses without periodic fresh human authorization, and
+       evaluation fails closed.  Decisions are written to hash-chained audit
+       logs that attribute each link to the acting key.  Decisions recorded
+       through the coordination API are additionally committed to a signed
+       notary chain whose heads are countersigned by an independent witness
+       on separate hardware and anchored to RFC 3161 time-stamping
+       authorities and OpenTimestamps.  This document is published for
+       information and to invite review.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-mcleod-cooren-authority-firewall-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

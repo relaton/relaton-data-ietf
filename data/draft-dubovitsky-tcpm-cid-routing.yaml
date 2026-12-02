@@ -1,0 +1,58 @@
+---
+id: draftdubovitskytcpmcidrouting
+schema_version: v1.5.6
+formattedref:
+  content: draft-dubovitsky-tcpm-cid-routing
+title:
+- language: en
+  script: Latn
+  content: Connection Identifier Routing for TCP (TCP-CID)
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-dubovitsky-tcpm-cid-routing-00
+docidentifier:
+- content: draft-dubovitsky-tcpm-cid-routing
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-11-30'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Changes in forwarding decisions, load balancer availability, backend
+       membership, or local flow state can send packets of an established
+       TCP connection to a backend that lacks its TCP state.  TCP-CID
+       defines a TCP option carrying an opaque, backend-selected Connection
+       Identifier (CID).  A client advertises support, accepts one CID
+       selected during the handshake, and echoes it on eligible later
+       segments.  Assignment preferably uses SYN-ACK; option-space pressure
+       can defer delivery until after establishment.
+
+       A participating load balancer uses a valid CID in an unfragmented IP
+       packet to select the original backend independently of its ordinary
+       selection algorithm.  Directly decodable profiles do not require
+       synchronized per-connection state across load balancers.  Protection
+       depends on CID carriage and resolution, backend reachability, and
+       retained TCP state.  Packets without a usable CID use ordinary
+       routing.  TCP-CID changes neither TCP tuples nor connection
+       acceptance, provides no migration, and does not guarantee connection
+       survival.  Its option format is identical over IPv4 and IPv6.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-dubovitsky-tcpm-cid-routing-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-dubovitsky-tcpm-cid-routing-00
+    docidentifier:
+    - content: draft-dubovitsky-tcpm-cid-routing-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

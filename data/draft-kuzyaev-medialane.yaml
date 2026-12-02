@@ -1,0 +1,66 @@
+---
+id: draftkuzyaevmedialane
+schema_version: v1.5.6
+formattedref:
+  content: draft-kuzyaev-medialane
+title:
+- language: en
+  script: Latn
+  content: Media Lane Protocol (MLP) Version 1
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-kuzyaev-medialane-01
+docidentifier:
+- content: draft-kuzyaev-medialane
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-01'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>The Media Lane Protocol (MLP) is an application-layer transport for
+       real-time interactive media over links that are slow, lossy, or both.
+       MLP carries three kinds of traffic -- control, media, and feedback --
+       and keeps them isolated.  A sender emits opaque, self-describing
+       media updates, paces them under a capacity it measures, and tracks
+       which updates each receiver has applied.  A receiver applies an
+       update atomically or not at all and acknowledges the window of
+       updates it holds.  MLP specifies a compact binary framing, a session
+       handshake, parking and resumption, an input path with deadline and
+       duplicate suppression, forward error correction, and a timeout
+       framework derived from the measured round-trip time.  It does not
+       define media encoding, session authentication, or a signaling
+       protocol; it runs inside an authenticated, confidential carrier such
+       as TLS, WebSocket, QUIC, or WebRTC data channels.  This document
+       defines version 1 of MLP.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-kuzyaev-medialane-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-kuzyaev-medialane-00
+    docidentifier:
+    - content: draft-kuzyaev-medialane-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-kuzyaev-medialane-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-kuzyaev-medialane-01
+    docidentifier:
+    - content: draft-kuzyaev-medialane-01
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

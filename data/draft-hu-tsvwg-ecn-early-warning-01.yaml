@@ -1,0 +1,107 @@
+---
+id: drafthutsvwgecnearlywarning01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Domain-Local Early-Warning ECN with Congestion Event Notification for WAN
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-hu-tsvwg-ecn-early-warning-01
+docidentifier:
+- content: draft-hu-tsvwg-ecn-early-warning
+  type: Internet-Draft
+- content: draft-hu-tsvwg-ecn-early-warning-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.hu-tsvwg-ecn-early-warning
+date:
+- type: published
+  at: '2026-12-01'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Jiayuan
+      - language: en
+        script: Latn
+        initial: J
+      formatted_initials:
+        language: en
+        content: J.
+      surname:
+        language: en
+        content: Hu
+      completename:
+        language: en
+        content: Jiayuan Hu
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: China Telecom
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document defines an early-warning ECN mechanism for WAN.  With
+       the growing demand for AI computing power, the computational capacity
+       of a single Artificial Intelligence Data Center (AIDC) can no longer
+       meet the requirements of large-scale model training.  This has led to
+       the emergence of cross-AIDC distributed model training, driving the
+       need for transmitting RoCEv2 packets across WANs.  AI training is
+       highly sensitive to network packet loss, where even minimal packet
+       loss can significantly degrade training efficiency.  Additionally,
+       elephant flows and extreme concurrent traffic impose higher demands
+       on network performance.
+
+       ECN provides active feedback of network congestion by marking the ECN
+       field of IP packets rather than dropping them, and is an effective
+       traffic control method.  RFC 6040 specifies how ECN is propagated
+       across IP-in-IP tunnels.  However, due to the much higher end-to-end
+       delay in WAN than in DC, and the frequent occurrence of instantaneous
+       traffic bursts in WAN, ECN marking may be triggered prematurely.
+       This document addresses these limitations with a two-threshold ECN
+       mechanism for a single managed WAN domain: a lower threshold re-marks
+       packets to ECT(1) as a domain-local early-warning signal, a higher
+       threshold marks packets to CE to indicate severe congestion, and
+       congested network devices additionally send a Congestion Event
+       Notification (CEN) to the tunnel ingress PE for prompt in-network
+       reaction.  It updates RFC 6040 to specify domain-local early-warning
+       semantics for the ECT(1) codepoint within a single managed WAN
+       domain.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-hu-tsvwg-ecn-early-warning-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-hu-tsvwg-ecn-early-warning-00
+    docidentifier:
+    - content: draft-hu-tsvwg-ecn-early-warning-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-hu-tsvwg-ecn-early-warning-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
