@@ -1,0 +1,84 @@
+---
+id: draftmorrisonconsentcontinuity00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Consent Continuity Across a Signature Algorithm Change
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-consent-continuity-00
+docidentifier:
+- content: draft-morrison-consent-continuity
+  type: Internet-Draft
+- content: draft-morrison-consent-continuity-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.morrison-consent-continuity
+date:
+- type: published
+  at: '2026-12-02'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Blake
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Morrison
+      completename:
+        language: en
+        content: Blake Morrison
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Alter Meridian Pty Ltd
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>An act an agent performs under a person's signed consent grant is
+       recorded with an address of the grant.  The address is a SHA-256
+       digest of the grant's whole signed serialisation, signature included.
+       A grant signed again under a new algorithm, as in the move to post-
+       quantum signatures, has a new address, and the records of earlier
+       acts no longer name it.  This document defines the consent digest, a
+       digest over the grant's signed payload alone.  Every signed copy of a
+       grant shares it.  This document requires every copy and renewal of a
+       grant to carry that payload unchanged, and it states what a verifier
+       checks for an act made before the change, an act made after it, and
+       an act under a grant never renewed.  A withdrawal names fields inside
+       the payload, and it therefore binds every copy.  The document builds
+       on the consent grant of the consent-settlement extension and on the
+       renewal, key binding and downgrade rules of the post-quantum profile
+       for durable signed statements.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-morrison-consent-continuity-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

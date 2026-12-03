@@ -1,0 +1,94 @@
+---
+id: draftdaswimsefanout00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: How Far Can an Agent's Authority Spread? Depth and Fan-Out Limits for Machine-to-Machine
+    Delegation Cascades
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-das-wimse-fanout-00
+docidentifier:
+- content: draft-das-wimse-fanout
+  type: Internet-Draft
+- content: draft-das-wimse-fanout-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.das-wimse-fanout
+date:
+- type: published
+  at: '2026-12-02'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Sangam
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: S.
+      surname:
+        language: en
+        content: Das
+      completename:
+        language: en
+        content: Sangam Das
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Independent
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>When an AI agent delegates to other agents or tools, authority can
+       spread in two directions: deeper (a chain of hops) and wider (many
+       parallel sub-delegations).  Several 2026 drafts and vendor guides
+       address depth: they carry a maximum hop count in the token or the
+       issuer.  Limits on fan-out (the number of children a single
+       delegation may create) were not found in the drafts and guides
+       reviewed; rate limiting and quotas are the usual operational
+       controls.  This document proposes carrying both a depth limit and a
+       fan-out budget in the authorization object and enforcing both
+       atomically at the enforcement point, so that a runaway or compromised
+       cascade is bounded by construction.  It shows how to implement this
+       with counters in tokens, an atomic budget store, attenuating token
+       formats (macaroons, Biscuit, UCAN-style chains) and gateway rate
+       limiting.
+
+       Related patent application.  This document is based on international
+       application PCT/IB2026/054453 (publication WO 2026/150381 A2), which
+       was published at WIPO PATENTSCOPE on 16 July 2026.  Full text:
+       https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2026150381
+       (also at https://patents.google.com/patent/WO2026150381A2/en).  The
+       application is a pending application only; nothing in this document
+       states or implies that any patent has been granted.  Check current
+       status only on official registers (WIPO PATENTSCOPE and national
+       patent offices).</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-das-wimse-fanout-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

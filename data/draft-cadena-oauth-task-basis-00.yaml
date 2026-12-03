@@ -1,0 +1,86 @@
+---
+id: draftcadenaoauthtaskbasis00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'The task_basis Claim: Recording the Basis on Which a Task Was Created'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-cadena-oauth-task-basis-00
+docidentifier:
+- content: draft-cadena-oauth-task-basis
+  type: Internet-Draft
+- content: draft-cadena-oauth-task-basis-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.cadena-oauth-task-basis
+date:
+- type: published
+  at: '2026-12-02'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Jairo
+      - language: en
+        script: Latn
+        initial: J
+      formatted_initials:
+        language: en
+        content: J.
+      surname:
+        language: en
+        content: Cadena
+      completename:
+        language: en
+        content: Jairo Cadena
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cadena Core Group
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>OAuth tokens can say who a task is for and which software is acting.
+       No registered claim says how the task came to be created: whether a
+       person took part, a preconfigured trigger fired, or the requesting
+       software started it itself.  Resource servers and auditors need that
+       fact to apply different scrutiny to requests that are otherwise
+       identical.
+
+       This document defines the "task_basis" JSON Web Token (JWT) claim.
+       The claim records the basis on which the issuer created a task.  It
+       has three values: "human", "schedule", and "agent".  The issuer
+       asserts the value from what it observed when the task was created,
+       and never from what a client or agent says about itself.  The value
+       is bound to a task identifier, the "txn" claim, so that a
+       continuation of the same task carries the same value across refresh
+       and OAuth 2.0 Token Exchange, and new work gets a value of its own.
+       This document also says how resource servers treat a missing value,
+       and requires that the value only ever restrict what a token allows.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-cadena-oauth-task-basis-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -1,0 +1,114 @@
+---
+id: draftwangacegfprotocol01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ACE-GF: A Generative Framework for Atomic Cryptographic Entities'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-wang-acegf-protocol-01
+docidentifier:
+- content: draft-wang-acegf-protocol
+  type: Internet-Draft
+- content: draft-wang-acegf-protocol-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.wang-acegf-protocol
+date:
+- type: published
+  at: '2026-12-03'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Jian
+      - language: en
+        script: Latn
+        initial: J
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: J. S.
+      surname:
+        language: en
+        content: Wang
+      completename:
+        language: en
+        content: Jian Sheng Wang
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: ACE Labs
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies the Atomic Cryptographic Entity Generative
+       Framework (ACE-GF), a cryptographic construction for deriving and
+       reconstructing stable cryptographic identities from user-held
+       credentials without persistent storage of a plaintext master secret.
+
+       In existing deterministic key-derivation schemes, the root secret is
+       stored long-term, and changing the secret that protects it changes
+       the derived keys.  ACE-GF keeps the identity root only in an
+       encrypted Sealed Artifact and derives all keys from it, so that the
+       credential protecting an identity can be changed without changing any
+       derived key, and keys for several cryptographic algorithms, including
+       post-quantum algorithms, are derived with explicit context
+       separation.
+
+       The framework is application-agnostic and may be applied to
+       authentication systems, distributed identities, key management, and
+       cryptographic wallets.  This document defines the core construction,
+       its security properties, and interoperability considerations;
+       application-specific profiles are defined separately.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-wang-acegf-protocol-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-wang-acegf-protocol-00
+    docidentifier:
+    - content: draft-wang-acegf-protocol-00
+      type: Internet-Draft
+      primary: true
+- type: updatedBy
+  bibitem:
+    formattedref:
+      content: draft-wang-acegf-protocol-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-wang-acegf-protocol-02
+    docidentifier:
+    - content: draft-wang-acegf-protocol-02
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-wang-acegf-protocol-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
