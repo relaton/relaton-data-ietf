@@ -1,0 +1,100 @@
+---
+id: draftnennemannwimseect01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Execution Context Tokens for Distributed Agentic Workflows
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-nennemann-wimse-ect-01
+docidentifier:
+- content: draft-nennemann-wimse-ect
+  type: Internet-Draft
+- content: draft-nennemann-wimse-ect-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.nennemann-wimse-ect
+date:
+- type: published
+  at: '2026-12-03'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Christian
+      - language: en
+        script: Latn
+        initial: C
+      formatted_initials:
+        language: en
+        content: C.
+      surname:
+        language: en
+        content: Nennemann
+      completename:
+        language: en
+        content: Christian Nennemann
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Independent Researcher
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document defines Execution Context Tokens (ECTs), a JWT-based
+       mechanism for recording task execution across distributed agentic
+       workflows.  Each ECT captures a single task, linked to predecessor
+       tasks through a directed acyclic graph (DAG).  ECTs are transported
+       in a new Execution-Context HTTP header field.  While designed for use
+       with the WIMSE architecture, ECTs are identity-framework agnostic and
+       can operate with any asymmetric key infrastructure including WIMSE
+       WIT/WPT, X.509 certificates, OAuth-based credentials, or plain JWK
+       Sets.
+
+       An ECT is a record of a task; it does not authorize anything.  It is
+       issued after the task has been performed or, for an action on an
+       external system, also before the action as a record of the attempt.
+       ECTs are intended to serve as verifiable evidence of execution, for
+       example in auditable or regulated deployments of AI-assisted
+       workflows.  ECTs support three assurance levels: Level 1 (unsigned
+       JSON), Level 2 (JOSE asymmetric signing), and Level 3 (JOSE signing
+       with an audit ledger), allowing deployments to choose the appropriate
+       trade-off between simplicity and the strength of the evidence.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-nennemann-wimse-ect-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-nennemann-wimse-ect-00
+    docidentifier:
+    - content: draft-nennemann-wimse-ect-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-nennemann-wimse-ect-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

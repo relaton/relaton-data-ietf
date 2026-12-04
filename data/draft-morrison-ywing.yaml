@@ -9,14 +9,14 @@ title:
   content: 'Y-Wing: A Three-Family Hybrid Sealed Box'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-morrison-ywing-00
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-ywing-01
 docidentifier:
 - content: draft-morrison-ywing
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-02'
+  at: '2026-12-03'
 abstract:
 - language: en
   script: Latn
@@ -28,8 +28,8 @@ abstract:
        This document specifies Y-Wing, a sealed box that encrypts one
        message to one recipient under three key encapsulations from three
        unrelated families at once: X25519 (elliptic curves), ML-KEM-1024
-       (module lattices) and Classic McEliece mceliece6688128 (binary Goppa
-       codes).  The three shared secrets, every ciphertext and every public
+       (module lattices) and HQC-5 (quasi-cyclic codes in the Hamming
+       metric).  The three shared secrets, every ciphertext and every public
        key, the two post-quantum keys by their digests, are hashed with
        SHA3-256, under a fixed label, into one content key.  That key seals
        the message with XChaCha20-Poly1305.  With SHA3-256 modelled as a
@@ -48,6 +48,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-morrison-ywing-00
     docidentifier:
     - content: draft-morrison-ywing-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-morrison-ywing-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-ywing-01
+    docidentifier:
+    - content: draft-morrison-ywing-01
       type: Internet-Draft
       primary: true
 ext:

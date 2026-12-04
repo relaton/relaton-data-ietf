@@ -1,0 +1,124 @@
+---
+id: draftnandakumarwimsedelegatorboundchains01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Delegator-Bound Delegation Chains for AI Agents
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-nandakumar-wimse-delegator-bound-chains-01
+docidentifier:
+- content: draft-nandakumar-wimse-delegator-bound-chains
+  type: Internet-Draft
+- content: draft-nandakumar-wimse-delegator-bound-chains-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.nandakumar-wimse-delegator-bound-chains
+date:
+- type: published
+  at: '2026-12-03'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Suhas
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: S.
+      surname:
+        language: en
+        content: Nandakumar
+      completename:
+        language: en
+        content: Suhas Nandakumar
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cisco
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Cullen
+      - language: en
+        script: Latn
+        initial: C
+      - language: en
+        script: Latn
+        initial: F
+      formatted_initials:
+        language: en
+        content: C. F.
+      surname:
+        language: en
+        content: Jennings
+      completename:
+        language: en
+        content: Cullen Fluffy Jennings
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cisco Systems
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Attenuated delegation chains let a verifier check, without contacting
+       any server, that no hop of a chain of AI agents holds more authority
+       than the root granted.  However, they do not show that each hop was
+       granted by the agent before it, because a child token can be signed
+       by any key the verifier accepts.
+
+       The purpose of this specification is to define an extension to
+       Delegation Tokens that requires each child token to be signed with
+       the key that its parent token confirms, so that every hop provably
+       granted the next with no authorization server in the path.  This
+       specification also defines a per-chain pseudonym for the principal, a
+       rule that rejects chains in which an agent appears twice, a rule that
+       keeps a child's audience within its parent's, and a claim that binds
+       a chain to the dialog or transaction it was issued for, and maps
+       these rules onto Delegate SD-JWT.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-nandakumar-wimse-delegator-bound-chains-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-nandakumar-wimse-delegator-bound-chains-00
+    docidentifier:
+    - content: draft-nandakumar-wimse-delegator-bound-chains-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-nandakumar-wimse-delegator-bound-chains-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

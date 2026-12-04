@@ -10,14 +10,14 @@ title:
     Tool Calls'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-correctover-ccs-10
+  content: https://datatracker.ietf.org/doc/html/draft-correctover-ccs-11
 docidentifier:
 - content: draft-correctover-ccs
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-10-07'
+  at: '2026-12-03'
 abstract:
 - language: en
   script: Latn
@@ -29,7 +29,12 @@ abstract:
        conform to at runtime.  The framework defines a receipt format with
        Ed25519 signatures, three verdict values (allow, deny, escalate) and
        four executor lifecycle states (confirmed, dispatched, indeterminate,
-       unknown), and normative requirements for implementations.
+       unknown), and normative requirements for implementations.  The
+       conformance-methodology part of the framework (fixed-vector
+       divergence baselines over independent implementations) is algorithm-
+       family-agnostic and is instantiated for both the Ed25519 family and,
+       as of this revision, the NIST post-quantum signature family (ML-DSA,
+       SLH-DSA).
 
        This revision makes the document self-contained for publication: the
        related AEB and CAID specifications are reclassified as Informative
@@ -172,6 +177,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-correctover-ccs-10
     docidentifier:
     - content: draft-correctover-ccs-10
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-correctover-ccs-11
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-correctover-ccs-11
+    docidentifier:
+    - content: draft-correctover-ccs-11
       type: Internet-Draft
       primary: true
 ext:

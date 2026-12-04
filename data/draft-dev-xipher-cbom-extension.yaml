@@ -6,28 +6,42 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: Output Schema Based on Cryptographic Bill of Materials (CBoM) for Post-Quantum
-    Cryptography Usage
+  content: Post-Quantum Migration Recommendations for Building Cryptographic Asset
+    Inventory
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-dev-xipher-cbom-extension-00
+  content: https://datatracker.ietf.org/doc/html/draft-dev-xipher-cbom-extension-01
 docidentifier:
 - content: draft-dev-xipher-cbom-extension
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-04-20'
+  at: '2026-12-04'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document defines an output schema for inventorying cryptographic
-       assets based on Cryptographic Bill of Materials (CBoM).  It
-       highlights key differences between an inventoring schema and CBoM,
-       identifies gaps, and proposes a unified schema that can leverage
-       existing CycloneDX parameters to create a usable cryptographic asset
-       inventory.</p>
+    <p>Organizations preparing to migrate to post-quantum cryptography (PQC)
+       first need to understand where cryptography is used, what function it
+       performs, which assets depend on it, and who is responsible for those
+       assets.  A Cryptographic Bill of Materials (CBoM) provides a
+       structured representation of cryptographic components and their
+       properties.  However, component-level cryptographic information alone
+       may not provide the organizational and operational context needed to
+       assess risk, assign responsibility, prioritize remediation, and
+       manage a PQC migration across an organization.
+
+       This document provides guidelines for using and extending CBoM
+       information to support an organization-level Cryptographic Asset
+       Inventory (CAI), with particular consideration for PQC migration.  It
+       identifies additional information useful for application and
+       ownership mapping, relationships between cryptographic elements,
+       compliance assessment, PQC readiness, and migration prioritization.
+       An illustrative information structure and a mapping to existing
+       CycloneDX CBoM fields are also provided.  The illustrative structure
+       demonstrates one possible implementation of these guidelines and does
+       not prescribe a particular schema or serialization.</p>
 relation:
 - type: includes
   bibitem:
@@ -38,6 +52,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-dev-xipher-cbom-extension-00
     docidentifier:
     - content: draft-dev-xipher-cbom-extension-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-dev-xipher-cbom-extension-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-dev-xipher-cbom-extension-01
+    docidentifier:
+    - content: draft-dev-xipher-cbom-extension-01
       type: Internet-Draft
       primary: true
 ext:
