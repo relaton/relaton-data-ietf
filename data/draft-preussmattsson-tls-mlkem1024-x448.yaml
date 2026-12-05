@@ -6,34 +6,36 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: Post-Quantum Hybrid ML-KEM-1024/X448 Key Agreement for TLS 1.3
+  content: Post-Quantum Hybrid ML-KEM/X448 Key Agreement for TLS 1.3
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-preussmattsson-tls-mlkem1024-x448-03
+  content: https://datatracker.ietf.org/doc/html/draft-preussmattsson-tls-mlkem1024-x448-04
 docidentifier:
 - content: draft-preussmattsson-tls-mlkem1024-x448
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-03'
+  at: '2026-12-05'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document defines a post-quantum/traditional hybrid key exchange
-       algorithm for TLS 1.3 that combines ML-KEM-1024 with X448:
-       MLKEM1024X448.  The algorithm provides a hybrid key exchange option
-       targeting a higher security level than X25519MLKEM768, matching the
-       security level of AES-256 and ChaCha20.  A large security margin can
-       protect against future cryptanalytic advances, misuse, and
-       implementation errors.  Compared with P-curves offering a similar
-       security level, X448 is significantly faster and provides greater
-       implementation robustness.  A FIPS-validated implementation of
-       MLKEM1024X448 ensures that the ML-KEM-1024 component is FIPS-
-       validated.  The algorithm defined in this document is intended for
-       use with TLS 1.3, DTLS 1.3, and QUIC and follows the general hybrid
-       key exchange construction defined for TLS 1.3.</p>
+    <p>This document defines two post-quantum/traditional hybrid key
+       exchange algorithms for TLS 1.3 that combine ML-KEM with X448:
+       MLKEM1024X448 and MLKEM768X448.  MLKEM1024X448 targets a higher
+       security level than X25519MLKEM768, matching the security level of
+       AES-256 and ChaCha20.  MLKEM768X448 provides the same post-quantum
+       security level as X25519MLKEM768 but a higher classical security
+       level.  A large security margin can protect against future
+       cryptanalytic advances, misuse, and implementation errors.  Compared
+       with P-curves offering a similar security level, X448 is
+       significantly faster and provides greater implementation robustness.
+       A FIPS-validated implementation of MLKEM1024X448 or MLKEM768X448
+       ensures that the ML-KEM component is FIPS-validated.  The algorithms
+       defined in this document are intended for use with TLS 1.3, DTLS 1.3,
+       and QUIC and follow the general hybrid key exchange construction
+       defined for TLS 1.3.</p>
 relation:
 - type: includes
   bibitem:
@@ -77,6 +79,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-preussmattsson-tls-mlkem1024-x448-03
     docidentifier:
     - content: draft-preussmattsson-tls-mlkem1024-x448-03
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-preussmattsson-tls-mlkem1024-x448-04
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-preussmattsson-tls-mlkem1024-x448-04
+    docidentifier:
+    - content: draft-preussmattsson-tls-mlkem1024-x448-04
       type: Internet-Draft
       primary: true
 ext:

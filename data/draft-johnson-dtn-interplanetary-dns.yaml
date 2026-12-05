@@ -6,17 +6,17 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: An Interplanetary DNS Model
+  content: An Interplanetary Forward DNS Model for the Solar System Internet
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-johnson-dtn-interplanetary-dns-04
+  content: https://datatracker.ietf.org/doc/html/draft-johnson-dtn-interplanetary-dns-05
 docidentifier:
 - content: draft-johnson-dtn-interplanetary-dns
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2025-03-20'
+  at: '2026-12-04'
 abstract:
 - language: en
   script: Latn
@@ -26,17 +26,20 @@ abstract:
        in scope.  One such case, Internet naming, presents particular
        challenges when considering a multi-planet civilization.  Proper
        operation of terrestrial DNS services and clients require constant,
-       reasonably low latency connectivity to operate properly.  These
-       conditions are distinctly not present when considering interplanetary
-       links; high latency and frequent disruption due to space weather
-       events and general link availability prevail.  To overcome these
-       challenges in space networking, a delay and distruption tolerant
-       (DTN) suite of protocols has been developed based on a store and
-       forward mechanism, Bundle Protocol(BP).  This DTN network, which
-       optimizes to ensure bundle delivery, does not allow for end to end
-       encapsulation of IP packets beyond terrestrial boundaries, as the
-       latency still creates issues completing network transactions, even in
-       the unlikely event of continuous link availability.</p>
+       reasonably low latency connectivity.  These conditions are distinctly
+       not present when considering interplanetary links; high latency and
+       frequent disruption due to space weather events and general link
+       availability prevail.  To overcome these challenges in space
+       networking, a delay and distruption tolerant (DTN) suite of protocols
+       has been developed based on a store and forward mechanism, Bundle
+       Protocol(BP).  This DTN network, which optimizes to ensure bundle
+       delivery, allows for end to end encapsulation of IP packets beyond
+       terrestrial boundaries, however this is inadvisable as the transport
+       and applications layers above IP are still subject to the latency
+       which creates issues completing network transactions, even in the
+       unlikely event of continuous link availability.  DNS in particular is
+       one service which fails to function at high latency, and under
+       disrupted link conditions.</p>
 relation:
 - type: includes
   bibitem:
@@ -91,6 +94,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-johnson-dtn-interplanetary-dns-04
     docidentifier:
     - content: draft-johnson-dtn-interplanetary-dns-04
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-johnson-dtn-interplanetary-dns-05
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-johnson-dtn-interplanetary-dns-05
+    docidentifier:
+    - content: draft-johnson-dtn-interplanetary-dns-05
       type: Internet-Draft
       primary: true
 ext:

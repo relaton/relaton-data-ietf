@@ -1,0 +1,47 @@
+---
+id: draftdogrucedulonpqhybrid
+schema_version: v1.5.6
+formattedref:
+  content: draft-dogru-cedulon-pq-hybrid
+title:
+- language: en
+  script: Latn
+  content: Hybrid Ed25519 and ML-DSA-87 Signatures for Cedulon Receipts and Checkpoints
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-00
+docidentifier:
+- content: draft-dogru-cedulon-pq-hybrid
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-05'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies an optional second signature on the spend
+       receipts and epoch checkpoints of the Cedulon core document (draft-
+       dogru-cedulon-core).  The nested object keeps the core profile,
+       including its Ed25519 signature.  A wrapper adds one ML-DSA-87
+       COSE_Sign1 over the same payload and binds that signature to the
+       classic COSE bytes.  A verifier that does not implement this profile
+       is given the nested object.  It does not read the wrapper.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-dogru-cedulon-pq-hybrid-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-00
+    docidentifier:
+    - content: draft-dogru-cedulon-pq-hybrid-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
