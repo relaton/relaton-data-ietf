@@ -1,0 +1,98 @@
+---
+id: draftdogrucedulonpqhybrid01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Hybrid Ed25519 and ML-DSA-87 Signatures for Cedulon Receipts and Checkpoints
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-01
+docidentifier:
+- content: draft-dogru-cedulon-pq-hybrid
+  type: Internet-Draft
+- content: draft-dogru-cedulon-pq-hybrid-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.dogru-cedulon-pq-hybrid
+date:
+- type: published
+  at: '2026-12-06'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Emek
+      - language: en
+        script: Latn
+        initial: E
+      - language: en
+        script: Latn
+        initial: C
+      formatted_initials:
+        language: en
+        content: E. C.
+      surname:
+        language: en
+        content: Doğru
+      completename:
+        language: en
+        content: Emek Can Doğru
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: VERAX TEKNOLOJI LIMITED SIRKETI
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies an optional second signature on the spend
+       receipts and epoch checkpoints of the Cedulon core document (draft-
+       dogru-cedulon-core).  The nested object keeps the core profile,
+       including its Ed25519 signature.  A wrapper adds one ML-DSA-87
+       COSE_Sign1 over the same payload and binds that signature to the
+       classic COSE bytes.  A verifier that does not implement this profile
+       is given the nested object.  It does not read the wrapper.
+
+       Receipts and checkpoints are audit records that may be retained for
+       years.  Under a hybrid policy, a verifier accepts a hybrid receipt or
+       checkpoint only when both signatures verify under pinned keys, so an
+       attacker who can forge Ed25519 signatures, for example with a
+       cryptographically relevant quantum computer, cannot by that alone
+       obtain acceptance of new claims.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-dogru-cedulon-pq-hybrid-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-00
+    docidentifier:
+    - content: draft-dogru-cedulon-pq-hybrid-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-dogru-cedulon-pq-hybrid-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -1,0 +1,98 @@
+---
+id: draftsanderopentabspasskey01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Open Tabs Passkey Authorization
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-sander-open-tabs-passkey-01
+docidentifier:
+- content: draft-sander-open-tabs-passkey
+  type: Internet-Draft
+- content: draft-sander-open-tabs-passkey-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.sander-open-tabs-passkey
+date:
+- type: published
+  at: '2026-12-06'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Nicholas
+      - language: en
+        script: Latn
+        initial: "N"
+      formatted_initials:
+        language: en
+        content: N.
+      surname:
+        language: en
+        content: Sander
+      completename:
+        language: en
+        content: Nicholas Sander
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Independent
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>A buyer can use a passkey to give a purchasing agent a bounded
+       mandate.  A seller checking that mandate needs to know who approved
+       it, which account will enforce it, and whether it was still valid
+       when the buyer committed to the order.  This document specifies OT-
+       PASSKEY-2, an optional, portable WebAuthn authorization profile for
+       Open Tabs.  It binds a P-256 approval to the exact command,
+       deployment, authority revision, nonce and expiry.  The agent signs
+       subsequent purchases with its own Ed25519 key.  A seller can verify
+       the original approval after the buyer replaces that agent.
+
+       A settlement system can instead enforce the buyer's authority through
+       its own account and wallet instructions.  This document distinguishes
+       evidence from that path from a portable passkey assertion.  The
+       approved commercial agreement fixes how a particular amount becomes
+       payable, who backs it and who owes it.  A spending ceiling is
+       permission to incur an expense under those conditions; it is not an
+       approved invoice.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-sander-open-tabs-passkey-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-sander-open-tabs-passkey-00
+    docidentifier:
+    - content: draft-sander-open-tabs-passkey-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-sander-open-tabs-passkey-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

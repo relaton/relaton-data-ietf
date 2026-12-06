@@ -9,14 +9,14 @@ title:
   content: Hybrid Ed25519 and ML-DSA-87 Signatures for Cedulon Receipts and Checkpoints
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-00
+  content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-01
 docidentifier:
 - content: draft-dogru-cedulon-pq-hybrid
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-05'
+  at: '2026-12-06'
 abstract:
 - language: en
   script: Latn
@@ -27,7 +27,14 @@ abstract:
        including its Ed25519 signature.  A wrapper adds one ML-DSA-87
        COSE_Sign1 over the same payload and binds that signature to the
        classic COSE bytes.  A verifier that does not implement this profile
-       is given the nested object.  It does not read the wrapper.</p>
+       is given the nested object.  It does not read the wrapper.
+
+       Receipts and checkpoints are audit records that may be retained for
+       years.  Under a hybrid policy, a verifier accepts a hybrid receipt or
+       checkpoint only when both signatures verify under pinned keys, so an
+       attacker who can forge Ed25519 signatures, for example with a
+       cryptographically relevant quantum computer, cannot by that alone
+       obtain acceptance of new claims.</p>
 relation:
 - type: includes
   bibitem:
@@ -38,6 +45,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-00
     docidentifier:
     - content: draft-dogru-cedulon-pq-hybrid-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-dogru-cedulon-pq-hybrid-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-dogru-cedulon-pq-hybrid-01
+    docidentifier:
+    - content: draft-dogru-cedulon-pq-hybrid-01
       type: Internet-Draft
       primary: true
 ext:
