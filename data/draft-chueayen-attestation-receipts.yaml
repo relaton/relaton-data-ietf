@@ -9,14 +9,14 @@ title:
   content: Enforcement Attestation Receipts for AI Inference and Agent Action Decisions
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-chueayen-attestation-receipts-05
+  content: https://datatracker.ietf.org/doc/html/draft-chueayen-attestation-receipts-06
 docidentifier:
 - content: draft-chueayen-attestation-receipts
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-10-25'
+  at: '2026-12-07'
 abstract:
 - language: en
   script: Latn
@@ -24,7 +24,7 @@ abstract:
     <p>This document specifies two compact JSON records, signed with Ed25519
        and verifiable offline under a pinned public key.  The first is an
        attestation receipt for an AI inference decision, binding an outcome
-       to a request hash.  The second, added in this revision, is an action
+       to a request hash.  The second, added in revision -04, is an action
        record: the decision an enforcement point takes before an agent's
        proposed tool call or other state-changing action runs, whether that
        decision is to allow or to refuse.  An action record is signed by the
@@ -33,9 +33,12 @@ abstract:
        describes how a human approval can be bound to exact action values
        with single use and expiry, how either record could be carried as a
        COSE_Sign1 Signed Statement and registered with a SCITT Transparency
-       Service, and where the current format does not yet do so.  Both
-       formats are intended for settings where an operator-controlled log is
-       not, on its own, sufficient evidence of the decision.</p>
+       Service, and the scope of that option.  This revision adds an
+       optional detached companion that carries a post-quantum ML-DSA
+       signature (FIPS 204) over the exact bytes of either record, leaving
+       both record formats unchanged.  Both formats are intended for
+       settings where an operator-controlled log is not, on its own,
+       sufficient evidence of the decision.</p>
 relation:
 - type: includes
   bibitem:
@@ -101,6 +104,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-chueayen-attestation-receipts-05
     docidentifier:
     - content: draft-chueayen-attestation-receipts-05
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-chueayen-attestation-receipts-06
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-chueayen-attestation-receipts-06
+    docidentifier:
+    - content: draft-chueayen-attestation-receipts-06
       type: Internet-Draft
       primary: true
 ext:

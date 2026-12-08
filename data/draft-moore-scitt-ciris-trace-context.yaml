@@ -6,18 +6,17 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: 'Context Manifests for the CIRIS Agent Trace: Prompt Context Provenance
-    for AI Agent Decision Traces'
+  content: 'Context Manifests: Prompt Context Provenance for AI Agent Decision Traces'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-moore-scitt-ciris-trace-context-00
+  content: https://datatracker.ietf.org/doc/html/draft-moore-scitt-ciris-trace-context-01
 docidentifier:
 - content: draft-moore-scitt-ciris-trace-context
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-20'
+  at: '2026-12-07'
 abstract:
 - language: en
   script: Latn
@@ -39,10 +38,10 @@ abstract:
        stubs that stand in for text withheld from a stage, and the checks a
        verifier runs against the manifest and against the bytes actually
        sent.  It states the safety properties of the policy as invariants
-       checked by a model checker.  The context manifest is the
-       context_manifest member of the LLM_CALL event of the CIRIS agent
-       trace, carried in a CEG trace row; it can also be the payload of any
-       SCITT signed statement.</p>
+       checked by a model checker.  The context manifest is self-contained
+       and independent of any trace format: it can be the payload of a SCITT
+       Signed Statement, or a member of any agent trace.  One binding, to
+       the CIRIS agent trace, is given in this document.</p>
 relation:
 - type: includes
   bibitem:
@@ -53,6 +52,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-moore-scitt-ciris-trace-context-00
     docidentifier:
     - content: draft-moore-scitt-ciris-trace-context-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-moore-scitt-ciris-trace-context-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-moore-scitt-ciris-trace-context-01
+    docidentifier:
+    - content: draft-moore-scitt-ciris-trace-context-01
       type: Internet-Draft
       primary: true
 ext:

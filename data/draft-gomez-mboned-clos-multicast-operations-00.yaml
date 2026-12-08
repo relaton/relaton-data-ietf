@@ -1,0 +1,84 @@
+---
+id: draftgomezmbonedclosmulticastoperations00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Operational Considerations for IP Multicast in Clos Data Center Fabrics
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-gomez-mboned-clos-multicast-operations-00
+docidentifier:
+- content: draft-gomez-mboned-clos-multicast-operations
+  type: Internet-Draft
+- content: draft-gomez-mboned-clos-multicast-operations-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.gomez-mboned-clos-multicast-operations
+date:
+- type: published
+  at: '2026-12-07'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        initial: J
+      - language: en
+        script: Latn
+        initial: D
+      formatted_initials:
+        language: en
+        content: J. D.
+      surname:
+        language: en
+        content: Gómez
+      completename:
+        language: en
+        content: Jesús David Gómez
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Independent
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Clos (spine-leaf) fabrics are the common way to build data center
+       networks, including networks for AI workloads.  They offer many
+       equal-cost paths between any two leaf nodes.  Native IP multicast
+       routed with Protocol Independent Multicast (PIM) does not use those
+       paths the way unicast does, and some of the resulting behavior is
+       hard to see and hard to diagnose.  This document describes
+       operational considerations for running native IP multicast in a Clos
+       fabric: how the choice among equal-cost upstream neighbors determines
+       how many copies of a flow cross the fabric, what happens when the set
+       of equal-cost neighbors changes, and what operational state an
+       operator needs to diagnose both.  It also introduces the question of
+       where to place the Rendezvous Point in fabrics whose top tier is
+       split into planes.  Each case is accompanied by a reference topology
+       that reproduces it.  This document does not define any protocol
+       changes.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-gomez-mboned-clos-multicast-operations-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

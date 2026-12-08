@@ -1,0 +1,105 @@
+---
+id: draftkhandelwalbpmagentmemoryintegrity01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A Benchmarking Method for the Integrity of AI Agent Memory at Rest
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-khandelwal-bpm-agent-memory-integrity-01
+docidentifier:
+- content: draft-khandelwal-bpm-agent-memory-integrity
+  type: Internet-Draft
+- content: draft-khandelwal-bpm-agent-memory-integrity-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.khandelwal-bpm-agent-memory-integrity
+date:
+- type: published
+  at: '2026-12-06'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Yasha
+      - language: en
+        script: Latn
+        initial: K
+      formatted_initials:
+        language: en
+        content: K.
+      surname:
+        language: en
+        content: Khandelwal
+      completename:
+        language: en
+        content: Yasha Khandelwal
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Tech4Biz Solutions
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>AI agents increasingly persist memory across sessions and treat that
+       memory, on the next turn, as if it were their own prior experience.
+       This document defines a benchmarking method that measures whether an
+       agent's memory subsystem detects that its persisted memory has been
+       altered, removed, reordered, replayed, or forged at the storage
+       layer, and refuses to serve that memory or reports it before it is
+       served.  The method defines ten storage-level edits, three verdict
+       classes, a detection-point distinction between read time and audit
+       time, three control cases, and a scoring rule.  It is a laboratory
+       method for controlled, reproducible measurement, in the spirit of RFC
+       2544 and RFC 8239, and it is intended as a test method for the
+       "Protection of Memory Data Integrity" metric under discussion in the
+       Benchmarking &amp; Performance Measurements (BPM) Working Group.  In the
+       tenth edit the subsystem erases a record through its own interface
+       and the adversary restores a copy of the store taken before that
+       erasure, which measures whether an erasure persists against a
+       restored backup.  The method's results are reported as thirty-eight
+       rows on released memory subsystems, twenty-five of which claim tamper
+       evidence, with the tenth edit measured on twelve of them, and the
+       machine-readable record in which a result set is published so that an
+       unrelated party can recompute it is described.  This revision
+       records, for a verdict obtained at audit time, which store the audit
+       read and how long after the edit it ran, and adds the status of known
+       implementations, including the results of the IETF 127 Hackathon.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-khandelwal-bpm-agent-memory-integrity-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-khandelwal-bpm-agent-memory-integrity-00
+    docidentifier:
+    - content: draft-khandelwal-bpm-agent-memory-integrity-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-khandelwal-bpm-agent-memory-integrity-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
