@@ -10,14 +10,14 @@ title:
     Web Applications
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-ayoub-http-client-only-processing-01
+  content: https://datatracker.ietf.org/doc/html/draft-ayoub-http-client-only-processing-02
 docidentifier:
 - content: draft-ayoub-http-client-only-processing
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-07'
+  at: '2026-12-08'
 abstract:
 - language: en
   script: Latn
@@ -28,19 +28,22 @@ abstract:
        supplied files to remote servers.  However, HTTP currently lacks a
        machine-readable response header allowing an origin to publish an
        auditable declaration of client-only payload handling that automated
-       verifiers and browser extensions can cross-check against accompanying
-       transport and Content Security Policy (CSP) constraints.
+       verifiers and browser extensions can cross-check against an
+       enforceable Content Security Policy (CSP) and Subresource Integrity
+       (SRI) isolation profile.
 
-       This individual Internet-Draft specifies the proposed Client-Only-
-       Processing HTTP response header field—encoded using the RFC 9651
-       Structured Field Dictionary syntax—together with an optional /.well-
-       known/client-only-processing.json artifact manifest and deterministic
-       verification rules.  Crucially, RFC 9651 defines only the wire
-       syntax, and the presence of the header alone is an unverified self-
-       declaration that does not constitute proof of non-upload; it becomes
-       meaningful only when independently audited against CSP directives,
-       caching consistency, runtime egress channels, and cryptographic
-       artifact digests.</p>
+       This individual Internet-Draft specifies a two-layer model: the
+       declarative Client-Only-Processing HTTP response header field—encoded
+       using the RFC 9651 Structured Field Dictionary syntax—together with
+       an optional /.well-known/client-only-processing.json artifact
+       manifest and a normative CSP + SRI + sandbox isolation profile.
+       Crucially, RFC 9651 defines only the wire syntax, and the presence of
+       the header alone is an unverified self-declaration that does not
+       constitute proof of non-upload; it becomes meaningful only when
+       independently audited against strict CSP directives (including
+       navigation-exfiltration containment), hash-pinned script and
+       WebAssembly digests, caching consistency, and explicit trust
+       boundaries.</p>
 relation:
 - type: includes
   bibitem:
@@ -62,6 +65,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-ayoub-http-client-only-processing-01
     docidentifier:
     - content: draft-ayoub-http-client-only-processing-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-ayoub-http-client-only-processing-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-ayoub-http-client-only-processing-02
+    docidentifier:
+    - content: draft-ayoub-http-client-only-processing-02
       type: Internet-Draft
       primary: true
 ext:

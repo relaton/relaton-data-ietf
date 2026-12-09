@@ -1,0 +1,89 @@
+---
+id: drafthuidr4map6aspathvalidation00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: AS_PATH Verification for 4map6 Mapping Routes
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-hu-idr-4map6-aspath-validation-00
+docidentifier:
+- content: draft-hu-idr-4map6-aspath-validation
+  type: Internet-Draft
+- content: draft-hu-idr-4map6-aspath-validation-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.hu-idr-4map6-aspath-validation
+date:
+- type: published
+  at: '2026-12-07'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Jiayuan
+      - language: en
+        script: Latn
+        initial: J
+      formatted_initials:
+        language: en
+        content: J.
+      surname:
+        language: en
+        content: Hu
+      completename:
+        language: en
+        content: Jiayuan Hu
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: China Telecom
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>The 4map6 extension to BGP advertises IPv4/IPv6 mapping rules across
+       an IPv6-only underlay.  Together with the mapping rule, the egress PE
+       copies the Origin ASN and the AS_PATH of the original IPv4 route into
+       the ATTR_SET attribute.  The receiving procedures of the 4map6
+       extension check the reachability of the IPv6 mapping prefix, but the
+       carried IPv4 routing information is not verified by any procedure of
+       the 4map6 extension.
+
+       This document specifies verification procedures for the embedded IPv4
+       routing information of 4map6 routes at ingress PEs.  It defines the
+       verification inputs and their order, and applies existing mechanisms
+       to these inputs: Mapping Origin Validation (MOV) for the mapping
+       authorization, Route Origin Validation (ROV) for the embedded Origin
+       ASN, and ASPA-based AS_PATH validation for the embedded AS_PATH.  It
+       also defines a consistency check between the embedded Origin ASN and
+       the embedded AS_PATH, and describes how the Only To Customer (OTC)
+       attribute is processed in this context.
+
+       The document does not define new BGP attributes, new RPKI objects, or
+       any change to the semantics of AS_PATH or ATTR_SET.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-hu-idr-4map6-aspath-validation-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

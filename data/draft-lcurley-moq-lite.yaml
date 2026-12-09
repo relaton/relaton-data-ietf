@@ -9,24 +9,26 @@ title:
   content: Media over QUIC - Lite
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-lite-06
+  content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-lite-07
 docidentifier:
 - content: draft-lcurley-moq-lite
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-09-24'
+  at: '2026-12-08'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>moq-lite is designed to fanout live content 1-&gt;N across the internet.
-       It leverages QUIC to prioritize important content, avoiding head-of-
-       line blocking while respecting encoding dependencies.  While
-       primarily designed for media, the transport is payload agnostic and
-       can be proxied by relays/CDNs without knowledge of codecs,
-       containers, or encryption keys.</p>
+    <p>moq-lite is a real-time 1-to-N live content delivery protocol over
+       QUIC, WebTransport, and QMux.  It splits data into Broadcasts,
+       Tracks, Groups, and Frames so relays can fan out, cache, prioritize,
+       and drop stale content without head-of-line blocking or inspecting
+       application payloads.  Version 07 adds timestamp-addressed groups,
+       multi-range subscriptions, path-vector relay routing, in-band
+       authorization grants, track listings, per-group DEFLATE compression,
+       and datagram tracks.</p>
 relation:
 - type: includes
   bibitem:
@@ -103,6 +105,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-lite-06
     docidentifier:
     - content: draft-lcurley-moq-lite-06
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-lcurley-moq-lite-07
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-lite-07
+    docidentifier:
+    - content: draft-lcurley-moq-lite-07
       type: Internet-Draft
       primary: true
 ext:

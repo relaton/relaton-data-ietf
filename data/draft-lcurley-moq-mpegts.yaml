@@ -9,14 +9,14 @@ title:
   content: MoQ MPEG-TS Catalog Extension
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-mpegts-00
+  content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-mpegts-01
 docidentifier:
 - content: draft-lcurley-moq-mpegts
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-09-24'
+  at: '2026-12-08'
 abstract:
 - language: en
   script: Latn
@@ -24,11 +24,12 @@ abstract:
     <p>This document defines the mpegts catalog section, which records what
        demultiplexing an MPEG-2 Transport Stream [mpeg2] into a MoQ
        broadcast would otherwise lose: each track's PID and PMT descriptors,
-       the program identity, the service information tables, and a carriage
-       record for every elementary stream the publisher did not decode.  It
-       is a root member of either the hang catalog [hang] or the MSF catalog
-       [msf], so a subscriber that ignores it still plays the broadcast and
-       one that reads it can rebuild the source multiplex.</p>
+       program identity, service information tables, and carriage records
+       for undecoded elementary streams.  It sits as a root member of either
+       a hang [hang] or MSF [msf] catalog so players ignoring it still play
+       media while consumers reading it can rebuild the source multiplex.
+       The same section can name a passthrough track carrying the multiplex
+       whole.  MSF catalogs list it as MSFTS [msfts].</p>
 relation:
 - type: includes
   bibitem:
@@ -39,6 +40,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-mpegts-00
     docidentifier:
     - content: draft-lcurley-moq-mpegts-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-lcurley-moq-mpegts-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-mpegts-01
+    docidentifier:
+    - content: draft-lcurley-moq-mpegts-01
       type: Internet-Draft
       primary: true
 ext:

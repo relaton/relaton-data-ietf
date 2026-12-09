@@ -6,32 +6,31 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: MoQ Object Timestamp Extension
+  content: MoQ ID Timestamps
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-timestamp-01
+  content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-timestamp-02
 docidentifier:
 - content: draft-lcurley-moq-timestamp
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-08-03'
+  at: '2026-12-08'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document specifies the transport-level use of the TIMESTAMP and
-       TIMESCALE properties registered by [loc], independent of the LOC
-       container itself.  A track-level Timescale property establishes the
-       units, and an object-level Timestamp property carries the
-       presentation time of each object.  Exposing media time to the
-       transport lets relays make consistent age-based decisions (e.g.
-       dropping stale objects) without parsing the media container, and it
-       remains consistent across hops regardless of buffering or jitter.  No
-       new code points are requested: an endpoint implementing this document
-       is on the wire indistinguishable from a LOC endpoint that carries
-       only these two properties.</p>
+    <p>This document specifies how a [moqt] track carries transport-level
+       decode timestamps in its Group IDs and Object IDs using two MOQ
+       Properties: ID_TIMESCALE (0x40B70, Track scope) and TIMESTAMP_TIE
+       (0x40B72, Object scope).  On a track declaring ID_TIMESCALE, each
+       Group ID is the group's start time and each object's timestamp is
+       Group ID + Object ID - TIMESTAMP_TIE (with absent TIMESTAMP_TIE equal
+       to 0).  Exposing media time in IDs avoids per-object property
+       overhead in the common case, coexists cleanly with [loc], and lets
+       relays make consistent age-based drop decisions without inspecting
+       payloads.</p>
 relation:
 - type: includes
   bibitem:
@@ -53,6 +52,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-timestamp-01
     docidentifier:
     - content: draft-lcurley-moq-timestamp-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-lcurley-moq-timestamp-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-timestamp-02
+    docidentifier:
+    - content: draft-lcurley-moq-timestamp-02
       type: Internet-Draft
       primary: true
 ext:

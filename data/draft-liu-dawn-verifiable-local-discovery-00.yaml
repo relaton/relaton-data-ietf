@@ -1,0 +1,133 @@
+---
+id: draftliudawnverifiablelocaldiscovery00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Verifiable Discovery of Local AI Agents
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-liu-dawn-verifiable-local-discovery-00
+docidentifier:
+- content: draft-liu-dawn-verifiable-local-discovery
+  type: Internet-Draft
+- content: draft-liu-dawn-verifiable-local-discovery-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.liu-dawn-verifiable-local-discovery
+date:
+- type: published
+  at: '2026-12-08'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Xiang
+      - language: en
+        script: Latn
+        initial: X
+      formatted_initials:
+        language: en
+        content: X.
+      surname:
+        language: en
+        content: Liu
+      completename:
+        language: en
+        content: Xiang Liu
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Pengcheng Laboratory
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        initial: "Y"
+      formatted_initials:
+        language: en
+        content: Y.
+      surname:
+        language: en
+        content: Zhang
+      completename:
+        language: en
+        content: Yu Zhang
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Pengcheng Laboratory
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Meiling
+      - language: en
+        script: Latn
+        initial: M
+      formatted_initials:
+        language: en
+        content: M.
+      surname:
+        language: en
+        content: Chen
+      completename:
+        language: en
+        content: Meiling Chen
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: China Mobile
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Discovering AI agents with names requires exchanging minimum public
+       discovery information with integrity protection.  However, local
+       agent advertisements sent via DNS-Based Service Discovery (DNS-SD)
+       over Multicast DNS (mDNS), or relayed through Discovery Proxies and
+       the Service Registration Protocol (SRP), do not provide end-to-end
+       authorization binding from the operator's domain to discovering
+       clients for advertised metadata and endpoints.
+
+       This document defines the "anchor" discovery parameter and an
+       application-layer client verification procedure for operator-managed
+       local AI agents.  A local agent advertises an "anchor" domain name
+       pointing to its authoritative, DNSSEC-signed Service Binding (SVCB)
+       records.  A client verifies the advertised discovery parameters
+       against those signed records and authenticates the local endpoint as
+       the anchor name using DANE or certificate validation, requiring no
+       wire-format changes to mDNS, DNS-SD, DNSSEC, DANE, TLS, or agent
+       protocols.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-liu-dawn-verifiable-local-discovery-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -1,0 +1,85 @@
+---
+id: draftlcurleymoqmpegts01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: MoQ MPEG-TS Catalog Extension
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-mpegts-01
+docidentifier:
+- content: draft-lcurley-moq-mpegts
+  type: Internet-Draft
+- content: draft-lcurley-moq-mpegts-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.lcurley-moq-mpegts
+date:
+- type: published
+  at: '2026-12-08'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Luke
+      - language: en
+        script: Latn
+        initial: L
+      formatted_initials:
+        language: en
+        content: L.
+      surname:
+        language: en
+        content: Curley
+      completename:
+        language: en
+        content: Luke Curley
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document defines the mpegts catalog section, which records what
+       demultiplexing an MPEG-2 Transport Stream [mpeg2] into a MoQ
+       broadcast would otherwise lose: each track's PID and PMT descriptors,
+       program identity, service information tables, and carriage records
+       for undecoded elementary streams.  It sits as a root member of either
+       a hang [hang] or MSF [msf] catalog so players ignoring it still play
+       media while consumers reading it can rebuild the source multiplex.
+       The same section can name a passthrough track carrying the multiplex
+       whole.  MSF catalogs list it as MSFTS [msfts].</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-lcurley-moq-mpegts-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-lcurley-moq-mpegts-00
+    docidentifier:
+    - content: draft-lcurley-moq-mpegts-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-lcurley-moq-mpegts-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
