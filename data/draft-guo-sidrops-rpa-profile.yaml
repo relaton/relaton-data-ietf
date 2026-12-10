@@ -9,27 +9,31 @@ title:
   content: A Profile for Route Path Authorizations (RPAs)
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-guo-sidrops-rpa-profile-02
+  content: https://datatracker.ietf.org/doc/html/draft-guo-sidrops-rpa-profile-03
 docidentifier:
 - content: draft-guo-sidrops-rpa-profile
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-06-07'
+  at: '2026-12-08'
 abstract:
 - language: en
   script: Latn
   content: |-
     <p>This document defines a Cryptographic Message Syntax (CMS) protected
-       content type for Route Path Authorizations (RPA) objects used in
-       Resource Public Key Infrastructure (RPKI).  An RPA is a digitally
-       signed object that provides a means of verifying whether an IP
-       address block is received from AS a to AS b and announced from AS b
-       to AS c.  When validated, an RPA's eContent can be used for the
-       detection and mitigation of route hijacking, especially providing
-       protection for the AS_PATH attribute in BGP-UPDATE.  This object is a
-       variant of the aut-num object in the Internet Routing Registry (IRR).</p>
+       content type for Route Path Authorization (RPA) objects in the
+       Resource Public Key Infrastructure (RPKI).  An RPA object is a signed
+       statement made by the holder of an Autonomous System (AS) identifier
+       that describes the AS-level route-propagation authorizations it is
+       willing to publish.  The statement identifies permitted upstream and
+       downstream ASes and may constrain the origin ASes and IP prefixes
+       associated with the authorized propagation.  This document specifies
+       the RPA content syntax, its validation procedure, and the semantics
+       of its fields.  An RPA is an authorization declaration; it does not
+       prove the operational existence of an inter-AS connection, establish
+       a mutually agreed relationship, or prove that a route was actually
+       propagated through the declared ASes.</p>
 relation:
 - type: includes
   bibitem:
@@ -62,6 +66,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-guo-sidrops-rpa-profile-02
     docidentifier:
     - content: draft-guo-sidrops-rpa-profile-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-guo-sidrops-rpa-profile-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-guo-sidrops-rpa-profile-03
+    docidentifier:
+    - content: draft-guo-sidrops-rpa-profile-03
       type: Internet-Draft
       primary: true
 ext:

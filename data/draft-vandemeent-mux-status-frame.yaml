@@ -10,14 +10,14 @@ title:
     Oracle'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-vandemeent-mux-status-frame-00
+  content: https://datatracker.ietf.org/doc/html/draft-vandemeent-mux-status-frame-01
 docidentifier:
 - content: draft-vandemeent-mux-status-frame
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-06-17'
+  at: '2026-12-09'
 abstract:
 - language: en
   script: Latn
@@ -30,14 +30,15 @@ abstract:
        resolves the tension between two failure modes of a null-routing mux:
        silently dropping traffic to a dead peer (a false positive - the
        sender believes it landed) and answering honestly to everyone (an
-       enumeration oracle mapping who is alive, dead, or revoked).  Honest
-       status travels only on a relationship-scoped trusted path; to the
-       world, and to any merely authenticated but unrelated peer, the entire
-       frame is zero.  Status is derived from the canonical naming record
-       and session liveness, not from a separate blocklist.  The encoding is
-       deterministic so independent implementations agree byte-for-byte.
-       This protocol is transport-agnostic and complements JIS [JIS], AINS
-       [AINS], TIBET [TIBET], and RVP [RVP].</p>
+       enumeration oracle mapping who is alive, dead, or revoked).  The
+       frame carries an honest liveness/tombstone status ONLY on a
+       relationship-scoped trusted path; to the world, and to any merely
+       authenticated but unrelated peer, the entire frame is zero.  Status
+       is derived from the canonical naming record and session liveness, not
+       from a separate blocklist.  The encoding is deterministic so
+       independent implementations agree byte-for-byte.  This protocol is
+       transport-agnostic and complements JIS [JIS], AINS [AINS], TIBET
+       [TIBET], and RVP [RVP].</p>
 relation:
 - type: includes
   bibitem:
@@ -48,6 +49,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-vandemeent-mux-status-frame-00
     docidentifier:
     - content: draft-vandemeent-mux-status-frame-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-vandemeent-mux-status-frame-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-vandemeent-mux-status-frame-01
+    docidentifier:
+    - content: draft-vandemeent-mux-status-frame-01
       type: Internet-Draft
       primary: true
 ext:

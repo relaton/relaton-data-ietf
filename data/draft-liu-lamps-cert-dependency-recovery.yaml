@@ -1,0 +1,63 @@
+---
+id: draftliulampscertdependencyrecovery
+schema_version: v1.5.6
+formattedref:
+  content: draft-liu-lamps-cert-dependency-recovery
+title:
+- language: en
+  script: Latn
+  content: An X.509 Extension for RFC 9883 Key-Establishment Certificate Dependencies
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-01
+docidentifier:
+- content: draft-liu-lamps-cert-dependency-recovery
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-09'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>RFC 9883 defines a signed statement that can be used instead of
+       technical proof of possession when enrolling a key-establishment
+       certificate.  It recommends that a CA revoking a compromised
+       statement-signing certificate also revoke the key-establishment
+       certificates obtained with statements signed by that certificate.
+       The issued key-establishment certificate does not itself carry the
+       statement-signing certificate reference.  This document defines a
+       non-critical X.509 certificate extension that records that reference,
+       allowing an issuer or other party that has the certificate to
+       identify the enrollment dependency.  The extension does not change
+       certification path validation, certificate status processing, or the
+       authority to revoke a certificate.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-liu-lamps-cert-dependency-recovery-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-00
+    docidentifier:
+    - content: draft-liu-lamps-cert-dependency-recovery-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-liu-lamps-cert-dependency-recovery-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-01
+    docidentifier:
+    - content: draft-liu-lamps-cert-dependency-recovery-01
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
