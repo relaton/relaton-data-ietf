@@ -1,0 +1,52 @@
+---
+id: draftcipherandrowvernot
+schema_version: v1.5.6
+formattedref:
+  content: draft-cipherandrow-vernot
+title:
+- language: en
+  script: Latn
+  content: 'VERNOT: Verified Notation for AI Agent Messages'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-cipherandrow-vernot-00
+docidentifier:
+- content: draft-cipherandrow-vernot
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-10'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>VERNOT (Verified Notation) is a message format and protocol for AI
+       agents.  It defines one data model for an agent message, a text
+       encoding (VERNOT-J), a compact binary encoding (VERNOT-N), a post-
+       quantum signed encoding (VERNOT-NQ) and a post-quantum signed and
+       encrypted encoding (VERNOT-BQE).  Signatures use ML-DSA-44 (FIPS
+       204).  Encryption uses the X-Wing hybrid KEM (X25519 combined with
+       ML-KEM-768, FIPS 203) and AES-256-GCM.  Verifiers refuse stale and
+       replayed messages.  A signer is expected to check a message before
+       signing it; the signature alone proves who signed and that nothing
+       changed, not which checks ran.  An optional attestation lets an
+       independent service record that a message passed a named rule set at
+       a trusted time.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-cipherandrow-vernot-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-cipherandrow-vernot-00
+    docidentifier:
+    - content: draft-cipherandrow-vernot-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

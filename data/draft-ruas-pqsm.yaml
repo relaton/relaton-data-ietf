@@ -1,0 +1,52 @@
+---
+id: draftruaspqsm
+schema_version: v1.5.6
+formattedref:
+  content: draft-ruas-pqsm
+title:
+- language: en
+  script: Latn
+  content: 'PQSM: Post-Quantum Sealed Messaging'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-ruas-pqsm-00
+docidentifier:
+- content: draft-ruas-pqsm
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-10'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies Post-Quantum Sealed Messaging (PQSM), an
+       asynchronous message protocol for peer-to-peer networks in which
+       nodes exchange messages through untrusted relays.  Each PQSM message
+       is self-contained: it is encrypted with hybrid post-quantum HPKE to a
+       single-use prekey of the recipient, signed by the sender inside the
+       encryption so that relays do not learn the sender, and protected
+       against replay by a signed sequence number.  PQSM provides forward
+       secrecy per message, confidentiality against quantum-capable
+       attackers who record traffic today, and optional post-quantum
+       authentication, using only algorithms specified by the IETF and NIST.
+       A node can revoke or replace its identity key with a signed message
+       that any party can verify.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-ruas-pqsm-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-ruas-pqsm-00
+    docidentifier:
+    - content: draft-ruas-pqsm-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
