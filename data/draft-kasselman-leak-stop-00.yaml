@@ -1,0 +1,84 @@
+---
+id: draftkasselmanleakstop00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'LEAK STOP: Limiting Exposure of API Keys with a Secret-to-Token OAuth
+    Profile'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-kasselman-leak-stop-00
+docidentifier:
+- content: draft-kasselman-leak-stop
+  type: Internet-Draft
+- content: draft-kasselman-leak-stop-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.kasselman-leak-stop
+date:
+- type: published
+  at: '2026-12-11'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Pieter
+      - language: en
+        script: Latn
+        initial: P
+      formatted_initials:
+        language: en
+        content: P.
+      surname:
+        language: en
+        content: Kasselman
+      completename:
+        language: en
+        content: Pieter Kasselman
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Defakto Security
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>API keys are long-lived shared secrets used as credentials to
+       authenticate and authorize access to an API.  They are prone to
+       leaking, and a leaked API key must be rotated.  Rotation is
+       operationally complex and frequently causes outages.  This document
+       defines the Secret-to-Token OAuth Profile (STOP).  STOP lets an
+       application obtain a new credential by making a JWT bearer grant
+       request (RFC 7523) to a Key and Access Token Service (KATS).  The
+       application treats the returned credential as opaque.  The credential
+       can be an API key or an OAuth access token, depending on a request
+       parameter.  Because the same protocol returns either, STOP provides a
+       migration path from API keys to OAuth access tokens.  STOP also
+       decouples authentication from authorization.  This provides a second
+       migration path, from static symmetric keys to ephemeral asymmetric
+       keys used for authentication, with a range of options in between.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-kasselman-leak-stop-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

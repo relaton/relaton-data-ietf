@@ -6,28 +6,32 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: 'Agent Audit Trail: A Standard Logging Format for Autonomous AI Systems'
+  content: 'Agent Audit Trail: A Tamper-Evident Record Format for Autonomous AI Systems'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-sharif-agent-audit-trail-11
+  content: https://datatracker.ietf.org/doc/html/draft-sharif-agent-audit-trail-12
 docidentifier:
 - content: draft-sharif-agent-audit-trail
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-21'
+  at: '2026-12-11'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document specifies a standard logging format for autonomous
-       AI agent systems.  The Agent Audit Trail (AAT) defines a
-       JSON-based record structure with mandatory fields for agent
-       identity, the authorizing principal, action classification,
-       outcome tracking, and trust level reporting.  Records are
-       linked via tamper-evident hash chaining using SHA-256 per
-       RFC 8785, with optional ECDSA signatures for non-repudiation.
+    <p>This document specifies a standard, tamper-evident record
+       format for autonomous AI agent systems: an evidence record,
+       not merely an operational log.  The Agent Audit Trail (AAT)
+       defines a JSON-based record structure with mandatory fields
+       for agent identity, the authorizing principal and the
+       authority under which the agent acted, action classification,
+       outcome tracking, and trust level reporting.  Each record
+       binds an action to the principal on whose authority it was
+       taken; records are linked via tamper-evident hash chaining
+       using SHA-256 per RFC 8785, with optional ECDSA signatures
+       for non-repudiation.
 
        The format addresses requirements from the EU AI Act
        (Regulation 2024/1689), which mandates automatic recording of
@@ -98,7 +102,19 @@ abstract:
        artifact verifiable independently of the agent at L2 and above,
        in response to independent review.  Above L2, both the recorder
        and the authorizing artifact are therefore independent of the
-       agent.</p>
+       agent.
+
+       The -12 revision reframes the format as a tamper-evident
+       evidence record (title and abstract) and makes explicit that
+       each record binds an action to its authorizing principal and
+       the authority under which the agent acted (Section 3.1).  It
+       also defines the "record_hash" used throughout (Section 6.1),
+       adds a JCS numeric profile for cross-implementation
+       determinism (Section 6.1), and requires a session-close
+       record's summary fields to be signed or anchored before they
+       are relied upon as evidence (Section 8.3).  No wire format,
+       field, or hash-chain change: every record valid under -10 or
+       -11 remains valid and verifies identically.</p>
 relation:
 - type: includes
   bibitem:
@@ -230,6 +246,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-sharif-agent-audit-trail-11
     docidentifier:
     - content: draft-sharif-agent-audit-trail-11
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-sharif-agent-audit-trail-12
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-sharif-agent-audit-trail-12
+    docidentifier:
+    - content: draft-sharif-agent-audit-trail-12
       type: Internet-Draft
       primary: true
 ext:

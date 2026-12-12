@@ -9,29 +9,27 @@ title:
   content: AI Preferences for Real-Time Protocol Bindings
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-altanai-aipref-realtime-protocol-bindings-01
+  content: https://datatracker.ietf.org/doc/html/draft-altanai-aipref-realtime-protocol-bindings-02
 docidentifier:
 - content: draft-altanai-aipref-realtime-protocol-bindings
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-08-04'
+  at: '2026-12-11'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document defines how Artificial Intelligence (AI) preference
-       expressions are bound to signaling and media protocols used for real-
-       time, session-based communications such as the Session Initiation
-       Protocol (SIP) and associated Session Description Protocol (SDP)
-       offers.  It specifies a reusable binding model, concrete SIP header
-       field conventions, and SDP attributes that allow endpoints,
-       intermediary services, and AI assistants to advertise, negotiate, and
-       enforce requirements about AI-driven processing of session metadata,
-       media control events, and telemetry.  The goal is to align real-time
-       protocol behavior with the AI Preferences (AIPREF) vocabulary without
-       disrupting existing call control semantics.</p>
+    <p>This document describes how to associate explicitly stated AI usage
+       preferences with content in a real-time Session Initiation Protocol
+       (SIP) session.  The initial use case is an endpoint conveying a
+       preference for the media it sends in a particular Session Description
+       Protocol (SDP) media description.  The binding reuses the AI
+       Preferences (AIPREF) vocabulary and describes how preferences can be
+       conveyed and updated without making preference acceptance part of
+       call establishment.  It does not define new usage categories or
+       enforce the preferences it conveys.</p>
 relation:
 - type: includes
   bibitem:
@@ -53,6 +51,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-altanai-aipref-realtime-protocol-bindings-01
     docidentifier:
     - content: draft-altanai-aipref-realtime-protocol-bindings-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-altanai-aipref-realtime-protocol-bindings-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-altanai-aipref-realtime-protocol-bindings-02
+    docidentifier:
+    - content: draft-altanai-aipref-realtime-protocol-bindings-02
       type: Internet-Draft
       primary: true
 ext:

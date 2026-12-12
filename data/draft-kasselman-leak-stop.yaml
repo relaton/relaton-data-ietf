@@ -1,0 +1,55 @@
+---
+id: draftkasselmanleakstop
+schema_version: v1.5.6
+formattedref:
+  content: draft-kasselman-leak-stop
+title:
+- language: en
+  script: Latn
+  content: 'LEAK STOP: Limiting Exposure of API Keys with a Secret-to-Token OAuth
+    Profile'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-kasselman-leak-stop-00
+docidentifier:
+- content: draft-kasselman-leak-stop
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-11'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>API keys are long-lived shared secrets used as credentials to
+       authenticate and authorize access to an API.  They are prone to
+       leaking, and a leaked API key must be rotated.  Rotation is
+       operationally complex and frequently causes outages.  This document
+       defines the Secret-to-Token OAuth Profile (STOP).  STOP lets an
+       application obtain a new credential by making a JWT bearer grant
+       request (RFC 7523) to a Key and Access Token Service (KATS).  The
+       application treats the returned credential as opaque.  The credential
+       can be an API key or an OAuth access token, depending on a request
+       parameter.  Because the same protocol returns either, STOP provides a
+       migration path from API keys to OAuth access tokens.  STOP also
+       decouples authentication from authorization.  This provides a second
+       migration path, from static symmetric keys to ephemeral asymmetric
+       keys used for authentication, with a range of options in between.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-kasselman-leak-stop-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-kasselman-leak-stop-00
+    docidentifier:
+    - content: draft-kasselman-leak-stop-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

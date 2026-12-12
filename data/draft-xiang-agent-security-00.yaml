@@ -1,0 +1,103 @@
+---
+id: draftxiangagentsecurity00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'AI Agent Security: Task-Scoped API Credentials and Content Trust Levels'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-xiang-agent-security-00
+docidentifier:
+- content: draft-xiang-agent-security
+  type: Internet-Draft
+- content: draft-xiang-agent-security-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.xiang-agent-security
+date:
+- type: published
+  at: '2026-12-10'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Huimin
+      - language: en
+        script: Latn
+        initial: H
+      formatted_initials:
+        language: en
+        content: H.
+      surname:
+        language: en
+        content: Xiang
+      completename:
+        language: en
+        content: Huimin Xiang
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Independent
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Delegating work to AI agents transfers power in two ways, each
+       with a characteristic failure. Users hand agents API credentials
+       that are far more powerful and longer-lived than the task
+       requires, because the alternatives are a global key or an opaque
+       permission interface. And agents read external content -- web
+       pages, email, files, tool outputs -- that may contain hidden
+       instructions (prompt injections) designed to make the agent act
+       against the user. This document addresses both sides. It defines
+       task-scoped API credentials: a published permission catalog, a
+       structured request declaring task, capabilities, resources, and
+       expiry, a plain-language consent summary, and properties including
+       least privilege, default expiry, revocation, and audit. It also
+       defines content trust levels with provenance labeling, including
+       an HTTP header field, and handling rules under which only
+       principal content counts as instructions, injection attempts are
+       disclosed, and consequential actions sourced from external content
+       require user confirmation. As its main contribution, it then
+       defines four mechanisms not previously standardized for
+       delegated agent access: a blast-radius budget capping the
+       maximum loss one task can cause, dry-run simulation binding
+       approval to a predicted plan, an undo window delaying
+       irreversible actions so the user can cancel, and intent
+       binding tying requested scope to the user's own instruction.
+       Together, the mechanisms bound what delegated power can do,
+       what external content can cause, and how much harm can occur
+       before the user can intervene.
+
+       To make adoption comparable, this document also defines three API
+       security conformance levels -- Level 1 (Basic), Level 2 (Advanced),
+       and Level 3 (Complete) -- that a service declares in its permission
+       catalog.  Like an energy label, the level lets users, agents, and
+       directories see at a glance how much of this standard a service
+       meets, prefer services that meet more of it, and gives providers an
+       incremental path from today's global-key APIs to full conformance.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-xiang-agent-security-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

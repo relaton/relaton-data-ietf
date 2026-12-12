@@ -9,36 +9,27 @@ title:
   content: Automating DNS Delegation Management via DDNS
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-ietf-dnsop-delegation-mgmt-via-ddns-02
+  content: https://datatracker.ietf.org/doc/html/draft-ietf-dnsop-delegation-mgmt-via-ddns-03
 docidentifier:
 - content: draft-ietf-dnsop-delegation-mgmt-via-ddns
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-06-17'
+  at: '2026-12-11'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>Delegation information (i.e. the NS RRset, possible glue, possible DS
-       records) should always be kept in sync between child zone and parent
-       zone.  However, in practice that is not always the case.
+    <p>Delegation information (i.e., the NS RRset, possible glue, possible
+       DS records) should always be kept consistent between child zone and
+       parent zone.  However, in practice that is not always the case.
 
-       When the delegation information is not in sync the child zone is
-       usually working fine, but without the amount of redundancy that the
-       zone owner likely expects to have.  Hence, should any further
-       problems ensue it could have catastrophic consequences.
-
-       The DNS name space has lived with this problem for decades and it
-       never goes away.  Or, rather, it will never go away until a fully
-       automated mechanism for how to keep the information in sync
-       automatically is deployed.
-
-       This document proposes such a mechanism based on DNS Dynamic Updates
-       (DDNS) secured with SIG(0) signatures, sent from the child to the
-       parent across the zone cut.  The target of the update is discovered
-       via the DSYNC record defined in [RFC9859].
+       This document specifies a mechanism for automating the necessary
+       updates, based on DNS Dynamic Updates (DDNS) secured with SIG(0)
+       signatures, sent from the child to the parent.  The target of the
+       update is discovered via the DSYNC record defined in RFC 9859.  The
+       mechanism does not require the child zone to be DNSSEC-signed.
 
        TO BE REMOVED: This document is being collaborated on in Github at:
        https://github.com/johanix/draft-ietf-dnsop-delegation-mgmt-via-ddns
@@ -78,6 +69,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-ietf-dnsop-delegation-mgmt-via-ddns-02
     docidentifier:
     - content: draft-ietf-dnsop-delegation-mgmt-via-ddns-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-ietf-dnsop-delegation-mgmt-via-ddns-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-ietf-dnsop-delegation-mgmt-via-ddns-03
+    docidentifier:
+    - content: draft-ietf-dnsop-delegation-mgmt-via-ddns-03
       type: Internet-Draft
       primary: true
 ext:
