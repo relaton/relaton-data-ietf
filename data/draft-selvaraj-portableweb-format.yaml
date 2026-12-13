@@ -6,33 +6,38 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: 'Portable Web Content Format (PortableWeb): Container and Manifest Specification'
+  content: 'Portable Web Content Format (PortableWeb): Container and Manifest for
+    Portable Web Application Documents'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-selvaraj-portableweb-format-02
+  content: https://datatracker.ietf.org/doc/html/draft-selvaraj-portableweb-format-03
 docidentifier:
 - content: draft-selvaraj-portableweb-format
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-11'
+  at: '2026-12-12'
 abstract:
 - language: en
   script: Latn
   content: |-
     <p>This document defines the Portable Web Content Format (PortableWeb),
-       a file format for packaging interactive web content — including HTML,
-       CSS, JavaScript, and associated media — into a single self-contained,
-       portable bundle.  A PortableWeb bundle (.pweb file) can be saved,
-       shared, and rendered by a compatible viewer application on any
-       platform, entirely offline, without a web server, without association
-       with a Web origin, and without being confined to a web browser.
+       a file format for packaging interactive web content, including HTML,
+       CSS, JavaScript, and associated media, into a single self-contained,
+       portable file.  A PortableWeb bundle (.pweb file) can be saved,
+       copied, shared, and opened on any platform, entirely offline, without
+       a web server and without requiring a server-hosted Web origin.
 
-       This specification defines the container format and manifest schema
-       for PortableWeb bundles at version 0.1.  Companion specifications
-       covering the runtime sandbox, storage model, signing, and inter-
-       bundle communication are forthcoming.</p>
+       A bundle is a portable web application document: one file that is
+       both an application and a document, which a user keeps, copies, and
+       shares and which may carry the data its user created.  Its user's
+       data is saved inside the file; other state stays on the user's
+       device.
+
+       This document defines the container format, the manifest schema, the
+       storage of user data within a bundle, and the declaration of
+       permissions, at format version 0.2.</p>
 relation:
 - type: includes
   bibitem:
@@ -65,6 +70,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-selvaraj-portableweb-format-02
     docidentifier:
     - content: draft-selvaraj-portableweb-format-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-selvaraj-portableweb-format-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-selvaraj-portableweb-format-03
+    docidentifier:
+    - content: draft-selvaraj-portableweb-format-03
       type: Internet-Draft
       primary: true
 ext:
