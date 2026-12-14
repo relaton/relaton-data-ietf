@@ -9,58 +9,52 @@ title:
   content: Agent Action Compression Protocol (AACP) Version 1.4
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-mackay-aacp-03
+  content: https://datatracker.ietf.org/doc/html/draft-mackay-aacp-04
 docidentifier:
 - content: draft-mackay-aacp
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-06-17'
+  at: '2026-12-13'
 abstract:
 - language: en
   script: Latn
   content: |-
     <p>This document defines the Agent Action Compression Protocol (AACP), a
        typed coordination format for agent-to-agent communication in multi-
-       agent large language model (LLM) systems.  AACP transforms natural
-       language coordination instructions into deterministic, machine-
-       parseable packets that can be validated before transmission, logged
-       as structured audit records, and replayed consistently across
-       workflow runs.
+       agent large language model (LLM) systems.  AACP encodes coordination
+       intent as compact, deterministic, machine-parseable packets that can
+       be validated before transmission and retained as structured records
+       for audit and replay.
 
-       AACP addresses a coordination content layer that existing agent
-       protocols do not cover.  The Model Context Protocol (MCP) and Agent-
-       to-Agent Protocol (A2A) operate at the tool access and routing layers
-       respectively.  Neither specifies what agents say to each other inside
-       coordination messages.  AACP fills this gap with a shared, typed
-       vocabulary for agent coordination intent.
+       AACP specifies the representation of coordination instructions,
+       including action, domain, routing, parameters, and return
+       information.  It is a coordination content format, not a task
+       execution protocol.  It does not replace the task work performed by
+       agents or the protocols used to discover agents, exchange messages,
+       or access tools and resources.
 
-       For known workflow types, a rule-based encoder produces AACP packets
-       deterministically at zero LLM cost.  A four-tier fallback extends
-       this to novel instructions: community registry lookup at zero cost;
-       local cache lookup at zero cost; pattern matching at zero cost; LLM
-       encoding for genuinely novel instructions, logged to registry for
-       permanent reuse.  An amortisation benchmark across 240 encoding
-       operations demonstrated 91.6 percent cost saving versus per-call LLM
-       encoding, with 6 LLM calls required across the full run.
+       For known workflow patterns, rule-based encoders can produce AACP
+       packets without an LLM encoding call.  A four-tier fallback
+       architecture supports previously unseen instructions through
+       community rules, local cache, pattern matching, and LLM-assisted
+       encoding.  A published amortisation benchmark reports 91.6 percent
+       encoding-cost saving across 240 operations, with six LLM encoding
+       calls in the tested run.
 
-       As a secondary benefit, AACP reduces coordination token usage by
-       approximately 23 percent versus equivalent natural language
-       instructions.  Framework integration benchmarks demonstrate 18
-       percent total workflow cost reduction in LangChain (59 coordination
-       hops) and 30 percent in CrewAI (59 coordination hops), with all
-       coordination LLM calls eliminated in both cases.
+       Published integration benchmarks report results for AACP
+       implementations with LangChain, CrewAI, AutoGen, and Pydantic AI.  In
+       the tested five-workflow configuration, each integration eliminated
+       the 59 coordination LLM calls observed in its baseline run; reported
+       total workflow cost reductions ranged from 18 to 85 percent.  These
+       results describe the tested configurations and are not claims about
+       every application or default configuration of those frameworks.
 
-       This document updates draft-mackay-aacp-02 with: framework
-       integration results for AutoGen (55 percent total cost reduction, 59
-       coordination hops) and Pydantic AI (85 percent total cost reduction,
-       59 coordination hops); a four-framework comparison demonstrating that
-       AACP saving scales with framework coordination verbosity; a new
-       framing for typed-result frameworks showing that AACP completes the
-       determinism picture by adding typed instructions to complement
-       existing typed results; and publication of five packages on PyPI and
-       npm covering all four frameworks.</p>
+       This version updates draft-mackay-aacp-03 with clarified positioning
+       relative to MCP and A2A, qualification of benchmark scope, and
+       corrections to the amortisation scenario summary.  The packet syntax
+       specified by this document remains AACP 1.1.</p>
 relation:
 - type: includes
   bibitem:
@@ -104,6 +98,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-mackay-aacp-03
     docidentifier:
     - content: draft-mackay-aacp-03
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-mackay-aacp-04
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-mackay-aacp-04
+    docidentifier:
+    - content: draft-mackay-aacp-04
       type: Internet-Draft
       primary: true
 ext:

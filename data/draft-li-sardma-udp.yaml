@@ -1,0 +1,54 @@
+---
+id: draftlisardmaudp
+schema_version: v1.5.6
+formattedref:
+  content: draft-li-sardma-udp
+title:
+- language: en
+  script: Latn
+  content: Semantic-Aware and Precision-Adaptive RDMA over UDP (SA-RDMA)
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-li-sardma-udp-00
+docidentifier:
+- content: draft-li-sardma-udp
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-13'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Existing RDMA transports treat remote memory as untyped byte ranges.
+       In distributed machine learning (ML) workloads--particularly Mixture-
+       of-Experts (MoE) all-to-all dispatch and gradient synchronization--
+       this lack of payload context forces lossless fabrics to stall on
+       link-layer flow control during transient incast and wastes wire
+       capacity transmitting zero-valued blocks.
+
+       This document specifies Semantic-Aware and Precision-Adaptive RDMA
+       over UDP (SA-RDMA), an experimental datagram encapsulation for tensor
+       transfers.  Each packet carries its own element offset, data type,
+       optional sparsity bitmask, and per-block scaling exponents.  When IP
+       ECN marks indicate queue buildup, the sender can step down wire
+       precision (e.g., from BF16 to FP8) to shed offered load before
+       falling back to standard UDP rate backoff.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-li-sardma-udp-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-li-sardma-udp-00
+    docidentifier:
+    - content: draft-li-sardma-udp-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

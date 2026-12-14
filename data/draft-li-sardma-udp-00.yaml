@@ -1,0 +1,83 @@
+---
+id: draftlisardmaudp00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Semantic-Aware and Precision-Adaptive RDMA over UDP (SA-RDMA)
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-li-sardma-udp-00
+docidentifier:
+- content: draft-li-sardma-udp
+  type: Internet-Draft
+- content: draft-li-sardma-udp-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.li-sardma-udp
+date:
+- type: published
+  at: '2026-12-13'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Qingyuan
+      - language: en
+        script: Latn
+        initial: Q
+      formatted_initials:
+        language: en
+        content: Q.
+      surname:
+        language: en
+        content: Li
+      completename:
+        language: en
+        content: Qingyuan Li
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: CAICT
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Existing RDMA transports treat remote memory as untyped byte ranges.
+       In distributed machine learning (ML) workloads--particularly Mixture-
+       of-Experts (MoE) all-to-all dispatch and gradient synchronization--
+       this lack of payload context forces lossless fabrics to stall on
+       link-layer flow control during transient incast and wastes wire
+       capacity transmitting zero-valued blocks.
+
+       This document specifies Semantic-Aware and Precision-Adaptive RDMA
+       over UDP (SA-RDMA), an experimental datagram encapsulation for tensor
+       transfers.  Each packet carries its own element offset, data type,
+       optional sparsity bitmask, and per-block scaling exponents.  When IP
+       ECN marks indicate queue buildup, the sender can step down wire
+       precision (e.g., from BF16 to FP8) to shed offered load before
+       falling back to standard UDP rate backoff.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-li-sardma-udp-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

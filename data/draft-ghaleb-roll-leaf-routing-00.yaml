@@ -1,0 +1,113 @@
+---
+id: draftghalebrollleafrouting00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Leaf-Centric Downward Routing for the Routing Protocol for Low-Power and
+    Lossy Networks (RPL)
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-ghaleb-roll-leaf-routing-00
+docidentifier:
+- content: draft-ghaleb-roll-leaf-routing
+  type: Internet-Draft
+- content: draft-ghaleb-roll-leaf-routing-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.ghaleb-roll-leaf-routing
+date:
+- type: published
+  at: '2026-12-13'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Baraq
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Ghaleb
+      completename:
+        language: en
+        content: Baraq Ghaleb
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Edinburgh Napier University
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Ahmed
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Al-Dubai
+      completename:
+        language: en
+        content: Ahmed Al-Dubai
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Edinburgh Napier University
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>In RPL Storing Mode, an intermediate router can be required to
+       maintain a downward route for every reachable descendant.  The
+       resulting state can exceed the memory available in constrained
+       routers, particularly in deep topologies.
+
+       This document specifies Leaf-Centric Mode (LCM), a new RPL Mode of
+       Operation in which non-root routers maintain downward route state
+       only for topological leaf destinations.  Destination Advertisement
+       Objects report both a destination's leaf status and its selected DAO
+       parent, allowing the Root to reconstruct a parent tree.  For traffic
+       addressed to a non-leaf destination, the Root selects a leaf
+       descendant and carries that leaf's address as a branch address in a
+       new immutable IPv6 Hop-by-Hop option.  Intermediate routers forward
+       using the branch address while preserving the IPv6 Destination
+       Address, so the addressed non-leaf consumes the packet when the
+       packet reaches it.  The mechanism concentrates topology state at the
+       Root and is most beneficial in deep, chain-like deployments; it
+       provides less benefit in shallow topologies with many leaves.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-ghaleb-roll-leaf-routing-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

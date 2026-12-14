@@ -9,14 +9,14 @@ title:
   content: An X.509 Extension for RFC 9883 Key-Establishment Certificate Dependencies
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-01
+  content: https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-02
 docidentifier:
 - content: draft-liu-lamps-cert-dependency-recovery
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-09'
+  at: '2026-12-13'
 abstract:
 - language: en
   script: Latn
@@ -30,9 +30,11 @@ abstract:
        statement-signing certificate reference.  This document defines a
        non-critical X.509 certificate extension that records that reference,
        allowing an issuer or other party that has the certificate to
-       identify the enrollment dependency.  The extension does not change
-       certification path validation, certificate status processing, or the
-       authority to revoke a certificate.</p>
+       identify this historical enrollment dependency.  The extension
+       represents only this use of RFC 9883; it does not encode general
+       issuance evidence, such as domain-control validation.  It does not
+       change certification path validation, certificate status processing,
+       or the authority to revoke a certificate.</p>
 relation:
 - type: includes
   bibitem:
@@ -54,6 +56,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-01
     docidentifier:
     - content: draft-liu-lamps-cert-dependency-recovery-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-liu-lamps-cert-dependency-recovery-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-liu-lamps-cert-dependency-recovery-02
+    docidentifier:
+    - content: draft-liu-lamps-cert-dependency-recovery-02
       type: Internet-Draft
       primary: true
 ext:
