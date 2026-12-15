@@ -10,28 +10,26 @@ title:
     Workload External Effects
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-lee-orprg-permit-receipts-00
+  content: https://datatracker.ietf.org/doc/html/draft-lee-orprg-permit-receipts-01
 docidentifier:
 - content: draft-lee-orprg-permit-receipts
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-06-04'
+  at: '2026-12-14'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document defines requirements and an abstract data model for
-       PermitReceipts used in permit-before-commit authorization of AI-agent
-       and workload external effects.  A verifier evaluates a canonicalized
-       effect request, action digest, policy epoch, validity interval,
-       scope, issuer evidence, revocation status, and anti-replay state
-       before a protected effect is committed at an effect boundary.  The
-       document specifies verifier behavior, failure semantics, conformance
-       expectations, and candidate interoperability registries for
-       discussion.  It is intended to enable IETF discussion about the
-       appropriate home, scope, and wire-profile split for this work.</p>
+    <p>This document specifies how to authorize a protected external effect
+       before an AI agent or workload commits it.  A permit binds the exact
+       operation to a policy, a scope, and a validity interval.  A verifier
+       checks the permit and current status at the effect boundary.  The
+       document defines single-use authorization, a signed receipt for a
+       downstream decision, and a baseline JSON Web Signature profile with a
+       reproducible example.  A payment example distinguishes authorization
+       and consumption from evidence of execution or a confirmed stop.</p>
 relation:
 - type: includes
   bibitem:
@@ -42,6 +40,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-lee-orprg-permit-receipts-00
     docidentifier:
     - content: draft-lee-orprg-permit-receipts-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-lee-orprg-permit-receipts-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-lee-orprg-permit-receipts-01
+    docidentifier:
+    - content: draft-lee-orprg-permit-receipts-01
       type: Internet-Draft
       primary: true
 ext:

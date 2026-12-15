@@ -1,0 +1,81 @@
+---
+id: draftsmekhovmnemowardscitt00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Mnemoward: Witnessed Reads and Key Destruction Receipts for Personal Records'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-smekhov-mnemoward-scitt-00
+docidentifier:
+- content: draft-smekhov-mnemoward-scitt
+  type: Internet-Draft
+- content: draft-smekhov-mnemoward-scitt-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.smekhov-mnemoward-scitt
+date:
+- type: published
+  at: '2026-12-13'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Alexander
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Smekhov
+      completename:
+        language: en
+        content: Alexander Smekhov
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>AI agents increasingly read personal records such as notes, messages
+       and medical files.  The person whose data it is usually cannot check
+       which agent read what and why, and cannot check that a deleted record
+       can no longer be opened.  This document describes Mnemoward, an
+       experimental protocol in which the decryption key of a personal
+       record is released to an agent after the agent's signed read request
+       has been registered in an append-only log.  In strict mode, release
+       also requires witnesses to cosign a checkpoint covering the request.
+       Record keys are split among guardians with a threshold scheme, and
+       each guardian verifies the log proof on its own before releasing its
+       share.  Deleting a record ("forget") punctures each guardian's key
+       tree and registers a signed statement in the same log.  A verifier
+       with the configured public keys can verify the statement and its
+       inclusion in the log.  This document describes the experimental
+       protocol and its deployed data formats, explains how they relate to
+       SCITT, and proposes a future mapping to COSE.  It also summarises the
+       scope and limits of the symbolic analysis.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-smekhov-mnemoward-scitt-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -1,0 +1,54 @@
+---
+id: draftgengidrbgpfberr
+schema_version: v1.5.6
+formattedref:
+  content: draft-geng-idr-bgp-fb-err
+title:
+- language: en
+  script: Latn
+  content: BGP Inbound State Feedback via Enhanced Route Refresh
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-geng-idr-bgp-fb-err-00
+docidentifier:
+- content: draft-geng-idr-bgp-fb-err
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-14'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Traditional BGP Route Refresh mechanisms operate under a "Pull"
+       model, where a BGP speaker requests its peer to re-advertise routes
+       due to local policy changes.  However, existing mechanisms lack a
+       lightweight, out-of-band feedback loop for the receiving speaker to
+       inform the transmitting peer about inbound state anomalies, such as
+       security policy violations (e.g., ASPA/RPKI failures), hardware TCAM
+       exhaustion, or unresolvable policy intents (e.g., SR Policy Color
+       resolution failure).
+
+       This document extends the BGP Enhanced Route Refresh (ERR) Message
+       Subtype registry defined in RFC 7313 to introduce Inbound State
+       Feedback Subtypes and associated Feedback Sub-TLVs.  These extensions
+       enable a receiving BGP speaker to transmit fine-grained, closed-loop
+       feedback to a peer without tearing down the BGP session.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-geng-idr-bgp-fb-err-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-geng-idr-bgp-fb-err-00
+    docidentifier:
+    - content: draft-geng-idr-bgp-fb-err-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

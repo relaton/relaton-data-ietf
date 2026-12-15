@@ -9,14 +9,14 @@ title:
   content: 'The AIBSN Registry: Public Status Records for AI Agents'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-zly-aibsn-agent-status-02
+  content: https://datatracker.ietf.org/doc/html/draft-zly-aibsn-agent-status-03
 docidentifier:
 - content: draft-zly-aibsn-agent-status
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-26'
+  at: '2026-12-15'
 abstract:
 - language: en
   script: Latn
@@ -25,18 +25,23 @@ abstract:
        September 2025.  Each agent gets a permanent code, and anyone can
        look up whether that code is active or revoked, for free and without
        an account.  This document describes the record, what its status
-       means and how the lookup works today.  It also lists what we offer
+       means and how the lookup works today.  Since December 2026 the lookup
+       answer is signed by the registry and shows when the record was
+       revoked, when the answer was given, whether the registrant declared
+       responsibility for the agent and the record it was registered under,
+       if any.  The registry publishes the maximum delay of each revocation
+       path it runs, and the holder of a key proven at registration can
+       revoke the record directly.  The document also lists what we offer
        organizations as custom work on top of the registry, such as their
-       own registry instance, change notifications, emergency revocation and
-       transfer of a record to a new owner.  Finally it puts forward some
-       proposals for discussion: a public revocation time, a standing for
-       the party behind an agent that is separate from the agent's own
-       status, a stated maximum delay for every way a record can be
-       withdrawn, revocation by the owner, a log of status changes, a way to
-       check status without telling the registry which record you are
-       checking, a key that lets other identifier records point to an
-       independent status source, and how a relying party can treat and
-       record a status that is out of date.</p>
+       own registry instance, change notifications, checks of the
+       responsible party and transfer of a record to a new owner.  Finally
+       it puts forward some proposals for discussion: a standing for the
+       party behind an agent that is separate from the agent's own status,
+       bounds for the remaining withdrawal paths and for relying parties, a
+       log of status changes, a way to check status without telling the
+       registry which record you are checking, a key that lets other
+       identifier records point to an independent status source, and how a
+       relying party can treat and record a status that is out of date.</p>
 relation:
 - type: includes
   bibitem:
@@ -69,6 +74,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-zly-aibsn-agent-status-02
     docidentifier:
     - content: draft-zly-aibsn-agent-status-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-zly-aibsn-agent-status-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-zly-aibsn-agent-status-03
+    docidentifier:
+    - content: draft-zly-aibsn-agent-status-03
       type: Internet-Draft
       primary: true
 ext:

@@ -9,14 +9,14 @@ title:
   content: Discovery of LLM API Services in Local Networks
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-cui-dawn-local-llm-api-discovery-00
+  content: https://datatracker.ietf.org/doc/html/draft-cui-dawn-local-llm-api-discovery-01
 docidentifier:
 - content: draft-cui-dawn-local-llm-api-discovery
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-01'
+  at: '2026-12-13'
 abstract:
 - language: en
   script: Latn
@@ -32,13 +32,13 @@ abstract:
        This document specifies a DNS-Based Service Discovery (DNS-SD)
        profile for discovering LLM API services on a local link.  An
        advertiser publishes the service location and a small set of API
-       connection parameters.  A discovery client resolves these records and
-       offers the resulting connection information to an AI application or
-       its configuration adapter.  Subsequent LLM API requests are sent
-       directly to the discovered service, not through the advertiser or
-       discovery client.  Discovery does not establish trust, distribute
-       credentials, select models, or define an application's configuration
-       file format.</p>
+       connection parameters.  A discovery client resolves these records,
+       interprets the advertised API Profile, and constructs candidate
+       connection information for an AI application or its configuration
+       adapter.  Subsequent LLM API requests are sent directly to the
+       discovered service, not through the advertiser or discovery client.
+       Discovery does not establish trust, distribute credentials, select
+       models, or define an application's configuration file format.</p>
 relation:
 - type: includes
   bibitem:
@@ -49,6 +49,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-cui-dawn-local-llm-api-discovery-00
     docidentifier:
     - content: draft-cui-dawn-local-llm-api-discovery-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-cui-dawn-local-llm-api-discovery-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-cui-dawn-local-llm-api-discovery-01
+    docidentifier:
+    - content: draft-cui-dawn-local-llm-api-discovery-01
       type: Internet-Draft
       primary: true
 ext:
