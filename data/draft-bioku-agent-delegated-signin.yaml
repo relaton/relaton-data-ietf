@@ -1,0 +1,59 @@
+---
+id: draftbiokuagentdelegatedsignin
+schema_version: v1.5.6
+formattedref:
+  content: draft-bioku-agent-delegated-signin
+title:
+- language: en
+  script: Latn
+  content: Delegated Sign-In for AI Agents Acting on Behalf of Users
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-bioku-agent-delegated-signin-00
+docidentifier:
+- content: draft-bioku-agent-delegated-signin
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-16'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>AI agents increasingly act for people on websites and online services
+       that those agents do not operate.  Today they usually do so by using
+       the person's password or browser session, so the website cannot
+       distinguish the agent from the person, cannot limit what the agent
+       does, and the person cannot stop the agent without also locking
+       themselves out.
+
+       This document describes a deployed pattern in which a Delegation
+       Server issues an agent a short-lived credential that is bound to a
+       single relying party and contains no personal data.  The relying
+       party verifies the credential with the Delegation Server on every
+       use, learns which agent is acting and on whose behalf (through
+       pairwise identifiers), and retrieves only the personal details the
+       person consented to share.  The person can withdraw permission at any
+       time, with effect at the next verification.  The document specifies a
+       browser mode based on short-lived sign-in codes bound to the relying
+       party's verified domain, and an HTTP mode based on bearer
+       presentation, and it discusses the security and privacy properties
+       and known limitations of the approach.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-bioku-agent-delegated-signin-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-bioku-agent-delegated-signin-00
+    docidentifier:
+    - content: draft-bioku-agent-delegated-signin-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
