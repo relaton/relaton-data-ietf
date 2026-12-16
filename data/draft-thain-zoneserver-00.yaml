@@ -1,0 +1,113 @@
+---
+id: draftthainzoneserver00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: IPv8 Zone Server Architecture
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-thain-zoneserver-00
+docidentifier:
+- content: draft-thain-zoneserver
+  type: Internet-Draft
+- content: draft-thain-zoneserver-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.thain-zoneserver
+date:
+- type: published
+  at: '2026-12-15'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: James
+      - language: en
+        script: Latn
+        initial: J
+      formatted_initials:
+        language: en
+        content: J.
+      surname:
+        language: en
+        content: Thain
+      completename:
+        language: en
+        content: James Thain
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: One Limited
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Aleksei
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Aleinikov
+      completename:
+        language: en
+        content: Aleksei Aleinikov
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Open-IPv8-Lab
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies the Zone Server, the network-services
+       appliance at which an Internet Protocol Version 8 (IPv8) [IPv8]
+       network meets the rest of the world.  A Zone Server is commodity
+       Linux hardware running the IPv8 kernel forwarding stack and a
+       userspace platform.  It is deployed as an active-active pair at .254
+       (even) and .253 (odd) on every segment it serves, and is the Provider
+       Edge for the operator's Route Numbers.
+
+       The Zone Server provides XLATE8, the per-flow translation engine
+       through which traffic crosses between IPv4 and IPv8 and between route
+       spaces; DHCP8 and DNS8 servers, including the DNS8 handle mechanism
+       by which IPv4-only hosts reach other Route Numbers; OAuth8, which
+       admits hosts into Route Numbers by signed identity rather than by
+       port; ACL8 policy authority; encrypted WireGuard tunnels between
+       sites, to clients and for management; and a single configuration
+       surface over the routing, firewall, time, discovery and bridging
+       daemons it orchestrates.  This document specifies each of these
+       functions, the synchronisation of the pair, and the Zone Server's own
+       security posture.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-thain-zoneserver-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

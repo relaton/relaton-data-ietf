@@ -1,0 +1,100 @@
+---
+id: draftcorreaoauthaatflowlabels03
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Flow Labels for Attenuating Agent Tokens
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-correa-oauth-aat-flow-labels-03
+docidentifier:
+- content: draft-correa-oauth-aat-flow-labels
+  type: Internet-Draft
+- content: draft-correa-oauth-aat-flow-labels-03
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.correa-oauth-aat-flow-labels
+date:
+- type: published
+  at: '2026-12-15'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Cleiton
+      - language: en
+        script: Latn
+        initial: C
+      - language: en
+        script: Latn
+        initial: A
+      - language: en
+        script: Latn
+        initial: C
+      formatted_initials:
+        language: en
+        content: C. A. C.
+      surname:
+        language: en
+        content: Bezerra
+      completename:
+        language: en
+        content: Cleiton Augusto Correa Bezerra
+version:
+- content: '03'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>An agent that reads content an attacker wrote (a mail, a web page, a
+       tool's output) and then acts (sends, writes, pays) can be steered by
+       that content.  Delegation tokens bound how much authority an agent
+       holds; they say nothing about what the agent has read.  This document
+       defines flow labels for Attenuating Agent Tokens: per-tool marks that
+       say a tool brings untrusted content in (taints) or acts on the world
+       (clean_only), and a narrower set of argument constraints that still
+       apply once the chain is tainted (when_tainted).  It specifies how an
+       enforcement point records taint along a delegation chain, how it
+       decides a call from a tainted chain, how labels attenuate across
+       delegation, and what the decision records.  Conformance vectors are
+       provided.
+
+       An additional profile carries taint with durable, cross-session
+       memory: two further per-tool labels stamp a written item with the
+       writer's taint and taint a chain that recalls a tainted or unattested
+       item, so content written once by a tainted agent is not laundered
+       through a later, clean chain.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-correa-oauth-aat-flow-labels-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-correa-oauth-aat-flow-labels-02
+    docidentifier:
+    - content: draft-correa-oauth-aat-flow-labels-02
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-correa-oauth-aat-flow-labels-03
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

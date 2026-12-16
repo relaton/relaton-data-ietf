@@ -1,0 +1,60 @@
+---
+id: draftthainroutingprotocols
+schema_version: v1.5.6
+formattedref:
+  content: draft-thain-routing-protocols
+title:
+- language: en
+  script: Latn
+  content: 'IPv8 Routing Protocols: BGP8, BGP8x, IBGP8, OSPF8, IS-IS8'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-thain-routing-protocols-00
+docidentifier:
+- content: draft-thain-routing-protocols
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-15'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies the routing protocols of Internet Protocol
+       Version 8 (IPv8) [IPV8].  They are the existing protocols carrying
+       IPv8 reachability, not new ones, and they are released in two phases.
+
+       BGP8 is BGP-4 [RFC4271] carrying IPv8 reachability and nothing else:
+       VPNv4 [RFC4364] by default, with the Route Number carried as a VRF
+       with route distinguisher and route target &lt;RN&gt;:65535; the IPv8
+       address family as multiprotocol NLRI [RFC4760] only where both peers
+       negotiate it; and the asn-ibgp-path BGP large community [RFC8092] for
+       public Route Numbers with unique Local Addresses over plain BGP4.
+       IBGP8, OSPF8 and IS-IS8 carry IPv8 reachability inside an autonomous
+       system, OSPF8 in an opaque LSA [RFC5250] and IS-IS8 in a TLV that
+       unupgraded routers flood without reading.  Route origins are
+       validated against the RPKI.
+
+       BGP8x is BGP8 with two extensions, negotiated separately and released
+       later: the Cost Factor (CF), an end-to-end path metric measured from
+       TCP session telemetry, and Sun Tzu, which verifies the Cost Factor a
+       neighbour advertises against local measurement.  Nothing in BGP8
+       depends on BGP8x.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-thain-routing-protocols-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-thain-routing-protocols-00
+    docidentifier:
+    - content: draft-thain-routing-protocols-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

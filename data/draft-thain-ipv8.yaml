@@ -9,14 +9,14 @@ title:
   content: Internet Protocol Version 8 (IPv8)
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-thain-ipv8-03
+  content: https://datatracker.ietf.org/doc/html/draft-thain-ipv8-04
 docidentifier:
 - content: draft-thain-ipv8
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-10-15'
+  at: '2026-12-15'
 abstract:
 - language: en
   script: Latn
@@ -25,8 +25,8 @@ abstract:
        extension of IPv4 [RFC791] that prepends a 32-bit Route Number (RN)
        to each IPv4 address to produce a 64-bit address space.  IPv4 is a
        proper subset of IPv8: an IPv8 address whose RN is zero is bit-
-       identical to an IPv4 address, and IPv4 packets are IPv8 packets whose
-       RN is implicitly zero.
+       identical to an IPv4 address, and an IPv4 packet is plain IPv4 to an
+       IPv8 device, delivered through the main IPv4 table.
 
        IPv8 is incrementally deployable over existing IPv4 infrastructure.
        Forwarding silicon, BGP4 routing, and operator administrative
@@ -86,6 +86,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-thain-ipv8-03
     docidentifier:
     - content: draft-thain-ipv8-03
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-thain-ipv8-04
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-thain-ipv8-04
+    docidentifier:
+    - content: draft-thain-ipv8-04
       type: Internet-Draft
       primary: true
 ext:
