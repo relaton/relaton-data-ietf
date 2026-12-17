@@ -1,0 +1,102 @@
+---
+id: draftmorrisonactsforblind01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Blind Passes for Acts-For: Agent Sign-In the Issuer Cannot Link'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-acts-for-blind-01
+docidentifier:
+- content: draft-morrison-acts-for-blind
+  type: Internet-Draft
+- content: draft-morrison-acts-for-blind-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.morrison-acts-for-blind
+date:
+- type: published
+  at: '2026-12-16'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Blake
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Morrison
+      completename:
+        language: en
+        content: Blake Morrison
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Alter Meridian Pty Ltd
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Acts-For lets an agent sign in at a website for a person, with a
+       short-lived pass from an issuer that names the person by a number
+       unique to that website.  Because the issuer computes that number and
+       issues each pass for a named website, it can link every sign-in.
+       This document defines a second pass for Acts-For, the blind pass.
+       Hash functions, lattice and hash-based signatures and a lattice key
+       encapsulation make it post-quantum throughout.  Only the person holds
+       the secret that makes her per-site numbers, on her own device.  The
+       issuer approves a grant's terms and places a hiding commitment to it
+       in a signed tree each hour, without learning which websites it covers
+       or which commitment is whose.  A website checks the device's ticket,
+       a zero-knowledge proof over that tree made for that website, without
+       calling the issuer.  Websites that collude with the issuer cannot
+       link the person's visits across websites by any field of the protocol
+       beyond a limit tier, bands and policy that a published number of
+       enrolled persons share, now or with a quantum computer later while
+       ML-KEM holds.  Which person an act was for can still be answered.
+       Two parties open one act, either the person with one resolution
+       authority or two or more resolution authorities under a recorded
+       legal instrument.  Only then can the issuer map the opened value to
+       the person.  Every opening is logged first in a public log.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-morrison-acts-for-blind-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-acts-for-blind-00
+    docidentifier:
+    - content: draft-morrison-acts-for-blind-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-morrison-acts-for-blind-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
