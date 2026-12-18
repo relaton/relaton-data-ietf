@@ -1,0 +1,83 @@
+---
+id: draftjableydnsopselectiverrsig00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Selective Inclusion of DNSSEC Signatures in Authoritative Responses
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-jabley-dnsop-selective-rrsig-00
+docidentifier:
+- content: draft-jabley-dnsop-selective-rrsig
+  type: Internet-Draft
+- content: draft-jabley-dnsop-selective-rrsig-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.jabley-dnsop-selective-rrsig
+date:
+- type: published
+  at: '2026-12-17'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Joe
+      - language: en
+        script: Latn
+        initial: J
+      formatted_initials:
+        language: en
+        content: J.
+      surname:
+        language: en
+        content: Abley
+      completename:
+        language: en
+        content: Joe Abley
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cloudflare
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Signatures made with post-quantum algorithms are much larger than
+       those made with the traditional algorithms in common use with DNSSEC.
+       A zone that is signed with both kinds of algorithm during a
+       transition produces responses that some resolvers, and some of the
+       networks between them and authoritative servers, cannot receive
+       reliably over UDP.  This document allows an authoritative server to
+       omit some of the RRSIG records that cover an RRset in a response sent
+       over UDP, provided that at least one signature remains that every
+       conforming validator is able to use.  Responses with omitted
+       signatures are marked with an Extended DNS Error, and are never sent
+       over stream transports, so that a resolver that wants every signature
+       can always obtain them.  Zone signing requirements are unchanged, and
+       validators need no change to validate the responses.  This document
+       updates RFC 4035.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-jabley-dnsop-selective-rrsig-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -9,14 +9,14 @@ title:
   content: Simple Two-Way Active Measurement Protocol (STAMP) over UDP-Lite
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-gandhi-bpm-stamp-udp-lite-00
+  content: https://datatracker.ietf.org/doc/html/draft-gandhi-bpm-stamp-udp-lite-01
 docidentifier:
 - content: draft-gandhi-bpm-stamp-udp-lite
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-01'
+  at: '2026-12-18'
 abstract:
 - language: en
   script: Latn
@@ -28,14 +28,19 @@ abstract:
        after the checksum computation while protecting the integrity of
        transport header and IP pseudo-header.
 
+       This document also defines an optional STAMP TLV for signaling UDP-
+       Lite support, the Session-Reflector's UDP-Lite receive port, and the
+       checksum coverage used in each direction.
+
        This document updates RFC 8762 to permit an explicitly selected UDP-
        Lite transport with the existing UDP port number rules.
 
-       This document also updates RFC 8972 for transport-aware session
-       identification, payload length determination, UDP port number
-       reporting in the Location TLV, and replacing the use of the UDP
-       Length field for detecting optional STAMP TLVs.  STAMP payload
-       formats and existing UDP-based sessions are unchanged.</p>
+       This document also updates RFC 8972 to specify transport-aware
+       session identification, payload length determination, UDP port number
+       reporting in the Location TLV, detection of optional STAMP TLVs
+       without the UDP Length field, and UDP-Lite authenticated-mode base
+       HMAC processing.  STAMP payload formats and existing UDP-based
+       sessions are unchanged.</p>
 relation:
 - type: includes
   bibitem:
@@ -46,6 +51,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-gandhi-bpm-stamp-udp-lite-00
     docidentifier:
     - content: draft-gandhi-bpm-stamp-udp-lite-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-gandhi-bpm-stamp-udp-lite-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-gandhi-bpm-stamp-udp-lite-01
+    docidentifier:
+    - content: draft-gandhi-bpm-stamp-udp-lite-01
       type: Internet-Draft
       primary: true
 ext:

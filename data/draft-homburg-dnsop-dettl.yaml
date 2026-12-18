@@ -9,14 +9,14 @@ title:
   content: Add TTLs to DNS errors
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-homburg-dnsop-dettl-00
+  content: https://datatracker.ietf.org/doc/html/draft-homburg-dnsop-dettl-01
 docidentifier:
 - content: draft-homburg-dnsop-dettl
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-06-19'
+  at: '2026-12-18'
 abstract:
 - language: en
   script: Latn
@@ -24,11 +24,10 @@ abstract:
     <p>When a DNS server replies an error other than NXDOMAIN, there is no
        mechanism to specify how long this error can be cached by the
        recepient.  This document introduces a mechanism where a server can
-       specify the time to live (TTL) of an error by adding a SOA record to
-       the additional section of a reply.  Clients can use this TTL at their
-       discretion.  In particular, clients can limit the TTL to a maximum
-       value, impose a minimum value or just ignore the TTL value all
-       together.</p>
+       specify the time to live (TTL) of an error by adding an ENDS(0)
+       option to a reply.  Clients can use this TTL at their discretion.  In
+       particular, clients can limit the TTL to a maximum value, impose a
+       minimum value or just ignore the TTL value all together.</p>
 relation:
 - type: includes
   bibitem:
@@ -39,6 +38,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-homburg-dnsop-dettl-00
     docidentifier:
     - content: draft-homburg-dnsop-dettl-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-homburg-dnsop-dettl-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-homburg-dnsop-dettl-01
+    docidentifier:
+    - content: draft-homburg-dnsop-dettl-01
       type: Internet-Draft
       primary: true
 ext:
