@@ -1,0 +1,65 @@
+---
+id: draftvenkateswaranspringcomparisonddtersvp
+schema_version: v1.5.6
+formattedref:
+  content: draft-venkateswaran-spring-comparison-ddte-rsvp
+title:
+- language: en
+  script: Latn
+  content: A Comparison of DDTE and RSVP-TE for SRv6
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-venkateswaran-spring-comparison-ddte-rsvp-00
+docidentifier:
+- content: draft-venkateswaran-spring-comparison-ddte-rsvp
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-19'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document compares two approaches to Traffic Engineering (TE)
+       with bandwidth reservations in Segment Routing over IPv6 (SRv6)
+       networks: Decentralized Disaggregated Traffic Engineering (DDTE), and
+       the Resource Reservation Protocol - Traffic Engineering (RSVP-TE)
+       over Segment Routing (SR).  DDTE outperforms RSVP-TE over SR on every
+       point of comparison.
+
+       In terms of applicability, DDTE supports all of the following cases,
+       and RSVP-TE over SR none of them: host headends; data centers and
+       data center interconnects; nodes running Linux, Cilium, VPP, SONiC,
+       or a custom network operating system; networks that use eBGP as their
+       only routing protocol; and transit nodes that are reused without any
+       change.
+
+       In terms of control-plane scale and convergence, even when the
+       comparison is restricted to the inner core of the Wide Area Network
+       (WAN), DDTE keeps no state on the transit nodes, whereas RSVP-TE over
+       SR keeps on them the state of every segment list that traverses them,
+       in the order of N^2 sessions for a full mesh of N edge nodes.  DDTE
+       also has neither hop-by-hop signaling nor crankback, and it floods no
+       reservation state in the Interior Gateway Protocol (IGP).
+
+       In terms of operations, the two approaches are equal: DDTE reuses the
+       well-known operational model of a full mesh of auto-bandwidth
+       policies.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-venkateswaran-spring-comparison-ddte-rsvp-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-venkateswaran-spring-comparison-ddte-rsvp-00
+    docidentifier:
+    - content: draft-venkateswaran-spring-comparison-ddte-rsvp-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

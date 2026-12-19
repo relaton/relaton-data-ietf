@@ -1,0 +1,101 @@
+---
+id: draftjejelowooauthdelegatedgrantchains00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Cross-Organization Delegated Grants: An OAuth Profile for Actor Chains,
+    Attenuating Authorization Details and Token Status'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-jejelowo-oauth-delegated-grant-chains-00
+docidentifier:
+- content: draft-jejelowo-oauth-delegated-grant-chains
+  type: Internet-Draft
+- content: draft-jejelowo-oauth-delegated-grant-chains-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.jejelowo-oauth-delegated-grant-chains
+date:
+- type: published
+  at: '2026-12-18'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Festus
+      - language: en
+        script: Latn
+        initial: F
+      formatted_initials:
+        language: en
+        content: F. ..
+      surname:
+        language: en
+        content: Jejelowo
+      completename:
+        language: en
+        content: Festus .B. Jejelowo
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Decionis, Inc.
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>An organization increasingly lets another organization's software
+       agent act inside its own systems: a vendor's agent issuing refunds in
+       a retailer's order system, or a subcontractor's agent restarting a
+       customer's service.  The system the agent acts on has to decide, at
+       the moment of the action and often without calling anyone, who
+       authorized the action, within which limits, and whether that
+       authority still stands.
+
+       This document profiles OAuth 2.0 Token Exchange (RFC 8693), OAuth 2.0
+       Rich Authorization Requests (RFC 9396) and the OAuth Token Status
+       List for that case.  A delegated grant is a short-lived JSON Web
+       Token issued by the authorization server of the organization whose
+       systems are acted on.  It carries the whole delegation chain inside
+       its one signature: a nested act claim naming the acting agent and
+       every agent up the chain, and one authorization_details object per
+       link, each naming the link it narrows.  A verifier holding only the
+       issuer's public keys and a cached status list can check that no link
+       widens the one above it, that the action falls inside every link, and
+       that no link has been revoked, with a bounded staleness.</p>
+relation:
+- type: updatedBy
+  bibitem:
+    formattedref:
+      content: draft-jejelowo-oauth-delegated-grant-chains-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-jejelowo-oauth-delegated-grant-chains-01
+    docidentifier:
+    - content: draft-jejelowo-oauth-delegated-grant-chains-01
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-jejelowo-oauth-delegated-grant-chains-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -1,0 +1,287 @@
+---
+id: draftsidorspringddte00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: A Decentralized Disaggregated Architecture for SRv6 Traffic Engineering
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-sidor-spring-ddte-00
+docidentifier:
+- content: draft-sidor-spring-ddte
+  type: Internet-Draft
+- content: draft-sidor-spring-ddte-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.sidor-spring-ddte
+date:
+- type: published
+  at: '2026-12-19'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Samuel
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: S.
+      surname:
+        language: en
+        content: Sidor
+      completename:
+        language: en
+        content: Samuel Sidor
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cisco Systems, Inc.
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Clarence
+      - language: en
+        script: Latn
+        initial: C
+      formatted_initials:
+        language: en
+        content: C.
+      surname:
+        language: en
+        content: Filsfils
+      completename:
+        language: en
+        content: Clarence Filsfils
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cisco Systems, Inc.
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Nikolas
+      - language: en
+        script: Latn
+        initial: "N"
+      formatted_initials:
+        language: en
+        content: N.
+      surname:
+        language: en
+        content: Geyer
+      completename:
+        language: en
+        content: Nikolas Geyer
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: CoreWeave
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Bruno
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Decraene
+      completename:
+        language: en
+        content: Bruno Decraene
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Orange
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Venkit
+      - language: en
+        script: Latn
+        initial: V
+      formatted_initials:
+        language: en
+        content: V.
+      surname:
+        language: en
+        content: Kasiviswanathan
+      completename:
+        language: en
+        content: Venkit Kasiviswanathan
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Nexthop AI
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Keyur
+      - language: en
+        script: Latn
+        initial: K
+      formatted_initials:
+        language: en
+        content: K.
+      surname:
+        language: en
+        content: Patel
+      completename:
+        language: en
+        content: Keyur Patel
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Arrcus
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Akash
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Agarwal
+      completename:
+        language: en
+        content: Akash Agarwal
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Rakuten
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kiran
+      - language: en
+        script: Latn
+        initial: K
+      formatted_initials:
+        language: en
+        content: K.
+      surname:
+        language: en
+        content: Pillai
+      completename:
+        language: en
+        content: Kiran Pillai
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: IBM
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Francois
+      - language: en
+        script: Latn
+        initial: F
+      formatted_initials:
+        language: en
+        content: F.
+      surname:
+        language: en
+        content: Clad
+      completename:
+        language: en
+        content: Francois Clad
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Cisco Systems, Inc.
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document describes a Decentralized Disaggregated Traffic
+       Engineering (DDTE) architecture for Segment Routing over IPv6 (SRv6)
+       networks.  Path computation for Segment Routing (SR) Policies is
+       distributed across independent Traffic Engineering (TE) agents.  Each
+       TE agent serves a set of headends, in the same way that a BGP route
+       reflector serves its clients, learns the topology from BGP Link-State
+       (BGP-LS), and keeps no persistent state.  Coordination is limited to
+       the resources that are shared.  A bandwidth registry admits each
+       bandwidth reservation atomically across all the links of a path, and
+       a group registry designates a single TE agent for the SR Policies
+       that must be computed together, such as disjoint SR Policies
+       originating on different headends.  Transit nodes keep no per-path
+       state, and no reservation state is flooded in the Interior Gateway
+       Protocol (IGP).
+
+       This document describes the components of the architecture, the
+       information that they exchange, and their behavior under failures.
+       It does not specify any protocol extension.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-sidor-spring-ddte-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
