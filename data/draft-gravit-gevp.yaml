@@ -9,7 +9,7 @@ title:
   content: Gravit Epistemic Verification Protocol (GEVP)
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-gravit-gevp-18
+  content: https://datatracker.ietf.org/doc/html/draft-gravit-gevp-19
 docidentifier:
 - content: draft-gravit-gevp
   type: Internet-Draft
@@ -33,7 +33,9 @@ abstract:
        extension lets a relying party reject any action taken under a
        mandate that its issuer has suspended or revoked, even while the
        agent's token is still valid, and lets both sides name the evidence
-       profile a decision must meet.  It maps these states to the evidence
+       profile a decision must meet.  If a suspension names a key
+       compromise, only a key registered under the root keys after the
+       suspension can lift it.  It maps these states to the evidence
        taxonomy of the Gravit Verifiable Epistemic Decision Standard (VEDS).</p>
 relation:
 - type: includes
@@ -243,6 +245,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-gravit-gevp-18
     docidentifier:
     - content: draft-gravit-gevp-18
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-gravit-gevp-19
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-gravit-gevp-19
+    docidentifier:
+    - content: draft-gravit-gevp-19
       type: Internet-Draft
       primary: true
 ext:

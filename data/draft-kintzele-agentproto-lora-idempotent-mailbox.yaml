@@ -10,28 +10,29 @@ title:
     Links (MBX-RECEIPT-v1)
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-01
+  content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-02
 docidentifier:
 - content: draft-kintzele-agentproto-lora-idempotent-mailbox
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-13'
+  at: '2026-12-19'
 abstract:
 - language: en
   script: Latn
   content: |-
     <p>This document specifies a deterministic, fail-closed agent mailbox
-       retry and receipt recovery protocol (MBX-RECEIPT-v1, compact wire
-       receipt MB1, and signed key-revocation tombstone MR1) for autonomous
-       agents and human-to-agent terminals operating over ultra-low-
-       bandwidth, high-packet-loss, air-gapped radio links (such as 915 MHz
-       ISM LoRa / Meshtastic LongFast with a strict &lt;= 200-byte payload MTU)
-       without Internet or DNS availability.  Although the compact wire
-       encoding targets sub-200-byte RF links, the underlying ownership-
-       fenced claim, reconciliation, and receipt-recovery model is
-       transport-independent.
+       request, retry, and receipt recovery protocol (MBX-RECEIPT-v1 JSON
+       plus single-frame compact binary wire formats MQ1 for signed
+       requests, MB1 for signed receipts, and MR1 for key-revocation
+       tombstones) for autonomous agents and human-to-agent terminals
+       operating over ultra-low-bandwidth, high-packet-loss, Internet-
+       isolated, non-routable radio links (such as 915 MHz ISM LoRa /
+       Meshtastic LongFast with a strict &lt;= 200-byte payload MTU) without
+       Internet or DNS availability.  Although the compact wire encodings
+       target sub-200-byte RF links, the underlying ownership-fenced claim,
+       reconciliation, and receipt-recovery model is transport-independent.
 
        The gateway atomically claims each operation durably (IN_FLIGHT)
        before invoking the execution handler.  A later copy of the same
@@ -64,6 +65,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-01
     docidentifier:
     - content: draft-kintzele-agentproto-lora-idempotent-mailbox-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-kintzele-agentproto-lora-idempotent-mailbox-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-02
+    docidentifier:
+    - content: draft-kintzele-agentproto-lora-idempotent-mailbox-02
       type: Internet-Draft
       primary: true
 ext:

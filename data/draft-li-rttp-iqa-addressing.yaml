@@ -6,17 +6,18 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: 'The rttp and iqa URI Schemes: Derived-Address Intent and Attestation Addressing'
+  content: 'The rttp and iqa URI Schemes: Derived-Address Intent and Offline-Verifiable
+    Attestation'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-li-rttp-iqa-addressing-03
+  content: https://datatracker.ietf.org/doc/html/draft-li-rttp-iqa-addressing-04
 docidentifier:
 - content: draft-li-rttp-iqa-addressing
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-21'
+  at: '2026-12-20'
 abstract:
 - language: en
   script: Latn
@@ -30,7 +31,10 @@ abstract:
        as reported by one of three named organs, and carries no proof and no
        credential.  The two are deliberately paired: intent addressing
        carries the claim, attestation carries whether the claimant is
-       verified.
+       verified.  Verification is open to any holder of the answer and its
+       published key: it needs no account, no callback to the issuer, and no
+       lookup, so the standing of a claimant can be checked offline from the
+       bytes alone.
 
        Both schemes parse fail-closed, and the document states the
        requirements a client MUST satisfy when it handles such URIs, to
@@ -46,15 +50,14 @@ abstract:
        128-octet pulse header of the "rttp" scheme and the 128-octet
        attestation envelope of the "iqa" scheme; and a closed refusal
        vocabulary with grant references for attestation responses.  This
-       revision adds to these the rules that fix when the facts a
-       verification consumes are evaluated — at the moment of use, not the
-       moment of grant — and how any policy interpreter relates to the
-       answer it consumes.  It further restricts the grammar so that no
-       component begins with a hyphen, tightens the response semantics and
-       the wire-format checks that the public conformance runs exercise,
-       states what a response owes its reader when members are omitted or a
-       refusal is recorded on a label, and adds a practice guide for testing
-       an implementation against this text.
+       revision adds no wire field and changes no byte layout.  It adds a
+       scoped signing-key mechanism with an associated authorization
+       credential, a sealed-record treatment for archived answers, and the
+       minimum standing-value meanings needed to read the byte, including
+       the founding act at which the two schemes meet, so that a verifier
+       can interpret the byte without a separate source.  The closed sets,
+       refusal priorities and wire encodings are unchanged; the changes are
+       listed in Appendix E.
 
        This document is not an Internet Standard.  It is an Informational
        specification of two experimental addressing schemes, published for
@@ -102,6 +105,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-li-rttp-iqa-addressing-03
     docidentifier:
     - content: draft-li-rttp-iqa-addressing-03
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-li-rttp-iqa-addressing-04
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-li-rttp-iqa-addressing-04
+    docidentifier:
+    - content: draft-li-rttp-iqa-addressing-04
       type: Internet-Draft
       primary: true
 ext:
