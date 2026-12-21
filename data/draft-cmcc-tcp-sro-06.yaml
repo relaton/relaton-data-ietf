@@ -1,0 +1,116 @@
+---
+id: draftcmcctcpsro06
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The Session Identifier Option (SIO)
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-cmcc-tcp-sro-06
+docidentifier:
+- content: draft-cmcc-tcp-sro
+  type: Internet-Draft
+- content: draft-cmcc-tcp-sro-06
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.cmcc-tcp-sro
+date:
+- type: published
+  at: '2026-12-21'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Zhaoyu
+      - language: en
+        script: Latn
+        initial: Z
+      formatted_initials:
+        language: en
+        content: Z.
+      surname:
+        language: en
+        content: Luo
+      completename:
+        language: en
+        content: Zhaoyu Luo
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: CMCC
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Haishuang
+      - language: en
+        script: Latn
+        initial: H
+      formatted_initials:
+        language: en
+        content: H.
+      surname:
+        language: en
+        content: Yan
+      completename:
+        language: en
+        content: Haishuang Yan
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: CMCC
+version:
+- content: '06'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document defines the Session Identifier Option (SIO), a TCP and
+       UDP option that carries an opaque, deployment-defined identifier in
+       the TCP header or the UDP surplus area.  LOCAL-ID publishes the
+       sender's identifier and PEER-ID carries the peer's, so stateful
+       forwarding functions in either direction, such as load balancers,
+       SNAT gateways, and private-link network elements, can locate the
+       endpoint that holds a flow's state and reduce or eliminate per-flow
+       state.  The option is compact and saves header space; retransmission
+       mode limits SIO carriage on established traffic.  Endpoints that do
+       not support the SIO behave as if it were absent.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-cmcc-tcp-sro-05
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-cmcc-tcp-sro-05
+    docidentifier:
+    - content: draft-cmcc-tcp-sro-05
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-cmcc-tcp-sro-06
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
