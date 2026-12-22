@@ -78,7 +78,12 @@ delete it then. A static file with no docidentifier, or an id pubid cannot
 parse, aborts the crawl. `check_index` and `tasks/verify_index.rb` count
 `data/` + `static/`; `check_yield` counts `data/` only. A static file is not a
 derived patch, so "Nothing here derives metadata" still holds, and CI still
-stages only `index*.yaml` and `data/*`.
+stages only `index*.yaml` and `data/*`. The spec that round-trips each static
+file through `Relaton::Ietf::Item` compares the loaded data, not the text:
+`Gemfile.lock` is not committed, and a new yeptris release can change the
+emitter layout (0.6.115 folds long quoted strings) without a change in data.
+Write a static file with `crawler.rb` loaded, so it gets the same layout as
+`data/` — the emitter that `require "relaton"` selects.
 
 **`index-v1` is built here, from `data/` and `static/`.** DataFetcher writes only `index-v2`.
 `write_index_v1` reads each record's top-level `docidentifier:` block — never
