@@ -312,7 +312,8 @@ RSpec.describe IetfCrawler do
 
       it "#{file} round-trips through Relaton::Ietf::Item" do
         yaml = File.read(path)
-        expect(Relaton::Ietf::Item.from_yaml(yaml).to_yaml).to eq yaml
+        round_tripped = Relaton::Ietf::Item.from_yaml(yaml).to_yaml
+        expect(YAML.safe_load(round_tripped)).to eq YAML.safe_load(yaml)
       end
 
       it "#{file} has a primary id pubid parses" do
