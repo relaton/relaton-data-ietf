@@ -9,34 +9,32 @@ title:
   content: Principles for Comparing Independently Derived Identifiers
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-le-comparing-derived-identifiers-02
+  content: https://datatracker.ietf.org/doc/html/draft-le-comparing-derived-identifiers-03
 docidentifier:
 - content: draft-le-comparing-derived-identifiers
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-02'
+  at: '2026-12-22'
 abstract:
 - language: en
   script: Latn
   content: |-
     <p>Protocols and applications often compare independently derived
        identifiers, such as key thumbprints or content hashes, to test
-       whether separately held inputs represent equivalent sources.
-       Applications define source equivalence independently of any
-       derivation algorithm.  Even when cryptographic primitives work as
-       specified, lossy or divergent admission, mapping, derivation, or
-       wire-carrier rules can split equivalent sources or merge non-
-       equivalent ones, and finite output capacity can force merges.  This
-       Informational document presents architectural principles for such
-       comparisons through a five-element comparison contract covering input
-       domain and source equivalence; retained distinctions; complete
-       derivation; carrier and contract binding; and intended conclusion and
-       source binding.  It clarifies what mismatch, match, and inconclusive
-       outcomes establish -- including computational bounds on match
-       inference -- without defining any new format, algorithm,
-       authorization policy, or conformance requirement.</p>
+       whether separately held inputs represent equivalent sources.  Source
+       equivalence is an application property independent of any derivation
+       algorithm.  Even when cryptographic primitives work as specified,
+       lossy or divergent admission, mapping, derivation, or wire-carrier
+       rules can split equivalent sources or merge non-equivalent ones, and
+       finite output capacity can force false matches.  This Informational
+       document presents architectural principles for such comparisons
+       through a five-element comparison contract.  It clarifies what
+       mismatch, match, and inconclusive outcomes establish -- including
+       output-capacity and adversary-model bounds -- without defining any
+       new format, algorithm, authorization policy, or conformance
+       requirement.</p>
 relation:
 - type: includes
   bibitem:
@@ -69,6 +67,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-le-comparing-derived-identifiers-02
     docidentifier:
     - content: draft-le-comparing-derived-identifiers-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-le-comparing-derived-identifiers-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-le-comparing-derived-identifiers-03
+    docidentifier:
+    - content: draft-le-comparing-derived-identifiers-03
       type: Internet-Draft
       primary: true
 ext:

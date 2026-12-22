@@ -9,7 +9,7 @@ title:
   content: IPvX Network Architecture
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-shkittin-ipvx-architecture-01
+  content: https://datatracker.ietf.org/doc/html/draft-shkittin-ipvx-architecture-02
 docidentifier:
 - content: draft-shkittin-ipvx-architecture
   type: Internet-Draft
@@ -21,16 +21,13 @@ abstract:
 - language: en
   script: Latn
   content: |-
-    <p>IPvX is an experimental network architecture in which operators
-       register nodes and agree on the traffic their links will carry.
-       Endpoints select paths from neighbor advertisements.  Routers check
-       those paths against verified registry records.  This document
-       describes how a new node can obtain and verify its first records over
-       a local link without IPv4 or IPv6, establish a neighbor session, and
-       exchange data and a receipt.  It distinguishes this proposed native
-       bootstrap from the transitional Ethernet profile used in current
-       experiments.  The proposed interoperability experiment covers startup
-       without vendor services, relay failure, and withdrawal of consent.</p>
+    <p>IPvX is an experimental architecture for communication across
+       independently operated links.  Endpoints select advertised paths and
+       routers verify the permissions for each hop.  This document
+       distinguishes a first neighbor exchange on Ethernet without IPv4 or
+       IPv6 from a full native network.  It identifies the additional
+       evidence needed for a first packet and its receipt and proposes tests
+       for failover, withdrawal and loss of state.</p>
 relation:
 - type: includes
   bibitem:
@@ -52,6 +49,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-shkittin-ipvx-architecture-01
     docidentifier:
     - content: draft-shkittin-ipvx-architecture-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-shkittin-ipvx-architecture-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-shkittin-ipvx-architecture-02
+    docidentifier:
+    - content: draft-shkittin-ipvx-architecture-02
       type: Internet-Draft
       primary: true
 ext:
