@@ -1,0 +1,100 @@
+---
+id: draftmorrisonsubscriptionslotoccupancy01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Subscription-Slot Occupancy: A Standing Slot on an Identity, Filled by
+    a Supplier and Metered per Occupancy-Turn'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-subscription-slot-occupancy-01
+docidentifier:
+- content: draft-morrison-subscription-slot-occupancy
+  type: Internet-Draft
+- content: draft-morrison-subscription-slot-occupancy-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.morrison-subscription-slot-occupancy
+date:
+- type: published
+  at: '2026-12-23'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Blake
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Morrison
+      completename:
+        language: en
+        content: Blake Morrison
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Alter Meridian Pty Ltd
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Subscription-Slot Occupancy is a wire lifecycle for a subscription
+       held on an identity.  A subscriber named by a ~handle holds a
+       standing slot for a service such as a streaming media plan, an
+       Internet access plan, an electricity supply or reserved datacentre
+       compute capacity.  A supplier fills the slot from its own compute and
+       infrastructure until the subscriber cancels and binds a different
+       supplier into it.  The slot outlives every supplier that fills it.
+       Five frame kinds carry the lifecycle over the Agent-Channel Frame
+       envelope.  After the subscriber declares the slot to a named
+       supplier, the two parties bind an occupancy once the supplier has
+       proved its identity with a credential and a proof of possession.
+       Where the subscriber requires a jurisdiction, the supplier presents a
+       geographic Attestation Result and the subscriber does its own match.
+       The subscriber meters one occupancy-turn per interval of
+       availability, signs whether its service was delivered and ends the
+       occupancy by eviction.  A standing subscription runs one occupancy
+       per period and settles each period at its eviction over the
+       settlement rail of the Cross-Handle Compute Lease draft.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-morrison-subscription-slot-occupancy-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-subscription-slot-occupancy-00
+    docidentifier:
+    - content: draft-morrison-subscription-slot-occupancy-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-morrison-subscription-slot-occupancy-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

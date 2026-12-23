@@ -1,0 +1,105 @@
+---
+id: draftmorrisondidaltermethod04
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: The did:alter Decentralized Identifier Method
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-did-alter-method-04
+docidentifier:
+- content: draft-morrison-did-alter-method
+  type: Internet-Draft
+- content: draft-morrison-did-alter-method-04
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.morrison-did-alter-method
+date:
+- type: published
+  at: '2026-12-23'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Blake
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Morrison
+      completename:
+        language: en
+        content: Blake Morrison
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Alter Meridian Pty Ltd
+version:
+- content: '04'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies two things two independent implementations
+       would have to agree on.  The first is the spelling of a Decentralized
+       Identifier that names a ~handle together with the DNS zone that
+       publishes the handle's signed envelope.  The second is the DID
+       document a resolver derives from that envelope once the envelope is
+       verified.  Verification builds on the companion specification for
+       discovering Model Context Protocol servers via DNS.
+
+       The method adds a key log.  Each entry commits in advance to the
+       digest of the next key, and a DID that names a natural person carries
+       the digest of the log's first entry.  A resolver can therefore tell a
+       rotation made by the key holder from a key published by whoever
+       controls the zone, can retrieve every earlier key, and can check
+       revocation against witnesses the key holder names.  Recovery keys
+       held on devices and by people the key holder chooses can take the log
+       back from a thief, and can carry it on after the other keys are lost.
+       A resolver that cannot complete its check reports the key as
+       unconfirmed, and a relying party refuses to act on it.  The zone that
+       hosts a person's handle can withhold the handle but cannot replace
+       the key behind a DID that carries that digest.
+
+       Resolution of a zone-published envelope requires DNSSEC.  No
+       deployment exists.  The document is Informational and is offered for
+       review as an Independent Submission.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-morrison-did-alter-method-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-did-alter-method-03
+    docidentifier:
+    - content: draft-morrison-did-alter-method-03
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-morrison-did-alter-method-04
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

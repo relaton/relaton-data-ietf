@@ -9,14 +9,14 @@ title:
   content: Compatibility Profile 2026 for OpenPGP Certificates
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-dkg-openpgp-compat-2026-00
+  content: https://datatracker.ietf.org/doc/html/draft-dkg-openpgp-compat-2026-01
 docidentifier:
 - content: draft-dkg-openpgp-compat-2026
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-21'
+  at: '2026-12-22'
 abstract:
 - language: en
   script: Latn
@@ -25,12 +25,15 @@ abstract:
        profile.  At the end of 2026, significant doubts arose about the
        expected strength of some OpenPGP public key algorithms, in
        particular 256-bit elliptic curves.  This profile is intended for use
-       in environments that need widespread backward compatibility, but want
-       a stronger security margin than 256-bit elliptic curves.
+       in environments that need widespread compatibility with peers who
+       have not updated their tooling, but want a stronger security margin
+       than 256-bit elliptic curves.
 
-       For those without strong backward compatibility needs, use RFC9980.
-       For backward compatibility, this document recommends using OpenPGP
-       version 4 keys with the NIST P-384 elliptic curve.</p>
+       For those without these strong backward compatibility needs, use
+       RFC9980.  For backward compatibility, this document recommends using
+       OpenPGP version 4 keys with the NIST P-384 elliptic curve, with an
+       additional post-quantum/traditional hybrid (PQ/T) encryption-capable
+       key that can be used by peers who have updated already.</p>
 relation:
 - type: includes
   bibitem:
@@ -41,6 +44,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-dkg-openpgp-compat-2026-00
     docidentifier:
     - content: draft-dkg-openpgp-compat-2026-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-dkg-openpgp-compat-2026-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-dkg-openpgp-compat-2026-01
+    docidentifier:
+    - content: draft-dkg-openpgp-compat-2026-01
       type: Internet-Draft
       primary: true
 ext:

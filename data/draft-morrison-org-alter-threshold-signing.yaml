@@ -9,14 +9,14 @@ title:
   content: Threshold Signing for Organisational Identities
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-morrison-org-alter-threshold-signing-01
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-org-alter-threshold-signing-02
 docidentifier:
 - content: draft-morrison-org-alter-threshold-signing
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-11'
+  at: '2026-12-23'
 abstract:
 - language: en
   script: Latn
@@ -27,15 +27,15 @@ abstract:
        that key, and a quorum of the organisation's authorised members signs
        on its behalf.  The profile requires the FROST(Ed25519, SHA-512)
        ciphersuite.  Because that ciphersuite produces ordinary Ed25519
-       signatures, a key held this way is published, rotated and verified
-       exactly as the DNS-based discovery memo "Discovery of Model Context
-       Protocol Servers via DNS TXT Records" already specifies, and no
-       verifier needs to change.  The memo specifies a distributed key-
-       generation ceremony in which the whole key never exists in one place,
-       the record of who may sign and how many must agree, the request and
-       assembly of a signature, a signed custody statement by which a
-       verifier learns that a published key is held under a threshold, and
-       the handling of member removal, share refresh and loss.  The memo is
+       signatures, no verifier needs to change and a key held this way is
+       published, rotated and verified exactly as the DNS-based discovery
+       memo "Discovery of Model Context Protocol Servers via DNS" already
+       specifies.  The memo specifies a distributed key-generation ceremony
+       in which the whole key never exists in one place, together with the
+       record of who may sign and how many must agree.  It also specifies
+       the request and assembly of a signature and the handling of member
+       removal, share refresh and loss.  A signed custody statement tells a
+       verifier that a published key is held under a threshold.  The memo is
        Informational.</p>
 relation:
 - type: includes
@@ -58,6 +58,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-morrison-org-alter-threshold-signing-01
     docidentifier:
     - content: draft-morrison-org-alter-threshold-signing-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-morrison-org-alter-threshold-signing-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-org-alter-threshold-signing-02
+    docidentifier:
+    - content: draft-morrison-org-alter-threshold-signing-02
       type: Internet-Draft
       primary: true
 ext:

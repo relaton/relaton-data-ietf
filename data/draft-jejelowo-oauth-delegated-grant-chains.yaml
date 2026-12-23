@@ -10,14 +10,14 @@ title:
     Attenuating Authorization Details and Token Status'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-jejelowo-oauth-delegated-grant-chains-02
+  content: https://datatracker.ietf.org/doc/html/draft-jejelowo-oauth-delegated-grant-chains-03
 docidentifier:
 - content: draft-jejelowo-oauth-delegated-grant-chains
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-19'
+  at: '2026-12-22'
 abstract:
 - language: en
   script: Latn
@@ -26,9 +26,8 @@ abstract:
        agent act inside its own systems: a vendor's agent issuing refunds in
        a retailer's order system, or a subcontractor's agent restarting a
        customer's service.  The system the agent acts on has to decide, at
-       the moment of the action and often without calling anyone, who
-       authorized the action, within which limits, and whether that
-       authority still stands.
+       the moment of the action, who authorized the action, within which
+       limits, and whether that authority still stands.
 
        This document profiles OAuth 2.0 Token Exchange (RFC 8693), OAuth 2.0
        Rich Authorization Requests (RFC 9396) and the OAuth Token Status
@@ -40,7 +39,9 @@ abstract:
        link, each naming the link it narrows.  A verifier holding only the
        issuer's public keys and a cached status list can check that no link
        widens the one above it, that the action falls inside every link, and
-       that no link has been revoked, with a bounded staleness.</p>
+       that no link has been revoked, with a bounded staleness.  Before it
+       acts, the executor claims the grant once at the issuer, which checks
+       that every link is still in effect when it accepts the claim.</p>
 relation:
 - type: includes
   bibitem:
@@ -73,6 +74,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-jejelowo-oauth-delegated-grant-chains-02
     docidentifier:
     - content: draft-jejelowo-oauth-delegated-grant-chains-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-jejelowo-oauth-delegated-grant-chains-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-jejelowo-oauth-delegated-grant-chains-03
+    docidentifier:
+    - content: draft-jejelowo-oauth-delegated-grant-chains-03
       type: Internet-Draft
       primary: true
 ext:

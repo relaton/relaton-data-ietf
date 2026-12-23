@@ -6,35 +6,38 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: State-Comparison Binding for Action Records
+  content: State-Comparison Binding for Agent Action Records
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-zhao-scitt-state-comparison-binding-00
+  content: https://datatracker.ietf.org/doc/html/draft-zhao-scitt-state-comparison-binding-02
 docidentifier:
 - content: draft-zhao-scitt-state-comparison-binding
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-11-25'
+  at: '2026-12-22'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>An action record can say which controlled state was in force when an
-       artefact was produced.  It usually cannot say _which state the record
-       was compared against_, so the question "is the state that was in
-       force still the state now?" has to be answered by asking the producer
-       at verification time.
+    <p>Records of agent action increasingly carry a state commitment: the
+       revision of the controlled procedure under which an action was taken.
+       That commitment is anchored at the time of the action, which leaves a
+       question that arises later, in audit.  Between production and
+       verification the controlled state may have moved, and a verifier
+       holding only the record cannot distinguish "the state never moved"
+       from "the state moved and nobody looked".
 
-       This document defines one field, compared_state, and four processing
-       rules, so that a verifier can decide the state question from the
-       record alone, and so that a later comparison is expressible as a new
-       sealed revision rather than an edit.
-
-       This is a field definition, not a framework.  It adds nothing to the
-       envelope, the lifecycle, or the absence taxonomy of the profiles it
-       references.</p>
+       This document defines a compared_state member that names, inside the
+       digest-covered payload, which state a check was measured against,
+       together with four processing rules and a vector mapping.  Revision
+       -01 added a section on the relationship between this present-state
+       comparison and point-in-time questions about the same log, so that a
+       bound is not mistaken for an answer.  Revision -02 corrects the
+       citations of three companion drafts, which were carried with wrong
+       author initials and paraphrased titles, and adds cross-references to
+       the four documents in the same series.</p>
 relation:
 - type: includes
   bibitem:
@@ -45,6 +48,28 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-zhao-scitt-state-comparison-binding-00
     docidentifier:
     - content: draft-zhao-scitt-state-comparison-binding-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-zhao-scitt-state-comparison-binding-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-zhao-scitt-state-comparison-binding-01
+    docidentifier:
+    - content: draft-zhao-scitt-state-comparison-binding-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-zhao-scitt-state-comparison-binding-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-zhao-scitt-state-comparison-binding-02
+    docidentifier:
+    - content: draft-zhao-scitt-state-comparison-binding-02
       type: Internet-Draft
       primary: true
 ext:

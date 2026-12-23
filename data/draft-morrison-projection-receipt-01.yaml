@@ -1,0 +1,96 @@
+---
+id: draftmorrisonprojectionreceipt01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'The Projection Receipt: Binding an Executed Copy of a Document to the
+    Projection Its Parties Agreed'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-projection-receipt-01
+docidentifier:
+- content: draft-morrison-projection-receipt
+  type: Internet-Draft
+- content: draft-morrison-projection-receipt-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.morrison-projection-receipt
+date:
+- type: published
+  at: '2026-12-23'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Blake
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Morrison
+      completename:
+        language: en
+        content: Blake Morrison
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Alter Meridian Pty Ltd
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies the projection receipt, a CBOR object signed
+       with COSE that binds an executed copy of a document to the exact
+       projection a set of parties agreed in an accord.  An accord names the
+       bytes it projects, such as a PDF.  The parties then execute that
+       projection somewhere else, whether at a signing service or a counter
+       or with ink and a scanner.  The receipt travels with the executed
+       bytes and carries digests of what was checked, never a verdict.  With
+       their own software and no service in the middle, anyone holding the
+       receipt and the executed copy can check that the executed copy
+       contains the projection and that the outside signer's proof holds,
+       that each party affirmed it with their own Ed25519 key and how fresh
+       the evidence for each of those is.  A relying party reads the outcome
+       as a graded level, and every result that fed the level is reported
+       beside it.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-morrison-projection-receipt-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-projection-receipt-00
+    docidentifier:
+    - content: draft-morrison-projection-receipt-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-morrison-projection-receipt-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

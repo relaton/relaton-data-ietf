@@ -1,0 +1,94 @@
+---
+id: draftchambersagenttoolgate01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Execution-Time Gate Decisions for Agent Tool Calls
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-chambers-agent-tool-gate-01
+docidentifier:
+- content: draft-chambers-agent-tool-gate
+  type: Internet-Draft
+- content: draft-chambers-agent-tool-gate-01
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.chambers-agent-tool-gate
+date:
+- type: published
+  at: '2026-12-22'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Sean
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: S.
+      surname:
+        language: en
+        content: Chambers
+      completename:
+        language: en
+        content: Sean Chambers
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Phantom Ventures LLC
+version:
+- content: '01'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies a fail-closed decision procedure for one
+       exact agent tool call at execution time.  The gate consumes call
+       bytes, a trusted canonical authorization view, a server-side tool
+       contract, a live-state snapshot covering key status, revocation,
+       circuit breakers, proof replay, and velocity or spend capacity, and a
+       named gate configuration.  It returns a decision, a stable reason
+       code, and a receipt bound to those inputs.  Issuance, signature and
+       proof verification, delegation-chain verification, and transport
+       bindings are upstream.  Two implementations given the same named
+       inputs, evaluation time, and store results return the same decision
+       and reason code.  The store results are the atomic check-and-reserve
+       result, when step 10 performs the store operation, and, when step 11
+       marks a proof, the proof-mark result.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-chambers-agent-tool-gate-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-chambers-agent-tool-gate-00
+    docidentifier:
+    - content: draft-chambers-agent-tool-gate-00
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-chambers-agent-tool-gate-01
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

@@ -1,0 +1,98 @@
+---
+id: draftzhaopointintimeverdicts00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Point-in-Time Verdicts for Anchored Transparency Logs
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-zhao-point-in-time-verdicts-00
+docidentifier:
+- content: draft-zhao-point-in-time-verdicts
+  type: Internet-Draft
+- content: draft-zhao-point-in-time-verdicts-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.zhao-point-in-time-verdicts
+date:
+- type: published
+  at: '2026-12-22'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Xinghua
+      - language: en
+        script: Latn
+        initial: X
+      formatted_initials:
+        language: en
+        content: X.
+      surname:
+        language: en
+        content: Zhao
+      completename:
+        language: en
+        content: Xinghua Zhao
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: SynomosAI
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>A question of the form "was this entry in the log at time T" is often
+       answered with whatever the log says now.  When the log's earliest
+       anchor postdates T, that answer is not merely imprecise: it silently
+       converts an upper bound into a claim about the past.  A verifier that
+       reports "absent" for a T preceding the first anchor has asserted
+       something the evidence cannot carry, and the assertion is
+       indistinguishable, in the verdict, from a real exclusion.
+
+       This document separates four outcomes for a point-in-time question:
+       present at T, absent at T, held by a later anchor, and not evaluable.
+       It states the conditions under which each may be returned, requires
+       that the upper-bound outcome never be folded into presence or
+       absence, and requires that an unauthenticated log head never support
+       a verdict even when T follows an anchor.  Each requirement is paired
+       with a test that a conforming implementation reports as failing when
+       the requirement is removed, and the fold of the upper-bound outcome
+       into absence is itself a required negative control.</p>
+relation:
+- type: updatedBy
+  bibitem:
+    formattedref:
+      content: draft-zhao-point-in-time-verdicts-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-zhao-point-in-time-verdicts-01
+    docidentifier:
+    - content: draft-zhao-point-in-time-verdicts-01
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-zhao-point-in-time-verdicts-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

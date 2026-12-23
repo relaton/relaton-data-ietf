@@ -1,0 +1,103 @@
+---
+id: draftmorrisonlivereferenceresolution05
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Live Reference Resolution: A Result Shape for Values an Agent Reads and
+    the Rules for Their Age and Integrity'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-live-reference-resolution-05
+docidentifier:
+- content: draft-morrison-live-reference-resolution
+  type: Internet-Draft
+- content: draft-morrison-live-reference-resolution-05
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.morrison-live-reference-resolution
+date:
+- type: published
+  at: '2026-12-23'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Blake
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Morrison
+      completename:
+        language: en
+        content: Blake Morrison
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Alter Meridian Pty Ltd
+version:
+- content: '05'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>An agent that answers from a copy of a value gives a wrong answer
+       with no sign of error when the system that owns the value has since
+       changed.  This memo describes the result an agent returns when it
+       reads a value from its authority.  The result binds the value to the
+       authority that answered, the subject the value concerns, a freshness
+       indicator and a provenance type.  Where the value cannot be
+       established, the result carries an explicit uncertainty state in its
+       place and a costly act that depends on it is refused or escalated.
+
+       Two kinds of authority need further rules.  A claim held in an
+       append-only store can go out of date while the store still holds it.
+       The memo derives a currency band of FRESH, AGING or STALE for such a
+       claim at every read and never stores the band.  A store refuses a new
+       claim that cites an observation that a later one has replaced.  A
+       published artefact can be served with different content to people and
+       to agents.  For that case the memo defines a digest record of the
+       approved artefact, against which an agent checks each served copy.
+
+       The memo is Informational and is offered for review as an Independent
+       Submission.  One in-house implementation covers parts of it, with no
+       second implementer yet.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-morrison-live-reference-resolution-04
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-live-reference-resolution-04
+    docidentifier:
+    - content: draft-morrison-live-reference-resolution-04
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-morrison-live-reference-resolution-05
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

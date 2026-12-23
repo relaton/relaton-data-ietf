@@ -6,27 +6,28 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: A Post-Quantum Profile for Durable Signed Statements in JOSE and COSE
+  content: Signed Statements and Agreements That Outlive an Algorithm Change in JOSE
+    and COSE
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-morrison-pq-durable-statements-01
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-pq-durable-statements-02
 docidentifier:
 - content: draft-morrison-pq-durable-statements
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-21'
+  at: '2026-12-23'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>Some signed statements are relied on for years: records kept as
-       evidence, statements binding a key to its holder, and statements with
-       no expiry at all.  A signature made with a classical algorithm can be
-       forged by anyone who later holds a sufficiently capable quantum
-       computer, using only the public key, and such a forgery needs no
-       recorded traffic.
+    <p>Some signed statements are relied on for years.  Among them are
+       records kept as evidence, statements binding a key to its holder, and
+       statements with no expiry at all.  A signature made with a classical
+       algorithm can be forged by anyone who later holds a sufficiently
+       capable quantum computer, using only the public key, and such a
+       forgery needs no recorded traffic.
 
        This document profiles JSON Web Signature and COSE signed statements
        that must stay verifiable past the move to post-quantum signatures.
@@ -41,7 +42,15 @@ abstract:
        foundation for statements whose reliance outlasts confidence in one.
        It defines one claim, the trust horizon, by which a signer states how
        long it means a statement to be relied on.  It defines no new
-       algorithm and no new header parameter.</p>
+       algorithm and no new header parameter.
+
+       A signed agreement, such as a consent grant, is cited by records made
+       long after it was signed.  Every signed copy of an agreement shares
+       one payload, and this document names the agreement by a digest of
+       that payload.  It states what a verifier needs before it relies on
+       that name.  It covers how an agreement is renewed or withdrawn and
+       what happens when a hash algorithm is retired.  It also covers
+       records that must not link one person across two sites.</p>
 relation:
 - type: includes
   bibitem:
@@ -63,6 +72,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-morrison-pq-durable-statements-01
     docidentifier:
     - content: draft-morrison-pq-durable-statements-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-morrison-pq-durable-statements-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-pq-durable-statements-02
+    docidentifier:
+    - content: draft-morrison-pq-durable-statements-02
       type: Internet-Draft
       primary: true
 ext:

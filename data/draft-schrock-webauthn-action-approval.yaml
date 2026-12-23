@@ -6,10 +6,10 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: Passkey-Signed Approval of an Exact Action
+  content: Passkey Approval and Current Authority for Actions between Companies
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-schrock-webauthn-action-approval-00
+  content: https://datatracker.ietf.org/doc/html/draft-schrock-webauthn-action-approval-01
 docidentifier:
 - content: draft-schrock-webauthn-action-approval
   type: Internet-Draft
@@ -21,11 +21,15 @@ abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document defines an experimental way to use a WebAuthn assertion
-       to record a person's approval or refusal of one action.  A service
-       can compare the signed decision with the action it is about to
-       perform.  The profile specifies the challenge bytes, the evidence a
-       verifier needs, and how a service treats a repeated decision.  It
+    <p>A company is asked to act for another company, for example to change
+       the bank account it pays.  It needs two answers before it acts.  Did
+       the other company's approver agree to exactly this action?  Can that
+       person, and any software agent acting for them, still act for that
+       company now?  This document defines an experimental way to get both.
+       The first answer uses an ordinary WebAuthn ceremony with random
+       challenges that both sides record before the approver is asked.  The
+       second uses OAuth 2.0 Token Introspection with a signed response.
+       This version withdraws the challenge construction in version -00.  It
        requires no change to WebAuthn.</p>
 relation:
 - type: includes
@@ -37,6 +41,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-schrock-webauthn-action-approval-00
     docidentifier:
     - content: draft-schrock-webauthn-action-approval-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-schrock-webauthn-action-approval-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-schrock-webauthn-action-approval-01
+    docidentifier:
+    - content: draft-schrock-webauthn-action-approval-01
       type: Internet-Draft
       primary: true
 ext:
