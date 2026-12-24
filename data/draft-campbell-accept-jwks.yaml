@@ -1,0 +1,64 @@
+---
+id: draftcampbellacceptjwks
+schema_version: v1.5.6
+formattedref:
+  content: draft-campbell-accept-jwks
+title:
+- language: en
+  script: Latn
+  content: Content Negotiation as a Transition Signal for HTTPS JSON Web Key Set (JWKS)
+    Endpoints
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-campbell-accept-jwks-00
+docidentifier:
+- content: draft-campbell-accept-jwks
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-24'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>The transition toward Post-Quantum Cryptography (PQC) in JSON Object
+       Signing and Encryption (JOSE), such as the introduction of the
+       Algorithm Key Pair (AKP) key type for ML-DSA, has exposed widespread
+       brittleness in deployed JSON Web Key Set (JWKS) consumers.  Rather
+       than ignoring unfamiliar keys, a significant number of deployed
+       libraries and applications fail to parse or accept an entire JWK Set
+       when any single key within it uses an unrecognized key type, curve,
+       or algorithm.  Consequently, Authorization Servers and OpenID
+       Providers cannot simply publish new PQC keys on their jwks_uri
+       endpoints alongside existing classical keys without the risk of
+       breaking existing clients that lack robust JWK Set processing.
+
+       This document describes a pragmatic, minimally invasive interim
+       mechanism using the HTTP Accept request header field with a newly
+       defined application/jwks+json media type as a temporal, but also
+       reasonable long-term, capability signal when retrieving a JWK Set.
+       This signal allows servers to selectively include newer key types in
+       jwks_uri responses only for clients that indicate modern, fault-
+       tolerant JWK Set processing, enabling incremental PQC key rollout in
+       parallel with broader ecosystem repairs.  This document also updates
+       RFC7517 with stricter rules for ignoring unusable keys within a JWK
+       Set. Operational guidance for multi-key publication, key rotation,
+       and key selection are also provided.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-campbell-accept-jwks-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-campbell-accept-jwks-00
+    docidentifier:
+    - content: draft-campbell-accept-jwks-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

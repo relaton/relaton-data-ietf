@@ -9,27 +9,28 @@ title:
   content: The Hashed Token SASL Mechanism
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-ietf-kitten-sasl-ht-02
+  content: https://datatracker.ietf.org/doc/html/draft-ietf-kitten-sasl-ht-03
 docidentifier:
 - content: draft-ietf-kitten-sasl-ht
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-06-22'
+  at: '2026-12-24'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document specifies the family of Hashed Token SASL mechanisms,
-       which enable a proof-of-possession-based authentication scheme and
-       are meant to quickly re-authenticate a previous session.  The Hashed
-       Token SASL mechanism's authentication sequence consists of only one
-       round-trip.  The usage of short-lived, exclusively ephemeral hashed
-       tokens is achieving the single round-trip property.  The SASL
-       mechanism specified herein further provides hash agility, mutual
-       authentication, support for channel binding, and the capability to
-       exchange authenticated key/value pairs.</p>
+    <p>This document specifies the Hashed Token (HT) family of Simple
+       Authentication and Security Layer (SASL) mechanisms.  An HT mechanism
+       allows a client that has authenticated before to quickly authenticate
+       again.  The client and the server prove to each other that they
+       possess a short-lived secret token, which the client obtained from
+       the server earlier.  The authentication exchange takes a single round
+       trip, because the client does not have to wait for a challenge from
+       the server.  HT mechanisms provide hash agility, mutual
+       authentication, support for channel binding, and the exchange of
+       authenticated key/value pairs that relate to the authentication.</p>
 relation:
 - type: includes
   bibitem:
@@ -62,6 +63,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-ietf-kitten-sasl-ht-02
     docidentifier:
     - content: draft-ietf-kitten-sasl-ht-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-ietf-kitten-sasl-ht-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-ietf-kitten-sasl-ht-03
+    docidentifier:
+    - content: draft-ietf-kitten-sasl-ht-03
       type: Internet-Draft
       primary: true
 ext:

@@ -10,25 +10,28 @@ title:
     Use of an OTP'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-rigopoulos-totp-implementation-guidance-00
+  content: https://datatracker.ietf.org/doc/html/draft-rigopoulos-totp-implementation-guidance-01
 docidentifier:
 - content: draft-rigopoulos-totp-implementation-guidance
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-05'
+  at: '2026-12-24'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>Section 5.2 of RFC 6238 requires that the verifier not accept the
-       second attempt of an OTP after a successful validation, and leaves
-       the method to the implementer.  This document updates and extends RFC
-       6238 with a stored last accepted time step and a single atomic check-
-       and-store step, so that each OTP is accepted at most once.  It adds
-       one recommendation on when an OTP is produced.  Nothing else changes.
-       Reference code and test results are included.</p>
+    <p>RFC 6238 requires that the verifier not accept the second attempt of
+       an OTP after a successful validation, and leaves the method to the
+       implementer.  This document updates and extends RFC 6238 with a
+       stored last accepted time step and a single atomic check-and-store
+       step, so that each OTP is accepted at most once, whichever device or
+       session presents it.  It also requires that every accepted and every
+       rejected verification be logged as an account activity event that the
+       account holder can see.  It adds one recommendation on when an OTP is
+       produced.  Nothing else changes.  Reference code and test results are
+       included.</p>
 relation:
 - type: includes
   bibitem:
@@ -39,6 +42,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-rigopoulos-totp-implementation-guidance-00
     docidentifier:
     - content: draft-rigopoulos-totp-implementation-guidance-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-rigopoulos-totp-implementation-guidance-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-rigopoulos-totp-implementation-guidance-01
+    docidentifier:
+    - content: draft-rigopoulos-totp-implementation-guidance-01
       type: Internet-Draft
       primary: true
 ext:
