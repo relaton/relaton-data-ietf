@@ -9,14 +9,14 @@ title:
   content: 'Signed Receipts for AI Inference: Receipt, Hash Log and Verification Levels'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-wick-ai-inference-receipt-01
+  content: https://datatracker.ietf.org/doc/html/draft-wick-ai-inference-receipt-02
 docidentifier:
 - content: draft-wick-ai-inference-receipt
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-19'
+  at: '2026-12-25'
 abstract:
 - language: en
   script: Latn
@@ -54,7 +54,21 @@ abstract:
        This revision adds notes on the use of receipts as post-hoc audit
        records, an informative mapping to SCITT Signed Statements, a test
        vector appendix, and additional security considerations.  It does not
-       change the formats defined in version -00.</p>
+       change the formats defined in version -00.
+
+       This revision specifies strict Ed25519 signature verification for
+       receipts, logs' signed roots and refusals, adds a draft signed
+       refusal that is bound to the request it refused, and adds a note on
+       how inference receipts relate to adjacent layers.  It also states the
+       key ordering and the treatment of absent and null optional fields for
+       canonical JSON, separates the three claims of offline verification,
+       requires transparency-log registration for verification at L2 and
+       above, and adds an informative mapping to in-toto Statements and
+       DSSE.  It also states how canonical JSON treats strings, numeric
+       strings, JSON escapes, duplicate keys and number tokens, and records
+       boundary vectors and a cross-check of signed refusals.  It does not
+       change the receipt, log, key set or audit export formats defined in
+       versions -00 and -01.</p>
 relation:
 - type: includes
   bibitem:
@@ -76,6 +90,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-wick-ai-inference-receipt-01
     docidentifier:
     - content: draft-wick-ai-inference-receipt-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-wick-ai-inference-receipt-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-wick-ai-inference-receipt-02
+    docidentifier:
+    - content: draft-wick-ai-inference-receipt-02
       type: Internet-Draft
       primary: true
 ext:

@@ -1,0 +1,94 @@
+---
+id: drafthamroauthagentdelegation05
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: An Attenuated Delegation Profile for Automated Agents
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-hamr-oauth-agent-delegation-05
+docidentifier:
+- content: draft-hamr-oauth-agent-delegation
+  type: Internet-Draft
+- content: draft-hamr-oauth-agent-delegation-05
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.hamr-oauth-agent-delegation
+date:
+- type: published
+  at: '2026-12-25'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Amr
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Hassan
+      completename:
+        language: en
+        content: Amr Hassan
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Independent
+version:
+- content: '05'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Automated agents can act faster than a person can notice or correct.
+       This document defines an HTTP header field, Agent-Delegation, that
+       carries a chain of signed links.  Each link is written for one job.
+       It says what an agent may do and when the grant ends, and it can only
+       narrow the link before it.  A verifier checks the chain against a
+       floor.  The action floor sets which calls are allowed: r (reads), w
+       (changes that can be set back), and x (calls that cannot be undone),
+       with an optional count for each.  The person floor names checks on
+       the person or organization behind the agent, answered with a signed
+       yes or no and never the data behind it.  A floor can always be
+       tightened and never loosened.  The document builds on HTTP Message
+       Signatures (RFC 9421).  It does not define a credential format, an
+       identity system, or a revocation protocol.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-hamr-oauth-agent-delegation-04
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-hamr-oauth-agent-delegation-04
+    docidentifier:
+    - content: draft-hamr-oauth-agent-delegation-04
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-hamr-oauth-agent-delegation-05
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

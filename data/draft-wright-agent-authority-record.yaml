@@ -9,14 +9,14 @@ title:
   content: 'Agent Authority at the Moment of Action: a Verdict Record Profile'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-wright-agent-authority-record-00
+  content: https://datatracker.ietf.org/doc/html/draft-wright-agent-authority-record-01
 docidentifier:
 - content: draft-wright-agent-authority-record
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-09'
+  at: '2026-12-26'
 abstract:
 - language: en
   script: Latn
@@ -27,8 +27,11 @@ abstract:
        items that the answer rests on, and two rules that any checker can
        run again on them.  The items are the grant, any revocation,
        statements by the principal and by the relying party, and the events
-       of the act.  Time-stamp tokens from authorities that the checker
-       trusts give a time no later than which each item existed.  Through
+       of the act.  For each act, the agent signs a request with its own
+       key.  The request names the model and the model version that produced
+       the act.  The agent's operator signs a binding of the agent's key.
+       Time-stamp tokens from authorities that the checker trusts give a
+       time no later than which each item that they cover existed.  Through
        the member after, an item can also show a time no earlier than which
        it was made.  The first rule gives one of four results.  They are
        within authority, outside authority, undecided with a named reason,
@@ -46,6 +49,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-wright-agent-authority-record-00
     docidentifier:
     - content: draft-wright-agent-authority-record-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-wright-agent-authority-record-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-wright-agent-authority-record-01
+    docidentifier:
+    - content: draft-wright-agent-authority-record-01
       type: Internet-Draft
       primary: true
 ext:

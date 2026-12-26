@@ -1,0 +1,82 @@
+---
+id: draftalex09xterminalremoteprotocol00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Terminal Remote Protocol
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-alex09x-terminal-remote-protocol-00
+docidentifier:
+- content: draft-alex09x-terminal-remote-protocol
+  type: Internet-Draft
+- content: draft-alex09x-terminal-remote-protocol-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.alex09x-terminal-remote-protocol
+date:
+- type: published
+  at: '2026-12-24'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Alexander
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Panasenko
+      completename:
+        language: en
+        content: Alexander Panasenko
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Independent
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document describes the Terminal Remote Protocol, which connects
+       a terminal emulator to programs running on terminals of another
+       computer.  Their output reaches the emulator as they print it, and
+       every session can be a window or a tab of its own.  Sessions outlive
+       the connection.  A client can return to one on a new connection and
+       continue the output at the exact byte where it stopped, or get the
+       whole screen again if that is not possible.  Several clients can
+       watch a session while one writes to it.  Clients can keep small
+       shared values with a session, and the arrangement of the sessions in
+       windows, tabs and splits with the server.  Most of this is optional
+       and negotiated.  The protocol runs over any reliable ordered byte
+       stream that authenticates both ends and protects the data on a
+       network, such as an SSH channel.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-alex09x-terminal-remote-protocol-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

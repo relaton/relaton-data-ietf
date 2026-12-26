@@ -9,14 +9,14 @@ title:
   content: AI Agent Identity Certificate (AIC) Extension for X.509 v3
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-wei-aic-identity-cert-02
+  content: https://datatracker.ietf.org/doc/html/draft-wei-aic-identity-cert-03
 docidentifier:
 - content: draft-wei-aic-identity-cert
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-10-01'
+  at: '2026-12-24'
 abstract:
 - language: en
   script: Latn
@@ -38,7 +38,10 @@ abstract:
        delegationMode), a principal identifier (principalUid) linking the
        agent to the authorizing principal, a container-based capability
        declaration, authorization boundary constraints, and delegation
-       authorization evidence with replay protection.  A companion
+       authorization evidence with replay protection.  The
+       DelegationAuthorization signature algorithm supports classical
+       signatures, pure ML-DSA (FIPS 204), and Composite ML-DSA (hybrid
+       post-quantum/classical signatures).  A companion
        PrincipalAuthorization extension anchors Principal-side grant
        declarations and delegation policies.  An authorizationConstraints
        container provides offline-verifiable execution boundaries (IP range,
@@ -81,6 +84,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-wei-aic-identity-cert-02
     docidentifier:
     - content: draft-wei-aic-identity-cert-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-wei-aic-identity-cert-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-wei-aic-identity-cert-03
+    docidentifier:
+    - content: draft-wei-aic-identity-cert-03
       type: Internet-Draft
       primary: true
 ext:
