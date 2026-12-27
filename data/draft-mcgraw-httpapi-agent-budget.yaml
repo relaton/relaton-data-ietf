@@ -9,27 +9,26 @@ title:
   content: The Delegation HTTP Authentication Scheme for Request-Bound Authority
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-mcgraw-httpapi-agent-budget-06
+  content: https://datatracker.ietf.org/doc/html/draft-mcgraw-httpapi-agent-budget-07
 docidentifier:
 - content: draft-mcgraw-httpapi-agent-budget
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-04'
+  at: '2026-12-26'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document defines Delegation, an HTTP authentication scheme that
-       allows a client to present proof of authority to act on behalf of a
-       principal.  The client can send the proof with the protected request
-       or submit it to a preflight endpoint and use the resulting credential
-       with the protected request.  The Budget profile defines limits on
-       spending and resource use.  It encodes claims in Concise Binary
-       Object Representation (CBOR) and uses CBOR Object Signing and
+    <p>This document defines Delegation, an HTTP authentication scheme for
+       presenting proof of authority to act on behalf of a principal.  A
+       client can present the proof with a protected request or exchange it
+       for a compact credential for that request.  The Budget profile
+       expresses limits on spending and resource use.  It uses Concise
+       Binary Object Representation (CBOR) and CBOR Object Signing and
        Encryption (COSE) with the Module-Lattice-Based Digital Signature
-       Algorithm (ML-DSA) to sign them.</p>
+       Algorithm (ML-DSA).</p>
 relation:
 - type: includes
   bibitem:
@@ -106,6 +105,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-mcgraw-httpapi-agent-budget-06
     docidentifier:
     - content: draft-mcgraw-httpapi-agent-budget-06
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-mcgraw-httpapi-agent-budget-07
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-mcgraw-httpapi-agent-budget-07
+    docidentifier:
+    - content: draft-mcgraw-httpapi-agent-budget-07
       type: Internet-Draft
       primary: true
 ext:

@@ -10,14 +10,14 @@ title:
     Acting for One'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-morrison-acts-for-07
+  content: https://datatracker.ietf.org/doc/html/draft-morrison-acts-for-08
 docidentifier:
 - content: draft-morrison-acts-for
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-23'
+  at: '2026-12-26'
 abstract:
 - language: en
   script: Latn
@@ -30,10 +30,12 @@ abstract:
        authorization code flow and the site receives a short-lived token
        naming the person by a number unique to that site.  An agent obtains
        a short-lived pass from the issuer over the Model Context Protocol
-       and presents it to the site.  The pass names the same per-site number
-       and the agent's ~handle, with a number and key the agent has for that
-       site and the limits the person set.  The site checks it against a
-       published key without contacting the issuer.</p>
+       and presents it to the site.  The pass names the person by the same
+       per-site number and the agent by a number and key it has for that
+       site.  It carries the limits the person set, and the agent's ~handle
+       only where that is switched on for the site.  The site checks the
+       pass against the issuer's published key and asks the issuer nothing
+       about the sign-in.</p>
 relation:
 - type: includes
   bibitem:
@@ -121,6 +123,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-morrison-acts-for-07
     docidentifier:
     - content: draft-morrison-acts-for-07
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-morrison-acts-for-08
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-morrison-acts-for-08
+    docidentifier:
+    - content: draft-morrison-acts-for-08
       type: Internet-Draft
       primary: true
 ext:
