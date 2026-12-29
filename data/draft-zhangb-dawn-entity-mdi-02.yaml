@@ -1,0 +1,126 @@
+---
+id: draftzhangbdawnentitymdi02
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Generalizing the DAWN MDI for All Entity Types
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-zhangb-dawn-entity-mdi-02
+docidentifier:
+- content: draft-zhangb-dawn-entity-mdi
+  type: Internet-Draft
+- content: draft-zhangb-dawn-entity-mdi-02
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.zhangb-dawn-entity-mdi
+date:
+- type: published
+  at: '2026-12-28'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Bin
+      - language: en
+        script: Latn
+        initial: B
+      formatted_initials:
+        language: en
+        content: B.
+      surname:
+        language: en
+        content: Zhang
+      completename:
+        language: en
+        content: Bin Zhang
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Pengcheng Laboratory
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Yixuan
+      - language: en
+        script: Latn
+        initial: "Y"
+      formatted_initials:
+        language: en
+        content: Y.
+      surname:
+        language: en
+        content: Yang
+      completename:
+        language: en
+        content: Yixuan Yang
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Sun Yat-sen University
+version:
+- content: '02'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>The DAWN Minimum Discoverable Information (MDI) model
+       [I-D.cui-dawn-mdi-model] defines a small, protocol-independent header
+       with mandatory Name and Endpoint elements and six optional elements.
+       In parallel, local-discovery work
+       [I-D.jakab-dawn-agent-discovery-mdns]
+       [I-D.blwm-dawn-common-discovery-parameters] uses a single DNS-SD
+       service type for agent protocols, distinguished by a protocol key,
+       one instance per protocol, and a reference to richer metadata.
+
+       This document reuses that eight-element MDI baseline once and
+       specifies how DAWN applies it across entity types -- agent, catalog,
+       service, and model -- under two Endpoint modes (carried in
+       Endpoint.purpose): _interactive_ for immediate use after discovery
+       (connection information and recommended compact capability hints via
+       the _caps_ Extension) and _description_ for later retrieval of a
+       native card or document via a resolvable URL (with an optional brief,
+       non-authoritative _summary_ Extension for triage).  It defines the
+       entity type registry, per-type profiles, proposed separate DNS-SD
+       base service types with protocol subtypes, and detailed TXT, SVCB,
+       and illustrative JSON bindings.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-zhangb-dawn-entity-mdi-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-zhangb-dawn-entity-mdi-01
+    docidentifier:
+    - content: draft-zhangb-dawn-entity-mdi-01
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-zhangb-dawn-entity-mdi-02
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
