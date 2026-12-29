@@ -9,14 +9,14 @@ title:
   content: 'The task_basis Claim: Recording the Basis on Which a Task Was Created'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-cadena-oauth-task-basis-01
+  content: https://datatracker.ietf.org/doc/html/draft-cadena-oauth-task-basis-02
 docidentifier:
 - content: draft-cadena-oauth-task-basis
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-07'
+  at: '2026-12-27'
 abstract:
 - language: en
   script: Latn
@@ -35,8 +35,10 @@ abstract:
        created, and never from a client's or agent's own statement of how
        its task began.  The value is bound to a task identifier, the "txn"
        claim, so that a continuation of the same task carries the same value
-       across refresh and OAuth 2.0 Token Exchange, and new work gets a
-       value of its own.  This document also says how resource servers treat
+       across refresh, OAuth 2.0 Token Exchange, and a grant that an
+       authorization server signed, and new work gets a value of its own.
+       It also defines the "task_iat" claim, the time at which the issuer
+       created the task.  This document also says how resource servers treat
        a missing value, and requires that the value only ever restrict what
        a token allows.</p>
 relation:
@@ -60,6 +62,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-cadena-oauth-task-basis-01
     docidentifier:
     - content: draft-cadena-oauth-task-basis-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-cadena-oauth-task-basis-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-cadena-oauth-task-basis-02
+    docidentifier:
+    - content: draft-cadena-oauth-task-basis-02
       type: Internet-Draft
       primary: true
 ext:

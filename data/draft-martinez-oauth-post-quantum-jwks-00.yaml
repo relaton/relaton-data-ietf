@@ -1,0 +1,78 @@
+---
+id: draftmartinezoauthpostquantumjwks00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Post-Quantum Migration of JSON Web Key Sets with Nested Keys
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-martinez-oauth-post-quantum-jwks-00
+docidentifier:
+- content: draft-martinez-oauth-post-quantum-jwks
+  type: Internet-Draft
+- content: draft-martinez-oauth-post-quantum-jwks-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.martinez-oauth-post-quantum-jwks
+date:
+- type: published
+  at: '2026-12-27'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Ornella
+      - language: en
+        script: Latn
+        initial: O
+      formatted_initials:
+        language: en
+        content: O.
+      surname:
+        language: en
+        content: Napoli
+      completename:
+        language: en
+        content: Ornella Napoli
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: VITRIXY OÜ
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document describes a way to add post-quantum signature keys to
+       an existing JSON Web Key (JWK) Set so that existing readers can keep
+       working.  Each new key, such as an ML-DSA key, travels inside an
+       entry that has the form of a classical key.  Existing readers use the
+       outer key, as they do today.  Updated readers open the entry and use
+       the key inside.  The set stays at the same address, and each client
+       decides when to move to the post-quantum algorithm.  The security
+       gain comes when a client stops accepting the old algorithm.  The
+       scope of this experimental document is OpenID Connect ID Tokens.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-martinez-oauth-post-quantum-jwks-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

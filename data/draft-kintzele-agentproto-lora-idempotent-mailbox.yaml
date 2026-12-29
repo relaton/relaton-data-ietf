@@ -10,14 +10,14 @@ title:
     Links (MBX-RECEIPT-v1)
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-02
+  content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-03
 docidentifier:
 - content: draft-kintzele-agentproto-lora-idempotent-mailbox
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-19'
+  at: '2026-12-28'
 abstract:
 - language: en
   script: Latn
@@ -32,7 +32,8 @@ abstract:
        Meshtastic LongFast with a strict &lt;= 200-byte payload MTU) without
        Internet or DNS availability.  Although the compact wire encodings
        target sub-200-byte RF links, the underlying ownership-fenced claim,
-       reconciliation, and receipt-recovery model is transport-independent.
+       reconciliation, monotonic dominance, and receipt-recovery model is
+       transport-independent.
 
        The gateway atomically claims each operation durably (IN_FLIGHT)
        before invoking the execution handler.  A later copy of the same
@@ -40,10 +41,12 @@ abstract:
        OUTCOME_UNKNOWN, IN_PROGRESS, EFFECT_UNCONFIRMED,
        OWNER_LIVENESS_UNDETERMINED, or RECONCILED_CONFIRMED.  Directly
        observed single execution (EXECUTED_ONCE) is separated from post-
-       crash state convergence (RECONCILED_CONFIRMED), outcome-receipt
-       retrieval is separated from new-execution authorization, and when the
-       executor cannot observe the endpoint, the receipt makes no claim
-       about the physical device.</p>
+       crash state convergence (RECONCILED_CONFIRMED), non-terminal liveness
+       uncertainty (OWNER_LIVENESS_UNDETERMINED) preserves the intact claim
+       for safe recovery, subtype-scoped status-2 refusal rules respect
+       finite retention bounds, outcome-receipt retrieval is separated from
+       new-execution authorization, and when the executor cannot observe the
+       endpoint, the receipt makes no claim about the physical device.</p>
 relation:
 - type: includes
   bibitem:
@@ -76,6 +79,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-02
     docidentifier:
     - content: draft-kintzele-agentproto-lora-idempotent-mailbox-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-kintzele-agentproto-lora-idempotent-mailbox-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-kintzele-agentproto-lora-idempotent-mailbox-03
+    docidentifier:
+    - content: draft-kintzele-agentproto-lora-idempotent-mailbox-03
       type: Internet-Draft
       primary: true
 ext:

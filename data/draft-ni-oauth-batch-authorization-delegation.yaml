@@ -6,25 +6,28 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: Batch Authorization Delegation
+  content: OAuth 2.0 Batch Authorization with Agent-Specific Permissions
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-ni-oauth-batch-authorization-delegation-00
+  content: https://datatracker.ietf.org/doc/html/draft-ni-oauth-batch-authorization-delegation-01
 docidentifier:
 - content: draft-ni-oauth-batch-authorization-delegation
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-07-03'
+  at: '2026-12-28'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document describes a mechanism for Batch Authorization
-       Delegation, which enables a batch of fine-grained, actor-bound
-       permissions in a single request and securely delegates them to
-       multiple collaborating actors.</p>
+    <p>This document defines an OAuth 2.0 mechanism that allows an
+       orchestrator to request permissions for multiple sub-agents in a
+       single authorization request.  The user can approve all or a subset
+       of these permissions in one interaction.  The mechanism extends Rich
+       Authorization Requests (RAR) to specify the intended sub-agent for
+       each permission and uses Token Exchange to ensure that each sub-agent
+       obtains only the permissions approved for it.</p>
 relation:
 - type: includes
   bibitem:
@@ -35,6 +38,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-ni-oauth-batch-authorization-delegation-00
     docidentifier:
     - content: draft-ni-oauth-batch-authorization-delegation-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-ni-oauth-batch-authorization-delegation-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-ni-oauth-batch-authorization-delegation-01
+    docidentifier:
+    - content: draft-ni-oauth-batch-authorization-delegation-01
       type: Internet-Draft
       primary: true
 ext:
