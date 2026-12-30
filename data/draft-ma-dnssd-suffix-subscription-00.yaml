@@ -1,0 +1,132 @@
+---
+id: draftmadnssdsuffixsubscription00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Suffix-Based Bulk Subscriptions for DNS Push Notifications
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-ma-dnssd-suffix-subscription-00
+docidentifier:
+- content: draft-ma-dnssd-suffix-subscription
+  type: Internet-Draft
+- content: draft-ma-dnssd-suffix-subscription-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.ma-dnssd-suffix-subscription
+date:
+- type: published
+  at: '2026-12-30'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        initial: D
+      formatted_initials:
+        language: en
+        content: D.
+      surname:
+        language: en
+        content: Ma
+      completename:
+        language: en
+        content: Di Ma
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: ZDNS
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Qing
+      - language: en
+        script: Latn
+        initial: Q
+      formatted_initials:
+        language: en
+        content: Q.
+      surname:
+        language: en
+        content: Shao
+      completename:
+        language: en
+        content: Qing Shao
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: ZDNS
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Zhuo
+      - language: en
+        script: Latn
+        initial: Z
+      formatted_initials:
+        language: en
+        content: Z.
+      surname:
+        language: en
+        content: Bao
+      completename:
+        language: en
+        content: Zhuo Bao
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: ZDNS
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>DNS Push Notifications (RFC 8765) allow a client to subscribe to
+       resource records at a given name and receive updates when those
+       records change.  In DNS-Based Service Discovery (DNS-SD), a single
+       PTR subscription can track the set of advertised service instances.
+       An instance's SRV or TXT record can change without a corresponding
+       change to its PTR record.  Since SUBSCRIBE (RFC 8765) specifies a
+       single name and does not support wildcard matching, tracking these
+       changes requires separate subscriptions for each instance name.
+
+       This document defines a new DNS Stateful Operations (DSO) Primary TLV
+       for Suffix Subscription.  The asterisk in a subscription name such as
+       *._demo._tcp.example.com. matches exactly one label.  A single
+       subscription can thus cover records of a given type and class at
+       multiple names in the same zone.  The server uses PUSH messages to
+       send matching records and subsequent changes.  The client need not
+       issue a new request when records appear at another matching name.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-ma-dnssd-suffix-subscription-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

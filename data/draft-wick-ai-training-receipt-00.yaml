@@ -1,0 +1,93 @@
+---
+id: draftwickaitrainingreceipt00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Cryptographic Receipts for Verifiable AI Training, Adaptation, and Compression
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-wick-ai-training-receipt-00
+docidentifier:
+- content: draft-wick-ai-training-receipt
+  type: Internet-Draft
+- content: draft-wick-ai-training-receipt-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.wick-ai-training-receipt
+date:
+- type: published
+  at: '2026-12-30'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Don
+      - language: en
+        script: Latn
+        initial: D
+      formatted_initials:
+        language: en
+        content: D.
+      surname:
+        language: en
+        content: Wick
+      completename:
+        language: en
+        content: Don Wick
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Idemcore (MATEIAM COMPANY LIMITED)
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies a cryptographic receipt format, bundle
+       manifest, and offline verification procedures for verifiable
+       artificial intelligence (AI) model training, parameter-efficient
+       adaptation (LoRA), quantization-aware training (QAT) compression, and
+       deterministic serving handoff.  It is the upstream companion to
+       [I-D.wick-ai-inference-receipt], which specifies signed receipts for
+       runtime AI inference outputs.
+
+       A training receipt is a canonical JSON object identified by a domain-
+       separated SHA-256 digest and optionally wrapped in an Ed25519
+       signature envelope.  It commits to the dataset digest and Merkle
+       root, initial model digest, hyperparameters, per-step Merkle roots,
+       final weight or adapter digests, and canonical one-way optimizer-
+       state and resume-state commitments without requiring disclosure of
+       internal training-checkpoint layouts or checkpoint byte sizes.
+
+       This document separates four workload profiles (full-parameter
+       training, LoRA adaptation, QAT compression, and serving handoff),
+       defines a normative Live Cross-Vendor Mid-Training Checkpoint Handoff
+       profile proving bit-identical (0-ULP) equivalence across distinct GPU
+       vendors, defines independent external verification tiers (M1, M2,
+       M3), and provides negative test vectors and interoperability mappings
+       to [I-D.wick-ai-inference-receipt], OpenSSF Model Signing (OMS),
+       SCITT, and in-toto.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-wick-ai-training-receipt-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
