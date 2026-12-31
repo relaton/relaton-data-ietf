@@ -9,28 +9,29 @@ title:
   content: Reusing Link Capacity after a Change of Traffic Engineering Coordinator
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-kapiyoldas-teas-recovery-capacity-01
+  content: https://datatracker.ietf.org/doc/html/draft-kapiyoldas-teas-recovery-capacity-02
 docidentifier:
 - content: draft-kapiyoldas-teas-recovery-capacity
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-12-30'
+  at: '2026-12-31'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>A traffic engineering coordinator can fail after an ingress has
-       switched a flow but before traffic has drained from its old path.  A
-       successor may observe the new selected path while an earlier action
-       can still contribute load to the old resource, or while an earlier
-       command remains unresolved.  This document presents a conservative
-       accounting model and implementation test cases for deciding when an
-       old-path capacity claim may be reduced.  It discusses how the
-       question relates to existing stateful PCEP and recovery-admission
-       work.  It defines no protocol extensions and does not claim that a
-       selected-path report alone proves downstream drain.</p>
+    <p>After a traffic engineering coordinator fails, its successor may
+       learn which path an ingress selected.  Earlier commands may still
+       change forwarding, and packets in flight may still consume capacity
+       on the old path.  This document describes when the successor can
+       safely reduce the capacity it accounts for on a particular resource.
+       It relates command history to traffic measurements and gives a
+       conservative byte-count procedure for sliding accounting intervals.
+       Examples show how measurement uncertainty and concurrent admissions
+       affect the decision.  The analysis assumes bounded traffic and
+       coordinated admission within one administrative domain.  It defines
+       no protocol extensions.</p>
 relation:
 - type: includes
   bibitem:
@@ -52,6 +53,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-kapiyoldas-teas-recovery-capacity-01
     docidentifier:
     - content: draft-kapiyoldas-teas-recovery-capacity-01
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-kapiyoldas-teas-recovery-capacity-02
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-kapiyoldas-teas-recovery-capacity-02
+    docidentifier:
+    - content: draft-kapiyoldas-teas-recovery-capacity-02
       type: Internet-Draft
       primary: true
 ext:

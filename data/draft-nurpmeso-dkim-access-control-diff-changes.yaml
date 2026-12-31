@@ -6,31 +6,35 @@ formattedref:
 title:
 - language: en
   script: Latn
-  content: DKIM Access Control and Differential Changes
+  content: 'DKIM Access Control and Differential Changes: DKIX'
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-nurpmeso-dkim-access-control-diff-changes-13
+  content: https://datatracker.ietf.org/doc/html/draft-nurpmeso-dkim-access-control-diff-changes-14
 docidentifier:
 - content: draft-nurpmeso-dkim-access-control-diff-changes
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-08-22'
+  at: '2026-12-30'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document specifies a DKIM (RFC 6376) iteration that allows
-       cryptographical verification of SMTP (RFC 5321) envelope data, and of
-       any signature along the message path, even beyond IMF (RFC 5322)
-       message content changes.  It addresses existing security glitches,
-       and introduces active mitigations to embrace collateral damage
-       effects of email solutions of the younger past by a standardized
-       solution, also by moving complexity away from lower network protocol
-       layers, where problems cannot be solved.  It updates DKIM in certain
-       aspects that reality has proven to be superfluous, incomplete, or
-       obsoleted.</p>
+    <p>This document specifies the DKIM (RFC 6376) iteration ACDC (access
+       control and differential changes), or short: DKIX.  Added features
+       are the cryptographic protection of SMTP (RFC 5321) envelope data,
+       and the verifiability of all DKIX signatures protecting IMF (RFC
+       5322) message content along the message path, even across
+       modifications.  By imposing strict formal header field instance
+       hygiene interpretation ambiguities (signatures notwithstanding) can
+       be avoided.  It, at least temporarily, until a legacy flag second
+       arrives, also introduces active mitigations to embrace collateral
+       damage effects of email solutions of the younger past by a IETF
+       standardized solution, reinstantiating core functionality that was
+       lost, like for example (handling of) address aliases (by IETF
+       standard means).  It updates DKIM in certain aspects that reality has
+       proven to be superfluous, incomplete, or obsoleted.</p>
 relation:
 - type: includes
   bibitem:
@@ -184,6 +188,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-nurpmeso-dkim-access-control-diff-changes-13
     docidentifier:
     - content: draft-nurpmeso-dkim-access-control-diff-changes-13
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-nurpmeso-dkim-access-control-diff-changes-14
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-nurpmeso-dkim-access-control-diff-changes-14
+    docidentifier:
+    - content: draft-nurpmeso-dkim-access-control-diff-changes-14
       type: Internet-Draft
       primary: true
 ext:

@@ -1,0 +1,104 @@
+---
+id: drafthaberkampipp02
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Intent Provenance Protocol (IPP)
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-haberkamp-ipp-02
+docidentifier:
+- content: draft-haberkamp-ipp
+  type: Internet-Draft
+- content: draft-haberkamp-ipp-02
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.haberkamp-ipp
+date:
+- type: published
+  at: '2026-12-30'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Amanda
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Haberkamp
+      completename:
+        language: en
+        content: Amanda Haberkamp
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: KH Sovereign
+version:
+- content: '02'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies the Intent Provenance Protocol (IPP).  IPP
+       carries a human principal's authorization through chains of
+       autonomous AI agents in a form that every party can verify without
+       contacting the issuer, and it produces evidence of what each agent
+       did under that authorization.
+
+       IPP defines the Intent Token, a signed statement of what a principal
+       authorized.  An agent that holds an Intent Token can derive a
+       narrower token for another agent; the Narrowing Invariant guarantees
+       that no derived token carries more authority than its parent.  Tokens
+       are bound to the keys of the agent that holds them, are checked at
+       the point where an action is executed, and are linked by hash from
+       the acting agent back to an attested human or legal entity.
+
+       This revision restructures the protocol.  Tokens are JSON Web
+       Signature objects signed under named cryptographic suites, including
+       a hybrid of Ed25519 and ML-DSA.  Narrowing is defined by a normative
+       algorithm.  Cumulative limits are enforced across sibling agents.
+       Revocation is verified offline from a signed status snapshot
+       presented with the token.  The provenance record moves out of the
+       token into receipts signed by the party that executed the action and
+       recorded in a transparency log whose contents can be re-anchored as
+       algorithms age.</p>
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: draft-haberkamp-ipp-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-haberkamp-ipp-01
+    docidentifier:
+    - content: draft-haberkamp-ipp-01
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-haberkamp-ipp-02
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

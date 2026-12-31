@@ -1,0 +1,64 @@
+---
+id: draftwickaicrosssiliconhandoff
+schema_version: v1.5.6
+formattedref:
+  content: draft-wick-ai-cross-silicon-handoff
+title:
+- language: en
+  script: Latn
+  content: Cryptographic Protocol and Receipts for Bidirectional 0-ULP Cross-Silicon
+    AI Execution Handoff
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-wick-ai-cross-silicon-handoff-00
+docidentifier:
+- content: draft-wick-ai-cross-silicon-handoff
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2026-12-31'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>This document specifies a hardware-agnostic wire protocol, canonical
+       handoff receipt format, and offline verification procedures for
+       bidirectional, bit-identical (0-ULP) mid-execution checkpoint handoff
+       across heterogeneous AI accelerators — including general-purpose
+       GPUs, domain-specific ASICs, NPUs, and radiation-tolerant or edge
+       accelerators.  It forms the silicon-layer foundation beneath
+       [I-D.wick-ai-training-receipt] and [I-D.wick-ai-inference-receipt],
+       completing a three-layer verifiable AI provenance stack from
+       heterogeneous silicon execution through training to runtime
+       inference.
+
+       A cross-silicon handoff receipt ("idemcore-cross-silicon-handoff/v1")
+       is a canonical JSON object identified by a domain-separated SHA-256
+       digest and optionally wrapped in an Ed25519 signature envelope.  It
+       binds sequential execution segments across distinct silicon classes
+       via a continuous cryptographic step-chain digest and canonical one-
+       way resume-state commitments, enabling independent third parties to
+       verify that multi-hop bidirectional handoffs (e.g., Accelerator A -&gt;
+       GPU -&gt; Accelerator A) produce bit-for-bit identical final model
+       states to an uninterrupted single-device run, and to detect silent
+       data corruption or single-event upsets (SEUs) without disclosing
+       proprietary hardware microarchitecture, internal numerical
+       representations, or raw checkpoint layouts.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-wick-ai-cross-silicon-handoff-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-wick-ai-cross-silicon-handoff-00
+    docidentifier:
+    - content: draft-wick-ai-cross-silicon-handoff-00
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

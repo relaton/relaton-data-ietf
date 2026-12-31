@@ -1,0 +1,163 @@
+---
+id: draftzotrusacmeemailextensions00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'ACME Email Challenge Extensions: email-http-00 and email-dns-01'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-zotrus-acme-email-extensions-00
+docidentifier:
+- content: draft-zotrus-acme-email-extensions
+  type: Internet-Draft
+- content: draft-zotrus-acme-email-extensions-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.zotrus-acme-email-extensions
+date:
+- type: published
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Richard
+      - language: en
+        script: Latn
+        initial: R
+      formatted_initials:
+        language: en
+        content: R.
+      surname:
+        language: en
+        content: Wang
+      completename:
+        language: en
+        content: Richard Wang
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Zotrus Technology Limited
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Shiqi
+      - language: en
+        script: Latn
+        initial: S
+      formatted_initials:
+        language: en
+        content: S.
+      surname:
+        language: en
+        content: Lin
+      completename:
+        language: en
+        content: Shiqi Lin
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Zotrus Technology Limited
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Wei
+      - language: en
+        script: Latn
+        initial: W
+      formatted_initials:
+        language: en
+        content: W.
+      surname:
+        language: en
+        content: Tu
+      completename:
+        language: en
+        content: Wei Tu
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Zotrus Technology Limited
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Hengliang
+      - language: en
+        script: Latn
+        initial: H
+      formatted_initials:
+        language: en
+        content: H.
+      surname:
+        language: en
+        content: Shi
+      completename:
+        language: en
+        content: Hengliang Shi
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: Zotrus Technology Limited
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>RFC 8823 defines the "email-reply-00" challenge type for Automatic
+       Certificate Management Environment (ACME) email identifier
+       validation.  In operational deployments, requiring Certificate
+       Authorities (CAs) to operate inbound email ingestion, parsing, and
+       reply-verification pipelines creates significant deployment friction,
+       while outbound validation emails may also be blocked or quarantined
+       by enterprise mail gateways.
+
+       This document specifies two Experimental ACME challenge extensions
+       building on RFC 8823:
+
+       *  "email-http-00": enables clients to submit the email verification
+          code over the ACME HTTPS channel by joining two token parts with a
+          literal dot ("."), minimizing CA-side modifications to existing
+          verification systems.
+
+       *  "email-dns-01": provides a DNS TXT fallback based on a SHA-256
+          digest of the submitted CSR, scoped to the current order, to
+          reduce round trips when challenge emails cannot be delivered.</p>
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-zotrus-acme-email-extensions-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf
