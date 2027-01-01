@@ -1,0 +1,67 @@
+---
+id: drafthadleyidrbgpreceivelimits
+schema_version: v1.5.6
+formattedref:
+  content: draft-hadley-idr-bgp-receive-limits
+title:
+- language: en
+  script: Latn
+  content: 'BGP Receive Limits: Advertising Prefix Limits with Outbound Route Filtering'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-hadley-idr-bgp-receive-limits-01
+docidentifier:
+- content: draft-hadley-idr-bgp-receive-limits
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2027-01-01'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>Maximum-prefix limits are among the most widely deployed BGP
+       protections, but only the receiver knows them.  A sender that crosses
+       a peer's limit, often after a legitimate change, usually finds out
+       when the session is torn down.
+
+       This document defines the Prefix Limit Outbound Route Filter, with
+       which a BGP speaker tells its peer the maximum number of prefixes it
+       will accept in an address family, the point at which the sender
+       should warn its operator, and what the speaker will do if the limit
+       is exceeded.  Because it is carried in an Outbound Route Filter, the
+       limit can be changed at any time without resetting the session.  The
+       mechanism works on BGP-4 sessions and is also defined for BGP6.
+
+       This document renews the approach of an earlier Internet-Draft on the
+       same subject, and resolves the concerns raised in twenty years of
+       discussion on the IDR mailing list.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-hadley-idr-bgp-receive-limits-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-hadley-idr-bgp-receive-limits-00
+    docidentifier:
+    - content: draft-hadley-idr-bgp-receive-limits-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-hadley-idr-bgp-receive-limits-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-hadley-idr-bgp-receive-limits-01
+    docidentifier:
+    - content: draft-hadley-idr-bgp-receive-limits-01
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

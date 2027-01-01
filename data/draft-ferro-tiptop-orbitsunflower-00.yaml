@@ -1,0 +1,95 @@
+---
+id: draftferrotiptoporbitsunflower00
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: DNS Resolution Beyond DNSSEC Signature Expiry in Isolated Networks
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-ferro-tiptop-orbitsunflower-00
+docidentifier:
+- content: draft-ferro-tiptop-orbitsunflower
+  type: Internet-Draft
+- content: draft-ferro-tiptop-orbitsunflower-00
+  type: Internet-Draft
+  primary: true
+docnumber: I-D.ferro-tiptop-orbitsunflower
+date:
+- type: published
+  at: '2026-12-31'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Andrea
+      - language: en
+        script: Latn
+        initial: A
+      formatted_initials:
+        language: en
+        content: A.
+      surname:
+        language: en
+        content: Ferro
+      completename:
+        language: en
+        content: Andrea Ferro
+    affiliation:
+    - organization:
+        name:
+        - language: en
+          content: OrbitSunflower
+version:
+- content: '00'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>A network that is cut off from the Internet can resolve names from
+       data loaded in advance, but only until the DNSSEC signatures on that
+       data expire.  A validating resolver then has to stop answering, even
+       though the names it holds may still be correct and nobody can send it
+       newer ones.
+
+       This document describes an experimental mode of operation for that
+       situation.  The operator who supplies the data signs a time limit,
+       called the hold horizon.  Between signature expiry and that limit, a
+       resolver configured to do so may keep answering, never marking such
+       answers as authenticated and always signaling that the signatures
+       have expired.  The document also covers what the resolver needs to
+       remember across restarts, how it treats an unreliable clock, and what
+       it does after losing its stored state.</p>
+relation:
+- type: updatedBy
+  bibitem:
+    formattedref:
+      content: draft-ferro-tiptop-orbitsunflower-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-ferro-tiptop-orbitsunflower-01
+    docidentifier:
+    - content: draft-ferro-tiptop-orbitsunflower-01
+      type: Internet-Draft
+      primary: true
+series:
+- type: main
+  title:
+  - language: en
+    script: Latn
+    content: Internet-Draft
+  number: draft-ferro-tiptop-orbitsunflower-00
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

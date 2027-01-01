@@ -1,0 +1,64 @@
+---
+id: drafthadleyidrbgpadvisory
+schema_version: v1.5.6
+formattedref:
+  content: draft-hadley-idr-bgp-advisory
+title:
+- language: en
+  script: Latn
+  content: 'The BGP ADVISORY Message: Operator Notices and Inbound Reports'
+source:
+- type: src
+  content: https://datatracker.ietf.org/doc/html/draft-hadley-idr-bgp-advisory-01
+docidentifier:
+- content: draft-hadley-idr-bgp-advisory
+  type: Internet-Draft
+  primary: true
+date:
+- type: published
+  at: '2027-01-01'
+abstract:
+- language: en
+  script: Latn
+  content: |-
+    <p>BGP has no way for one speaker to tell another what is happening
+       without changing the session.  Operators announce maintenance by
+       email that the person on shift never sees, and a receiver that
+       discards or ignores a sender's routes, for example under the revised
+       error handling of RFC 7606 or because of route origin validation,
+       gives the sender no signal at all.
+
+       This document defines the ADVISORY message, a BGP message that
+       carries operator notices, warnings of an imminent shutdown, and
+       reports from a receiver about how it treated the sender's routes.  An
+       ADVISORY message never changes the state of a session or route
+       selection.  Its use is negotiated with a capability, so it works on
+       BGP-4 sessions, and it is also defined for BGP6.</p>
+relation:
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-hadley-idr-bgp-advisory-00
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-hadley-idr-bgp-advisory-00
+    docidentifier:
+    - content: draft-hadley-idr-bgp-advisory-00
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-hadley-idr-bgp-advisory-01
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-hadley-idr-bgp-advisory-01
+    docidentifier:
+    - content: draft-hadley-idr-bgp-advisory-01
+      type: Internet-Draft
+      primary: true
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: internet-draft
+  flavor: ietf

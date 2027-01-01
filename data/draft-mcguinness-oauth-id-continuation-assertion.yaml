@@ -9,33 +9,31 @@ title:
   content: Identity Continuation Assertion for OAuth 2.0 Token Exchange
 source:
 - type: src
-  content: https://datatracker.ietf.org/doc/html/draft-mcguinness-oauth-id-continuation-assertion-02
+  content: https://datatracker.ietf.org/doc/html/draft-mcguinness-oauth-id-continuation-assertion-03
 docidentifier:
 - content: draft-mcguinness-oauth-id-continuation-assertion
   type: Internet-Draft
   primary: true
 date:
 - type: published
-  at: '2026-09-08'
+  at: '2026-12-31'
 abstract:
 - language: en
   script: Latn
   content: |-
-    <p>This document defines the Identity Continuation Assertion, a short-
-       lived, sender-constrained JSON Web Token (JWT) used as an OAuth 2.0
-       Token Exchange subject token.  It enables a workload acting on a
-       user's behalf to obtain an Identity Assertion JWT Authorization Grant
-       (ID-JAG) for another service when it lacks a suitable credential,
-       including when the user is no longer present.
+    <p>This specification defines a continuation profile of the Identity
+       Assertion JWT Authorization Grant (ID-JAG) for multi-hop cross-domain
+       access.  A service acting for a user can obtain its own ID-JAG to
+       call another service.  The user need not be present, and the service
+       need not hold the user's identity assertion.
 
-       A trusted issuer attests that a resource authorization server
-       accepted an earlier ID-JAG and that the resulting authorization
-       remains active and eligible for continuation.  The workload exchanges
-       this assertion at the identity provider, which evaluates the
-       requested access under the chain authorization and current policy
-       before issuing an onward ID-JAG.  The profile supports multi-hop
-       access across resource authorization servers that trust a common
-       identity provider.</p>
+       A trusted issuer links the service to an active authorization
+       established by redeeming an earlier ID-JAG and attests that the
+       authorization permits continuation.  The service presents this
+       evidence as a short-lived, sender-constrained JSON Web Token (JWT),
+       the Identity Continuation Assertion, in OAuth 2.0 Token Exchange.
+       The identity provider decides whether to issue the next ID-JAG.  This
+       process can repeat across services that support continuation.</p>
 relation:
 - type: includes
   bibitem:
@@ -68,6 +66,17 @@ relation:
       content: https://datatracker.ietf.org/doc/html/draft-mcguinness-oauth-id-continuation-assertion-02
     docidentifier:
     - content: draft-mcguinness-oauth-id-continuation-assertion-02
+      type: Internet-Draft
+      primary: true
+- type: includes
+  bibitem:
+    formattedref:
+      content: draft-mcguinness-oauth-id-continuation-assertion-03
+    source:
+    - type: src
+      content: https://datatracker.ietf.org/doc/html/draft-mcguinness-oauth-id-continuation-assertion-03
+    docidentifier:
+    - content: draft-mcguinness-oauth-id-continuation-assertion-03
       type: Internet-Draft
       primary: true
 ext:
